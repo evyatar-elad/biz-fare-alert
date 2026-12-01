@@ -98,6 +98,11 @@ def scanner_and_page():
     assert "חגי תשרי" in (tmp / "site" / "holidays.html").read_text()
     assert "חגי תשרי" in html_ and "$700" in html_ and "ימי חופש" in html_
     assert "עצירה בבאקו (כרטיס אחד)" in html_ and "$959" in html_ and "(כרטיס אחד)" in html_
+    # 1/12: with 14+ measurement days the "when to buy" summary crashed the page (only seen in production)
+    curve[t.key]["BKK"] = [[(date.today() - timedelta(days=i)).isoformat(), 300, 700 + i] for i in range(16, -1, -1)]
+    (tmp / "curve.json").write_text(json.dumps(curve))
+    HS.main(tmp / "site")
+    assert "מתי לקנות" in (tmp / "site" / "tishrei.html").read_text()
 
 
 def health_check():

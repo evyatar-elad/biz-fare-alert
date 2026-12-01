@@ -25,7 +25,9 @@ SYSTEMS = {
     # runs only retry Google multi-city searches, which often return nothing, for up to ~20 hours.
     "holidays": ("חגים - תיירים", ROOT / "data" / "holidays", "points", 30),
 }
-ANY_RUN_HOURS = 4     # no run logged at all for this long = the chain stopped (or the scan step is skipped)
+# no run logged at all for this long = the chain stopped (or the scan step is skipped).
+# Business: 6, because during Google's 4-hour backoff scanner.py returns without logging a run (1/12).
+ANY_RUN_HOURS = {"biz": 6, "holidays": 4}
 FAIL_STREAK = 2       # failed workflow runs in a row = problem (one alone can be a passing network error)
 REMIND_HOURS = 24
 
@@ -56,7 +58,7 @@ def problems(system: str, now: datetime | None = None, data_dir: Path | None = N
     out = []
     last_any = runs[-1]["at"] if runs else None
     last_ok = next((r["at"] for r in reversed(runs) if r.get(key)), None)
-    if _hours(now, last_any) > ANY_RUN_HOURS:
+    if _hours(now, last_any) > ANY_RUN_HOURS[system]:
         out.append(f"לא נרשמה ריצת סריקה כבר {_fmt_h(now, last_any)} (השרשרת נעצרה, או ששלב הסריקה לא רץ)")
     elif _hours(now, last_ok) > max_h:
         out.append(f"ריצות רצות אבל לא אספו מחירים כבר {_fmt_h(now, last_ok)}")

@@ -440,7 +440,9 @@ def holiday_body(h: HC.Holiday, best: dict, curve: dict, news: list, today: date
     if data_days < 14:
         buy = f"עוד אין המלצה: אוספים נתונים ({data_days} ימי מדידה מתוך 14). {lead} ימים עד היציאה הראשונה האפשרית."
     else:
-        labels = [T.advice(h, curve, g, b["now"]["price"], (b.get("low") or {}).get("price"), today)[0] for g, b in entries]
+        labels = []
+        for eg, ec, _conv in entries:
+            labels.append(T.advice(h, curve, eg, ec["price"], (hb[eg].get("low") or {}).get("price"), today)[0])
         buy = " · ".join(f"{lab}: {labels.count(lab)} יעדים" for lab in dict.fromkeys(labels))
     hero.append(f"<div><span class=k>מתי לקנות</span>{e(buy)}</div>")
 
