@@ -261,21 +261,21 @@
   },
   "MLE": {
    "at": "2026-12-02",
-   "dep": "2027-03-02",
-   "price": 3828.0,
+   "dep": "2027-03-07",
+   "price": 3361.0,
    "ret": "2027-03-16"
   },
   "MNL": {
-   "at": "2026-11-29",
-   "dep": "2027-03-21",
-   "price": 2456.0,
-   "ret": "2027-04-05"
+   "at": "2026-12-02",
+   "dep": "2027-05-16",
+   "price": 2449.0,
+   "ret": "2027-05-31"
   },
   "MRU": {
-   "at": "2026-12-01",
-   "dep": "2027-01-04",
-   "price": 4209.0,
-   "ret": "2027-01-18"
+   "at": "2026-12-02",
+   "dep": "2027-02-02",
+   "price": 3178.0,
+   "ret": "2027-02-10"
   },
   "MUC": {
    "at": "2026-11-25",
@@ -356,10 +356,10 @@
    "ret": "2027-04-15"
   },
   "SYD": {
-   "at": "2026-11-24",
-   "dep": "2027-01-22",
-   "price": 4129.0,
-   "ret": "2027-02-05"
+   "at": "2026-12-02",
+   "dep": "2027-01-10",
+   "price": 5462.0,
+   "ret": "2027-01-24"
   },
   "TBS": {
    "at": "2026-11-26",
@@ -1724,26 +1724,14 @@
    }
   },
   "K-TLV-CMB": {
-   "2026-11": {
+   "2026-12": {
     "air": [
      "Etihad Airways"
     ],
-    "p": 3643.0,
-    "sep": true,
+    "p": 3001.0,
+    "sep": false,
     "via": [
      "AUH"
-    ]
-   },
-   "2026-12": {
-    "air": [
-     "Azerbaijan Airlines",
-     "SriLankan Airlines"
-    ],
-    "p": 2335.0,
-    "sep": true,
-    "via": [
-     "GYD",
-     "BOM"
     ]
    },
    "2027-01": {
@@ -1751,7 +1739,7 @@
      "Azerbaijan Airlines",
      "SriLankan Airlines"
     ],
-    "p": 2097.0,
+    "p": 2095.0,
     "sep": true,
     "via": [
      "GYD",
@@ -1763,7 +1751,7 @@
      "Azerbaijan Airlines",
      "SriLankan Airlines"
     ],
-    "p": 2097.0,
+    "p": 2094.0,
     "sep": true,
     "via": [
      "GYD",
@@ -1772,12 +1760,14 @@
    },
    "2027-03": {
     "air": [
-     "Air India Limited"
+     "Air India Limited",
+     "El Al Israel Airlines"
     ],
-    "p": 2697.0,
+    "p": 3003.0,
     "sep": true,
     "via": [
-     "DEL"
+     "DXB",
+     "BOM"
     ]
    },
    "2027-04": {
@@ -1785,7 +1775,7 @@
      "Air India Limited",
      "Azerbaijan Airlines"
     ],
-    "p": 2372.0,
+    "p": 2643.0,
     "sep": true,
     "via": [
      "GYD",
@@ -1794,30 +1784,31 @@
    },
    "2027-05": {
     "air": [
-     "Air India Limited"
+     "El Al Israel Airlines",
+     "SriLankan Airlines"
     ],
-    "p": 2984.0,
+    "p": 3278.0,
     "sep": true,
     "via": [
-     "DEL"
+     "DXB"
     ]
    },
    "2027-06": {
     "air": [
-     "Air India Limited"
+     "El Al Israel Airlines",
+     "SriLankan Airlines"
     ],
-    "p": 2984.0,
+    "p": 3272.0,
     "sep": true,
     "via": [
-     "DEL"
+     "DXB"
     ]
    },
    "2027-07": {
     "air": [
-     "El Al Israel Airlines",
-     "SriLankan Airlines"
+     "Fly Dubai"
     ],
-    "p": 3275.0,
+    "p": 3121.0,
     "sep": true,
     "via": [
      "DXB"
@@ -1825,13 +1816,13 @@
    },
    "2027-08": {
     "air": [
-     "El Al Israel Airlines",
-     "SriLankan Airlines"
+     "Fly Dubai"
     ],
-    "p": 3275.0,
-    "sep": true,
+    "p": 3050.0,
+    "sep": false,
     "via": [
-     "DXB"
+     "DXB",
+     "MLE"
     ]
    },
    "2027-09": {
@@ -1839,7 +1830,7 @@
      "El Al Israel Airlines",
      "SriLankan Airlines"
     ],
-    "p": 3612.0,
+    "p": 3210.0,
     "sep": true,
     "via": [
      "DXB"
@@ -3888,21 +3879,11 @@
    }
   },
   "K-TLV-HKG": {
-   "2026-11": {
-    "air": [
-     "Ethiopian Airlines"
-    ],
-    "p": 3671.0,
-    "sep": false,
-    "via": [
-     "ADD"
-    ]
-   },
    "2026-12": {
     "air": [
      "Air India Limited"
     ],
-    "p": 2816.0,
+    "p": 3401.0,
     "sep": false,
     "via": [
      "DEL"
@@ -3912,7 +3893,7 @@
     "air": [
      "Air India Limited"
     ],
-    "p": 2714.0,
+    "p": 3447.0,
     "sep": false,
     "via": [
      "DEL"
@@ -3920,19 +3901,19 @@
    },
    "2027-02": {
     "air": [
-     "Air India Limited"
+     "Ethiopian Airlines"
     ],
-    "p": 2787.0,
+    "p": 3567.0,
     "sep": false,
     "via": [
-     "DEL"
+     "ADD"
     ]
    },
    "2027-03": {
     "air": [
      "Air India Limited"
     ],
-    "p": 2827.0,
+    "p": 3441.0,
     "sep": false,
     "via": [
      "DEL"
@@ -3942,7 +3923,7 @@
     "air": [
      "Ethiopian Airlines"
     ],
-    "p": 3424.0,
+    "p": 3567.0,
     "sep": false,
     "via": [
      "ADD"
@@ -3953,7 +3934,7 @@
      "Ethiopian Airlines",
      "Thai Airways"
     ],
-    "p": 3918.0,
+    "p": 3924.0,
     "sep": true,
     "via": [
      "ADD",
@@ -3962,21 +3943,21 @@
    },
    "2027-06": {
     "air": [
-     "Air India Limited",
-     "Cathay Pacific"
+     "Thai Airways",
+     "Uzbekistan Airways"
     ],
-    "p": 4513.0,
+    "p": 4873.0,
     "sep": true,
     "via": [
-     "DEL",
-     "HAN"
+     "TAS",
+     "BKK"
     ]
    },
    "2027-07": {
     "air": [
      "Ethiopian Airlines"
     ],
-    "p": 3424.0,
+    "p": 3567.0,
     "sep": false,
     "via": [
      "ADD"
@@ -3984,10 +3965,10 @@
    },
    "2027-08": {
     "air": [
-     "Emirates",
+     "Cathay Pacific",
      "Ethiopian Airlines"
     ],
-    "p": 3887.0,
+    "p": 4231.0,
     "sep": true,
     "via": [
      "ADD",
@@ -3998,7 +3979,7 @@
     "air": [
      "Ethiopian Airlines"
     ],
-    "p": 3424.0,
+    "p": 3567.0,
     "sep": false,
     "via": [
      "ADD"
@@ -4120,21 +4101,11 @@
    }
   },
   "K-TLV-ICN": {
-   "2026-11": {
-    "air": [
-     "Uzbekistan Airways"
-    ],
-    "p": 3305.0,
-    "sep": false,
-    "via": [
-     "TAS"
-    ]
-   },
    "2026-12": {
     "air": [
      "LOT Polish Airlines"
     ],
-    "p": 3244.0,
+    "p": 3230.0,
     "sep": false,
     "via": [
      "WAW"
@@ -4142,44 +4113,39 @@
    },
    "2027-01": {
     "air": [
-     "ITA Airways",
-     "Lufthansa"
+     "LOT Polish Airlines"
     ],
-    "p": 3070.0,
+    "p": 3239.0,
     "sep": false,
     "via": [
-     "FCO",
-     "MUC"
+     "WAW"
     ]
    },
    "2027-02": {
     "air": [
-     "Azerbaijan Airlines",
-     "Uzbekistan Airways"
+     "LOT Polish Airlines"
     ],
-    "p": 3032.0,
-    "sep": true,
+    "p": 3141.0,
+    "sep": false,
     "via": [
-     "GYD",
-     "TAS"
+     "WAW"
     ]
    },
    "2027-03": {
     "air": [
-     "Arkia",
-     "Eastar Jet"
+     "Uzbekistan Airways"
     ],
-    "p": 3166.0,
-    "sep": true,
+    "p": 3333.0,
+    "sep": false,
     "via": [
-     "BKK"
+     "TAS"
     ]
    },
    "2027-04": {
     "air": [
      "Uzbekistan Airways"
     ],
-    "p": 3303.0,
+    "p": 3330.0,
     "sep": false,
     "via": [
      "TAS"
@@ -4189,7 +4155,7 @@
     "air": [
      "Uzbekistan Airways"
     ],
-    "p": 3303.0,
+    "p": 3347.0,
     "sep": false,
     "via": [
      "TAS"
@@ -4199,7 +4165,7 @@
     "air": [
      "Uzbekistan Airways"
     ],
-    "p": 3876.0,
+    "p": 3940.0,
     "sep": true,
     "via": [
      "TAS"
@@ -4209,8 +4175,8 @@
     "air": [
      "Uzbekistan Airways"
     ],
-    "p": 3876.0,
-    "sep": true,
+    "p": 3356.0,
+    "sep": false,
     "via": [
      "TAS"
     ]
@@ -4219,7 +4185,7 @@
     "air": [
      "Uzbekistan Airways"
     ],
-    "p": 3876.0,
+    "p": 3935.0,
     "sep": true,
     "via": [
      "TAS"
@@ -4229,7 +4195,7 @@
     "air": [
      "Uzbekistan Airways"
     ],
-    "p": 3303.0,
+    "p": 3333.0,
     "sep": false,
     "via": [
      "TAS"
@@ -4465,28 +4431,16 @@
    }
   },
   "K-TLV-KIX": {
-   "2026-11": {
-    "air": [
-     "Asiana Airlines",
-     "Uzbekistan Airways"
-    ],
-    "p": 4438.0,
-    "sep": true,
-    "via": [
-     "TAS",
-     "ICN"
-    ]
-   },
    "2026-12": {
     "air": [
-     "Air China",
-     "Iberia Airlines"
+     "ITA Airways",
+     "Japan Airlines"
     ],
-    "p": 3992.0,
+    "p": 4098.0,
     "sep": true,
     "via": [
-     "MAD",
-     "PEK"
+     "FCO",
+     "HND"
     ]
    },
    "2027-01": {
@@ -4494,7 +4448,7 @@
      "ITA Airways",
      "Japan Airlines"
     ],
-    "p": 4085.0,
+    "p": 4100.0,
     "sep": true,
     "via": [
      "FCO",
@@ -4506,7 +4460,7 @@
      "Air China",
      "LOT Polish Airlines"
     ],
-    "p": 3440.0,
+    "p": 3609.0,
     "sep": true,
     "via": [
      "WAW",
@@ -4516,12 +4470,12 @@
    "2027-03": {
     "air": [
      "Air China",
-     "LOT Polish Airlines"
+     "El Al Israel Airlines"
     ],
-    "p": 3610.0,
+    "p": 4523.0,
     "sep": true,
     "via": [
-     "WAW",
+     "MAD",
      "PEK"
     ]
    },
@@ -4530,7 +4484,7 @@
      "Japan Airlines",
      "LOT Polish Airlines"
     ],
-    "p": 4694.0,
+    "p": 4692.0,
     "sep": true,
     "via": [
      "WAW",
@@ -4539,50 +4493,48 @@
    },
    "2027-05": {
     "air": [
-     "Japan Airlines",
-     "LOT Polish Airlines"
+     "Etihad Airways"
     ],
-    "p": 4694.0,
-    "sep": true,
+    "p": 4584.0,
+    "sep": false,
     "via": [
-     "WAW",
-     "NRT"
+     "AUH"
     ]
    },
    "2027-06": {
     "air": [
-     "Korean Air",
-     "Uzbekistan Airways"
+     "Air China",
+     "LOT Polish Airlines"
     ],
-    "p": 4834.0,
+    "p": 4902.0,
     "sep": true,
     "via": [
-     "TAS",
-     "ICN"
+     "WAW",
+     "PEK"
     ]
    },
    "2027-07": {
     "air": [
-     "Japan Airlines",
-     "LOT Polish Airlines"
-    ],
-    "p": 4881.0,
-    "sep": true,
-    "via": [
-     "WAW",
-     "NRT"
-    ]
-   },
-   "2027-08": {
-    "air": [
      "Korean Air",
      "Uzbekistan Airways"
     ],
-    "p": 4997.0,
+    "p": 4836.0,
     "sep": true,
     "via": [
      "TAS",
      "ICN"
+    ]
+   },
+   "2027-08": {
+    "air": [
+     "Japan Airlines",
+     "Lufthansa"
+    ],
+    "p": 4864.0,
+    "sep": true,
+    "via": [
+     "FRA",
+     "HND"
     ]
    },
    "2027-09": {
@@ -4590,7 +4542,7 @@
      "Korean Air",
      "Uzbekistan Airways"
     ],
-    "p": 4997.0,
+    "p": 4992.0,
     "sep": true,
     "via": [
      "TAS",
@@ -4599,50 +4551,39 @@
    }
   },
   "K-TLV-KUL": {
-   "2026-11": {
-    "air": [
-     "Biman Bangladesh Airlines",
-     "El Al Israel Airlines"
-    ],
-    "p": 3381.0,
-    "sep": true,
-    "via": [
-     "FCO",
-     "DAC"
-    ]
-   },
    "2026-12": {
     "air": [
      "Air India Limited",
-     "Azerbaijan Airlines"
+     "Malaysia Airlines"
     ],
-    "p": 3030.0,
+    "p": 3258.0,
     "sep": true,
     "via": [
-     "GYD",
      "DEL"
     ]
    },
    "2027-01": {
     "air": [
-     "Air India Limited"
-    ],
-    "p": 2933.0,
-    "sep": true,
-    "via": [
-     "DEL"
-    ]
-   },
-   "2027-02": {
-    "air": [
      "Azerbaijan Airlines",
      "Malaysia Airlines"
     ],
-    "p": 2870.0,
+    "p": 3200.0,
     "sep": true,
     "via": [
      "GYD",
      "BOM"
+    ]
+   },
+   "2027-02": {
+    "air": [
+     "Air India Limited",
+     "El Al Israel Airlines"
+    ],
+    "p": 3280.0,
+    "sep": true,
+    "via": [
+     "DXB",
+     "DEL"
     ]
    },
    "2027-03": {
@@ -4650,7 +4591,7 @@
      "Air India Limited",
      "El Al Israel Airlines"
     ],
-    "p": 3006.0,
+    "p": 3276.0,
     "sep": true,
     "via": [
      "DXB",
@@ -4659,26 +4600,26 @@
    },
    "2027-04": {
     "air": [
-     "Azerbaijan Airlines",
-     "Malaysia Airlines"
+     "Air India Limited",
+     "Azerbaijan Airlines"
     ],
-    "p": 2913.0,
+    "p": 2886.0,
     "sep": true,
     "via": [
      "GYD",
-     "BOM"
+     "DEL"
     ]
    },
    "2027-05": {
     "air": [
-     "Air India Limited",
-     "El Al Israel Airlines"
+     "Ethiopian Airlines",
+     "Thai Airways"
     ],
-    "p": 3484.0,
+    "p": 3563.0,
     "sep": true,
     "via": [
-     "DXB",
-     "DEL"
+     "ADD",
+     "BKK"
     ]
    },
    "2027-06": {
@@ -4686,7 +4627,7 @@
      "Air India Limited",
      "El Al Israel Airlines"
     ],
-    "p": 3478.0,
+    "p": 3516.0,
     "sep": true,
     "via": [
      "DXB",
@@ -4698,7 +4639,7 @@
      "Air India Limited",
      "El Al Israel Airlines"
     ],
-    "p": 3275.0,
+    "p": 3280.0,
     "sep": true,
     "via": [
      "DXB",
@@ -4710,7 +4651,7 @@
      "Ethiopian Airlines",
      "Malaysia Airlines"
     ],
-    "p": 3617.0,
+    "p": 3613.0,
     "sep": true,
     "via": [
      "ADD",
@@ -4722,7 +4663,7 @@
      "Ethiopian Airlines",
      "Malaysia Airlines"
     ],
-    "p": 3617.0,
+    "p": 3613.0,
     "sep": true,
     "via": [
      "ADD",
@@ -5404,23 +5345,11 @@
    }
   },
   "K-TLV-MLE": {
-   "2026-11": {
-    "air": [
-     "Aegean",
-     "Etihad Airways"
-    ],
-    "p": 4581.0,
-    "sep": true,
-    "via": [
-     "ATH",
-     "AUH"
-    ]
-   },
    "2026-12": {
     "air": [
      "Fly Dubai"
     ],
-    "p": 3371.0,
+    "p": 3391.0,
     "sep": true,
     "via": [
      "DXB"
@@ -5428,19 +5357,19 @@
    },
    "2027-01": {
     "air": [
-     "Air India Limited"
+     "Fly Dubai"
     ],
-    "p": 3381.0,
+    "p": 3384.0,
     "sep": true,
     "via": [
-     "DEL"
+     "DXB"
     ]
    },
    "2027-02": {
     "air": [
      "Fly Dubai"
     ],
-    "p": 3388.0,
+    "p": 3384.0,
     "sep": true,
     "via": [
      "DXB"
@@ -5450,7 +5379,7 @@
     "air": [
      "Fly Dubai"
     ],
-    "p": 3372.0,
+    "p": 3361.0,
     "sep": true,
     "via": [
      "DXB"
@@ -5459,95 +5388,83 @@
    "2027-04": {
     "air": [
      "Air India Limited",
-     "Azerbaijan Airlines"
+     "El Al Israel Airlines"
     ],
-    "p": 3738.0,
+    "p": 4240.0,
     "sep": true,
     "via": [
-     "GYD",
+     "DXB",
      "DEL"
     ]
    },
    "2027-05": {
     "air": [
-     "Air India Limited"
+     "Air India Limited",
+     "El Al Israel Airlines"
     ],
-    "p": 3628.0,
+    "p": 4171.0,
     "sep": true,
     "via": [
+     "DXB",
      "DEL"
     ]
    },
    "2027-06": {
     "air": [
-     "Air India Limited",
-     "China Southern Airlines"
+     "El Al Israel Airlines",
+     "Etihad Airways"
     ],
-    "p": 4287.0,
+    "p": 4510.0,
     "sep": true,
     "via": [
-     "DEL",
-     "CMB"
+     "FCO",
+     "AUH"
     ]
    },
    "2027-07": {
     "air": [
-     "China Southern Airlines",
-     "El Al Israel Airlines",
-     "SriLankan Airlines"
+     "Air India Limited",
+     "Ethiopian Airlines"
     ],
-    "p": 4668.0,
+    "p": 4427.0,
     "sep": true,
     "via": [
-     "DXB",
-     "CMB"
+     "ADD",
+     "DEL"
     ]
    },
    "2027-08": {
     "air": [
-     "China Southern Airlines",
-     "El Al Israel Airlines",
-     "SriLankan Airlines"
-    ],
-    "p": 4668.0,
-    "sep": true,
-    "via": [
-     "DXB",
-     "CMB"
-    ]
-   },
-   "2027-09": {
-    "air": [
      "Air India Limited",
      "El Al Israel Airlines"
     ],
-    "p": 4502.0,
+    "p": 4352.0,
     "sep": true,
     "via": [
      "DXB",
      "DEL"
+    ]
+   },
+   "2027-09": {
+    "air": [
+     "Etihad Airways",
+     "ITA Airways"
+    ],
+    "p": 4350.0,
+    "sep": true,
+    "via": [
+     "FCO",
+     "AUH"
     ]
    }
   },
   "K-TLV-MNL": {
-   "2026-11": {
-    "air": [
-     "Aegean",
-     "Etihad Airways"
-    ],
-    "p": 3599.0,
-    "sep": true,
-    "via": [
-     "ATH",
-     "AUH"
-    ]
-   },
    "2026-12": {
     "air": [
      "Air India Limited"
     ],
-    "p": 2625.0,
-    "sep": true,
+    "p": 2878.0,
+    "sep": false,
     "via": [
      "DEL"
     ]
@@ -5557,7 +5474,7 @@
      "Aegean",
      "Gulf Air Bahrain"
     ],
-    "p": 2500.0,
+    "p": 2573.0,
     "sep": true,
     "via": [
      "ATH",
@@ -5569,7 +5486,7 @@
      "Aegean",
      "Gulf Air Bahrain"
     ],
-    "p": 2500.0,
+    "p": 2567.0,
     "sep": true,
     "via": [
      "ATH",
@@ -5578,12 +5495,14 @@
    },
    "2027-03": {
     "air": [
-     "Air India Limited"
+     "Aegean",
+     "Gulf Air Bahrain"
     ],
-    "p": 2700.0,
-    "sep": false,
+    "p": 2507.0,
+    "sep": true,
     "via": [
-     "DEL"
+     "ATH",
+     "BAH"
     ]
    },
    "2027-04": {
@@ -5591,7 +5510,7 @@
      "El Al Israel Airlines",
      "Gulf Air Bahrain"
     ],
-    "p": 2584.0,
+    "p": 2600.0,
     "sep": true,
     "via": [
      "ATH",
@@ -5600,22 +5519,26 @@
    },
    "2027-05": {
     "air": [
-     "Air India Limited"
+     "Aegean",
+     "Gulf Air Bahrain"
     ],
-    "p": 2959.0,
+    "p": 2449.0,
     "sep": true,
     "via": [
-     "DEL"
+     "ATH",
+     "BAH"
     ]
    },
    "2027-06": {
     "air": [
-     "Air India Limited"
+     "Aegean",
+     "Gulf Air Bahrain"
     ],
-    "p": 2976.0,
+    "p": 3113.0,
     "sep": true,
     "via": [
-     "DEL"
+     "ATH",
+     "BAH"
     ]
    },
    "2027-07": {
@@ -5623,7 +5546,7 @@
      "Air India Limited",
      "El Al Israel Airlines"
     ],
-    "p": 3940.0,
+    "p": 4000.0,
     "sep": true,
     "via": [
      "DXB",
@@ -5632,20 +5555,21 @@
    },
    "2027-08": {
     "air": [
-     "Ethiopian Airlines"
+     "Air India Limited",
+     "El Al Israel Airlines"
     ],
-    "p": 3407.0,
-    "sep": false,
+    "p": 3928.0,
+    "sep": true,
     "via": [
-     "ADD",
-     "HKG"
+     "DXB",
+     "DEL"
     ]
    },
    "2027-09": {
     "air": [
      "Ethiopian Airlines"
     ],
-    "p": 3407.0,
+    "p": 3549.0,
     "sep": false,
     "via": [
      "ADD",
@@ -5654,32 +5578,21 @@
    }
   },
   "K-TLV-MRU": {
-   "2026-11": {
-    "air": [
-     "Swiss International Air Lines"
-    ],
-    "p": 4595.0,
-    "sep": false,
-    "via": [
-     "ZRH",
-     "VIE"
-    ]
-   },
    "2026-12": {
     "air": [
-     "ITA Airways"
+     "Air Seychelles"
     ],
-    "p": 3330.0,
+    "p": 3466.0,
     "sep": false,
     "via": [
-     "FCO"
+     "SEZ"
     ]
    },
    "2027-01": {
     "air": [
      "Air Seychelles"
     ],
-    "p": 3151.0,
+    "p": 3179.0,
     "sep": false,
     "via": [
      "SEZ"
@@ -5689,7 +5602,7 @@
     "air": [
      "Air Seychelles"
     ],
-    "p": 3427.0,
+    "p": 3178.0,
     "sep": false,
     "via": [
      "SEZ"
@@ -5699,7 +5612,7 @@
     "air": [
      "Air Seychelles"
     ],
-    "p": 3492.0,
+    "p": 3483.0,
     "sep": true,
     "via": [
      "SEZ"
@@ -5708,12 +5621,12 @@
    "2027-04": {
     "air": [
      "Air India Limited",
-     "Azerbaijan Airlines"
+     "El Al Israel Airlines"
     ],
-    "p": 3543.0,
+    "p": 3972.0,
     "sep": true,
     "via": [
-     "GYD",
+     "DXB",
      "BOM"
     ]
    },
@@ -5721,7 +5634,7 @@
     "air": [
      "Air Seychelles"
     ],
-    "p": 3478.0,
+    "p": 3483.0,
     "sep": true,
     "via": [
      "SEZ"
@@ -5731,7 +5644,7 @@
     "air": [
      "Air Seychelles"
     ],
-    "p": 3588.0,
+    "p": 3593.0,
     "sep": true,
     "via": [
      "SEZ"
@@ -5741,7 +5654,7 @@
     "air": [
      "Air Seychelles"
     ],
-    "p": 3492.0,
+    "p": 3483.0,
     "sep": true,
     "via": [
      "SEZ"
@@ -5751,7 +5664,7 @@
     "air": [
      "Air Seychelles"
     ],
-    "p": 3492.0,
+    "p": 3479.0,
     "sep": true,
     "via": [
      "SEZ"
@@ -5761,7 +5674,7 @@
     "air": [
      "Air Seychelles"
     ],
-    "p": 3574.0,
+    "p": 3593.0,
     "sep": true,
     "via": [
      "SEZ"
@@ -6209,38 +6122,28 @@
    }
   },
   "K-TLV-NRT": {
-   "2026-11": {
-    "air": [
-     "Asiana Airlines",
-     "Uzbekistan Airways"
-    ],
-    "p": 4638.0,
-    "sep": true,
-    "via": [
-     "TAS",
-     "ICN"
-    ]
-   },
    "2026-12": {
     "air": [
-     "Ethiopian Airlines"
+     "Aegean",
+     "Etihad Airways"
     ],
-    "p": 3686.0,
-    "sep": false,
+    "p": 3789.0,
+    "sep": true,
     "via": [
-     "ADD",
-     "ICN"
+     "ATH",
+     "AUH"
     ]
    },
    "2027-01": {
     "air": [
-     "Ethiopian Airlines"
+     "Aegean",
+     "Swiss International Air Lines"
     ],
-    "p": 3431.0,
+    "p": 3150.0,
     "sep": false,
     "via": [
-     "ADD",
-     "ICN"
+     "ATH",
+     "ZRH"
     ]
    },
    "2027-02": {
@@ -6248,7 +6151,7 @@
      "Aegean",
      "Swiss International Air Lines"
     ],
-    "p": 3147.0,
+    "p": 3146.0,
     "sep": false,
     "via": [
      "ATH",
@@ -6259,7 +6162,7 @@
     "air": [
      "Ethiopian Airlines"
     ],
-    "p": 3688.0,
+    "p": 3842.0,
     "sep": false,
     "via": [
      "ADD",
@@ -6270,7 +6173,7 @@
     "air": [
      "Swiss International Air Lines"
     ],
-    "p": 4011.0,
+    "p": 3832.0,
     "sep": false,
     "via": [
      "ZRH"
@@ -6278,58 +6181,60 @@
    },
    "2027-05": {
     "air": [
-     "Ethiopian Airlines"
+     "Aegean",
+     "Swiss International Air Lines"
     ],
-    "p": 3688.0,
+    "p": 3418.0,
     "sep": false,
     "via": [
-     "ADD",
-     "ICN"
+     "ATH",
+     "ZRH"
     ]
    },
    "2027-06": {
     "air": [
-     "Austrian Airlines"
+     "LOT Polish Airlines"
     ],
-    "p": 4328.0,
+    "p": 4151.0,
     "sep": false,
     "via": [
-     "VIE"
+     "WAW"
     ]
    },
    "2027-07": {
     "air": [
-     "Ethiopian Airlines"
+     "Aegean",
+     "Austrian Airlines"
     ],
-    "p": 3688.0,
+    "p": 3605.0,
     "sep": false,
     "via": [
-     "ADD",
-     "ICN"
+     "ATH",
+     "VIE"
     ]
    },
    "2027-08": {
     "air": [
      "Aegean",
-     "Austrian Airlines"
+     "Etihad Airways"
     ],
-    "p": 3877.0,
-    "sep": false,
+    "p": 4124.0,
+    "sep": true,
     "via": [
      "ATH",
-     "VIE"
+     "AUH"
     ]
    },
    "2027-09": {
     "air": [
      "Aegean",
-     "LOT Polish Airlines"
+     "Etihad Airways"
     ],
-    "p": 4094.0,
+    "p": 3760.0,
     "sep": true,
     "via": [
      "ATH",
-     "WAW"
+     "AUH"
     ]
    }
   },
@@ -6440,21 +6345,11 @@
    }
   },
   "K-TLV-PEK": {
-   "2026-11": {
-    "air": [
-     "Azerbaijan Airlines"
-    ],
-    "p": 3648.0,
-    "sep": false,
-    "via": [
-     "GYD"
-    ]
-   },
    "2026-12": {
     "air": [
      "Azerbaijan Airlines"
     ],
-    "p": 2208.0,
+    "p": 2378.0,
     "sep": false,
     "via": [
      "GYD"
@@ -6464,8 +6359,8 @@
     "air": [
      "Azerbaijan Airlines"
     ],
-    "p": 2774.0,
-    "sep": true,
+    "p": 3081.0,
+    "sep": false,
     "via": [
      "GYD"
     ]
@@ -6474,7 +6369,7 @@
     "air": [
      "Azerbaijan Airlines"
     ],
-    "p": 2617.0,
+    "p": 3079.0,
     "sep": false,
     "via": [
      "GYD"
@@ -6482,37 +6377,38 @@
    },
    "2027-03": {
     "air": [
-     "Air China",
-     "Arkia"
+     "Aegean",
+     "Royal Jordanian"
     ],
-    "p": 3912.0,
+    "p": 3848.0,
     "sep": true,
     "via": [
-     "BKK"
+     "ATH",
+     "AMM"
     ]
    },
    "2027-04": {
     "air": [
-     "Air China",
-     "Azerbaijan Airlines"
+     "Cyprus Airways",
+     "Royal Jordanian"
     ],
-    "p": 3466.0,
+    "p": 3167.0,
     "sep": true,
     "via": [
-     "GYD",
-     "TAS"
+     "LCA",
+     "AMM"
     ]
    },
    "2027-05": {
     "air": [
-     "Aegean",
-     "Ethiopian Airlines"
+     "Cyprus Airways",
+     "Royal Jordanian"
     ],
-    "p": 3630.0,
+    "p": 3186.0,
     "sep": true,
     "via": [
-     "ATH",
-     "ADD"
+     "LCA",
+     "AMM"
     ]
    },
    "2027-06": {
@@ -6520,7 +6416,7 @@
      "Hainan Airlines",
      "LOT Polish Airlines"
     ],
-    "p": 4204.0,
+    "p": 4208.0,
     "sep": true,
     "via": [
      "WAW",
@@ -6529,38 +6425,38 @@
    },
    "2027-07": {
     "air": [
-     "Aegean",
-     "Ethiopian Airlines"
+     "Korean Air",
+     "Uzbekistan Airways"
     ],
-    "p": 4619.0,
+    "p": 4992.0,
     "sep": true,
     "via": [
-     "ATH",
-     "ADD"
+     "TAS",
+     "ICN"
     ]
    },
    "2027-08": {
     "air": [
-     "Condor",
-     "MIAT Mongolian Airlines"
+     "Aegean",
+     "Egyptair"
     ],
-    "p": 4614.0,
+    "p": 4577.0,
     "sep": true,
     "via": [
-     "FRA",
-     "UBN"
+     "ATH",
+     "CAI"
     ]
    },
    "2027-09": {
     "air": [
-     "Hainan Airlines",
-     "LOT Polish Airlines"
+     "Condor",
+     "MIAT Mongolian Airlines"
     ],
-    "p": 4172.0,
+    "p": 4201.0,
     "sep": true,
     "via": [
-     "WAW",
-     "BRU"
+     "FRA",
+     "UBN"
     ]
    }
   },
@@ -6667,24 +6563,12 @@
    }
   },
   "K-TLV-PVG": {
-   "2026-11": {
-    "air": [
-     "Aegean",
-     "Etihad Airways"
-    ],
-    "p": 3920.0,
-    "sep": true,
-    "via": [
-     "ATH",
-     "AUH"
-    ]
-   },
    "2026-12": {
     "air": [
      "Aegean",
      "Gulf Air Bahrain"
     ],
-    "p": 2961.0,
+    "p": 3040.0,
     "sep": true,
     "via": [
      "ATH",
@@ -6696,7 +6580,7 @@
      "Aegean",
      "Gulf Air Bahrain"
     ],
-    "p": 2887.0,
+    "p": 2957.0,
     "sep": true,
     "via": [
      "ATH",
@@ -6705,12 +6589,14 @@
    },
    "2027-02": {
     "air": [
-     "Air India Limited"
+     "Aegean",
+     "Gulf Air Bahrain"
     ],
-    "p": 3414.0,
+    "p": 2935.0,
     "sep": true,
     "via": [
-     "DEL"
+     "ATH",
+     "BAH"
     ]
    },
    "2027-03": {
@@ -6718,7 +6604,7 @@
      "Aegean",
      "Gulf Air Bahrain"
     ],
-    "p": 2817.0,
+    "p": 2876.0,
     "sep": true,
     "via": [
      "ATH",
@@ -6730,7 +6616,7 @@
      "Azerbaijan Airlines",
      "China Eastern Airlines"
     ],
-    "p": 3386.0,
+    "p": 3865.0,
     "sep": true,
     "via": [
      "GYD",
@@ -6740,44 +6626,42 @@
    "2027-05": {
     "air": [
      "Aegean",
-     "Austrian Airlines"
+     "Gulf Air Bahrain"
     ],
-    "p": 4108.0,
+    "p": 2847.0,
     "sep": true,
     "via": [
      "ATH",
-     "VIE"
+     "BAH"
     ]
    },
    "2027-06": {
     "air": [
-     "Juneyao Airlines",
-     "LOT Polish Airlines"
+     "Austrian Airlines"
     ],
-    "p": 4130.0,
-    "sep": true,
+    "p": 3831.0,
+    "sep": false,
     "via": [
-     "WAW",
-     "BRU"
+     "VIE"
     ]
    },
    "2027-07": {
     "air": [
-     "Air India Limited",
-     "Ethiopian Airlines"
+     "China Eastern Airlines",
+     "Uzbekistan Airways"
     ],
-    "p": 4628.0,
+    "p": 4664.0,
     "sep": true,
     "via": [
-     "ADD",
-     "DEL"
+     "TAS",
+     "ICN"
     ]
    },
    "2027-08": {
     "air": [
      "Swiss International Air Lines"
     ],
-    "p": 4174.0,
+    "p": 4186.0,
     "sep": false,
     "via": [
      "ZRH"
@@ -6787,7 +6671,7 @@
     "air": [
      "Austrian Airlines"
     ],
-    "p": 4166.0,
+    "p": 4160.0,
     "sep": false,
     "via": [
      "VIE"
@@ -6897,31 +6781,21 @@
    }
   },
   "K-TLV-SEZ": {
-   "2026-11": {
+   "2026-12": {
     "air": [
      "Etihad Airways"
     ],
-    "p": 3823.0,
+    "p": 2570.0,
     "sep": false,
     "via": [
      "AUH"
-    ]
-   },
-   "2026-12": {
-    "air": [
-     "Ethiopian Airlines"
-    ],
-    "p": 2293.0,
-    "sep": false,
-    "via": [
-     "ADD"
     ]
    },
    "2027-01": {
     "air": [
      "Air Seychelles"
     ],
-    "p": 2183.0,
+    "p": 2194.0,
     "sep": false,
     "via": []
    },
@@ -6929,7 +6803,7 @@
     "air": [
      "Air Seychelles"
     ],
-    "p": 2182.0,
+    "p": 2179.0,
     "sep": false,
     "via": []
    },
@@ -6937,7 +6811,7 @@
     "air": [
      "Ethiopian Airlines"
     ],
-    "p": 2392.0,
+    "p": 2391.0,
     "sep": false,
     "via": [
      "ADD"
@@ -6947,7 +6821,7 @@
     "air": [
      "Ethiopian Airlines"
     ],
-    "p": 2295.0,
+    "p": 2391.0,
     "sep": false,
     "via": [
      "ADD"
@@ -6957,7 +6831,7 @@
     "air": [
      "Ethiopian Airlines"
     ],
-    "p": 2295.0,
+    "p": 2483.0,
     "sep": false,
     "via": [
      "ADD"
@@ -6967,7 +6841,7 @@
     "air": [
      "Air Seychelles"
     ],
-    "p": 3279.0,
+    "p": 3277.0,
     "sep": true,
     "via": []
    },
@@ -6975,25 +6849,23 @@
     "air": [
      "Air Seychelles"
     ],
-    "p": 3264.0,
+    "p": 3268.0,
     "sep": true,
     "via": []
    },
    "2027-08": {
     "air": [
-     "Ethiopian Airlines"
+     "Air Seychelles"
     ],
-    "p": 2392.0,
-    "sep": false,
-    "via": [
-     "ADD"
-    ]
+    "p": 3268.0,
+    "sep": true,
+    "via": []
    },
    "2027-09": {
     "air": [
      "Ethiopian Airlines"
     ],
-    "p": 2295.0,
+    "p": 2492.0,
     "sep": false,
     "via": [
      "ADD"
@@ -7195,7 +7067,7 @@
     "air": [
      "Ethiopian Airlines"
     ],
-    "p": 3443.0,
+    "p": 3587.0,
     "sep": false,
     "via": [
      "ADD"
@@ -7203,21 +7075,19 @@
    },
    "2027-08": {
     "air": [
-     "Ethiopian Airlines",
-     "Thai Airways"
+     "Ethiopian Airlines"
     ],
-    "p": 4220.0,
-    "sep": true,
+    "p": 3587.0,
+    "sep": false,
     "via": [
-     "ADD",
-     "BKK"
+     "ADD"
     ]
    },
    "2027-09": {
     "air": [
      "Ethiopian Airlines"
     ],
-    "p": 3443.0,
+    "p": 3587.0,
     "sep": false,
     "via": [
      "ADD"
@@ -7225,124 +7095,126 @@
    }
   },
   "K-TLV-SYD": {
-   "2026-11": {
-    "air": [
-     "Tway Airlines",
-     "Uzbekistan Airways"
-    ],
-    "p": 6555.0,
-    "sep": true,
-    "via": [
-     "TAS",
-     "ICN"
-    ]
-   },
    "2026-12": {
     "air": [
-     "Air India Limited"
+     "Air India Limited",
+     "Condor"
     ],
-    "p": 4917.0,
+    "p": 5996.0,
     "sep": true,
     "via": [
+     "FRA",
      "DEL"
     ]
    },
    "2027-01": {
     "air": [
-     "Etihad Airways"
+     "Air India Limited",
+     "Lufthansa"
     ],
-    "p": 6537.0,
-    "sep": false,
+    "p": 5462.0,
+    "sep": true,
     "via": [
-     "AUH"
+     "FRA",
+     "DEL"
     ]
    },
    "2027-02": {
     "air": [
-     "Air India Limited"
+     "Air China",
+     "Iberia Airlines"
     ],
-    "p": 5059.0,
+    "p": 5989.0,
     "sep": true,
     "via": [
-     "DEL"
+     "MAD",
+     "PEK"
     ]
    },
    "2027-03": {
     "air": [
-     "Air India Limited"
+     "Air India Limited",
+     "Lufthansa"
     ],
-    "p": 5299.0,
+    "p": 5898.0,
     "sep": true,
     "via": [
+     "FRA",
      "DEL"
     ]
    },
    "2027-04": {
     "air": [
-     "Air India Limited"
+     "Arkia",
+     "VietJet Air",
+     "Vietnam Airlines"
     ],
-    "p": 4921.0,
+    "p": 5822.0,
     "sep": true,
     "via": [
-     "DEL"
+     "HAN",
+     "SGN"
     ]
    },
    "2027-05": {
     "air": [
-     "Air India Limited"
+     "Austrian Airlines"
     ],
-    "p": 5228.0,
-    "sep": true,
+    "p": 5659.0,
+    "sep": false,
     "via": [
-     "DEL"
+     "VIE",
+     "BKK"
     ]
    },
    "2027-06": {
     "air": [
-     "Air India Limited"
+     "Air India Limited",
+     "El Al Israel Airlines"
     ],
-    "p": 5301.0,
+    "p": 5913.0,
     "sep": true,
     "via": [
+     "DXB",
      "DEL"
     ]
    },
    "2027-07": {
     "air": [
-     "Arkia",
+     "El Al Israel Airlines",
      "VietJet Air",
      "Vietnam Airlines"
     ],
-    "p": 5812.0,
+    "p": 6145.0,
     "sep": true,
     "via": [
-     "HAN",
+     "BKK",
      "SGN"
     ]
    },
    "2027-08": {
     "air": [
-     "Arkia",
-     "VietJet Air",
-     "Vietnam Airlines"
+     "El Al Israel Airlines",
+     "Thai Airways",
+     "VietJet Air"
     ],
-    "p": 5797.0,
+    "p": 6188.0,
     "sep": true,
     "via": [
-     "HAN",
+     "BKK",
      "SGN"
     ]
    },
    "2027-09": {
     "air": [
-     "Arkia",
+     "El Al Israel Airlines",
      "VietJet Air",
      "Vietnam Airlines"
     ],
-    "p": 6037.0,
+    "p": 6156.0,
     "sep": true,
     "via": [
-     "HAN",
+     "BKK",
      "SGN"
     ]
    }
@@ -8361,16 +8233,16 @@
   "K-ALL-CDG-M2027-07": "2026-12-01T09:36:33+00:00",
   "K-ALL-CDG-M2027-08": "2026-12-01T09:36:50+00:00",
   "K-ALL-CDG-M2027-09": "2026-12-01T09:37:14+00:00",
-  "K-ALL-CMB-M2026-12": "2026-11-30T20:31:43+00:00",
-  "K-ALL-CMB-M2027-01": "2026-11-30T20:31:56+00:00",
-  "K-ALL-CMB-M2027-02": "2026-11-30T20:32:20+00:00",
-  "K-ALL-CMB-M2027-03": "2026-11-30T20:32:40+00:00",
-  "K-ALL-CMB-M2027-04": "2026-11-30T20:33:00+00:00",
-  "K-ALL-CMB-M2027-05": "2026-11-30T20:33:16+00:00",
-  "K-ALL-CMB-M2027-06": "2026-11-30T20:33:33+00:00",
-  "K-ALL-CMB-M2027-07": "2026-11-30T20:33:54+00:00",
-  "K-ALL-CMB-M2027-08": "2026-11-30T20:34:16+00:00",
-  "K-ALL-CMB-M2027-09": "2026-11-30T20:34:37+00:00",
+  "K-ALL-CMB-M2026-12": "2026-12-02T15:09:07+00:00",
+  "K-ALL-CMB-M2027-01": "2026-12-02T15:09:30+00:00",
+  "K-ALL-CMB-M2027-02": "2026-12-02T15:09:52+00:00",
+  "K-ALL-CMB-M2027-03": "2026-12-02T15:10:11+00:00",
+  "K-ALL-CMB-M2027-04": "2026-12-02T15:10:30+00:00",
+  "K-ALL-CMB-M2027-05": "2026-12-02T15:10:50+00:00",
+  "K-ALL-CMB-M2027-06": "2026-12-02T15:11:12+00:00",
+  "K-ALL-CMB-M2027-07": "2026-12-02T15:11:32+00:00",
+  "K-ALL-CMB-M2027-08": "2026-12-02T15:11:52+00:00",
+  "K-ALL-CMB-M2027-09": "2026-12-02T15:12:09+00:00",
   "K-ALL-CMN-M2026-12": "2026-12-02T13:52:17+00:00",
   "K-ALL-CMN-M2027-01": "2026-12-02T13:52:38+00:00",
   "K-ALL-CMN-M2027-02": "2026-12-02T13:53:01+00:00",
@@ -8551,16 +8423,16 @@
   "K-ALL-HEL-M2027-07": "2026-12-02T01:15:54+00:00",
   "K-ALL-HEL-M2027-08": "2026-12-02T01:16:17+00:00",
   "K-ALL-HEL-M2027-09": "2026-12-02T01:16:42+00:00",
-  "K-ALL-HKG-M2026-12": "2026-11-30T19:04:09+00:00",
-  "K-ALL-HKG-M2027-01": "2026-11-30T19:04:31+00:00",
-  "K-ALL-HKG-M2027-02": "2026-11-30T19:04:54+00:00",
-  "K-ALL-HKG-M2027-03": "2026-11-30T19:05:16+00:00",
-  "K-ALL-HKG-M2027-04": "2026-11-30T19:05:41+00:00",
-  "K-ALL-HKG-M2027-05": "2026-11-30T19:06:03+00:00",
-  "K-ALL-HKG-M2027-06": "2026-11-30T19:06:22+00:00",
-  "K-ALL-HKG-M2027-07": "2026-11-30T19:06:38+00:00",
-  "K-ALL-HKG-M2027-08": "2026-11-30T19:06:56+00:00",
-  "K-ALL-HKG-M2027-09": "2026-11-30T19:07:15+00:00",
+  "K-ALL-HKG-M2026-12": "2026-12-02T14:44:56+00:00",
+  "K-ALL-HKG-M2027-01": "2026-12-02T14:45:17+00:00",
+  "K-ALL-HKG-M2027-02": "2026-12-02T14:45:40+00:00",
+  "K-ALL-HKG-M2027-03": "2026-12-02T14:46:00+00:00",
+  "K-ALL-HKG-M2027-04": "2026-12-02T14:46:20+00:00",
+  "K-ALL-HKG-M2027-05": "2026-12-02T14:46:41+00:00",
+  "K-ALL-HKG-M2027-06": "2026-12-02T14:47:00+00:00",
+  "K-ALL-HKG-M2027-07": "2026-12-02T14:47:19+00:00",
+  "K-ALL-HKG-M2027-08": "2026-12-02T14:47:40+00:00",
+  "K-ALL-HKG-M2027-09": "2026-12-02T14:47:59+00:00",
   "K-ALL-HKT-M2026-12": "2026-12-02T14:02:58+00:00",
   "K-ALL-HKT-M2027-01": "2026-12-02T14:03:19+00:00",
   "K-ALL-HKT-M2027-02": "2026-12-02T14:24:54+00:00",
@@ -8571,16 +8443,16 @@
   "K-ALL-HKT-M2027-07": "2026-12-02T14:26:39+00:00",
   "K-ALL-HKT-M2027-08": "2026-12-02T14:26:56+00:00",
   "K-ALL-HKT-M2027-09": "2026-12-02T14:27:19+00:00",
-  "K-ALL-ICN-M2026-12": "2026-11-30T20:24:33+00:00",
-  "K-ALL-ICN-M2027-01": "2026-11-30T20:24:55+00:00",
-  "K-ALL-ICN-M2027-02": "2026-11-30T20:25:19+00:00",
-  "K-ALL-ICN-M2027-03": "2026-11-30T20:25:36+00:00",
-  "K-ALL-ICN-M2027-04": "2026-11-30T20:26:02+00:00",
-  "K-ALL-ICN-M2027-05": "2026-11-30T20:26:22+00:00",
-  "K-ALL-ICN-M2027-06": "2026-11-30T20:26:45+00:00",
-  "K-ALL-ICN-M2027-07": "2026-11-30T20:27:05+00:00",
-  "K-ALL-ICN-M2027-08": "2026-11-30T20:27:25+00:00",
-  "K-ALL-ICN-M2027-09": "2026-11-30T20:27:50+00:00",
+  "K-ALL-ICN-M2026-12": "2026-12-02T15:02:12+00:00",
+  "K-ALL-ICN-M2027-01": "2026-12-02T15:02:32+00:00",
+  "K-ALL-ICN-M2027-02": "2026-12-02T15:02:56+00:00",
+  "K-ALL-ICN-M2027-03": "2026-12-02T15:03:12+00:00",
+  "K-ALL-ICN-M2027-04": "2026-12-02T15:03:36+00:00",
+  "K-ALL-ICN-M2027-05": "2026-12-02T15:03:52+00:00",
+  "K-ALL-ICN-M2027-06": "2026-12-02T15:04:14+00:00",
+  "K-ALL-ICN-M2027-07": "2026-12-02T15:04:34+00:00",
+  "K-ALL-ICN-M2027-08": "2026-12-02T15:04:50+00:00",
+  "K-ALL-ICN-M2027-09": "2026-12-02T15:05:10+00:00",
   "K-ALL-JNB-M2026-12": "2026-11-30T21:19:40+00:00",
   "K-ALL-JNB-M2027-01": "2026-11-30T21:20:03+00:00",
   "K-ALL-JNB-M2027-02": "2026-11-30T21:21:02+00:00",
@@ -8591,26 +8463,26 @@
   "K-ALL-JNB-M2027-07": "2026-11-30T21:23:16+00:00",
   "K-ALL-JNB-M2027-08": "2026-11-30T21:24:11+00:00",
   "K-ALL-JNB-M2027-09": "2026-11-30T21:24:34+00:00",
-  "K-ALL-KIX-M2026-12": "2026-11-30T19:28:36+00:00",
-  "K-ALL-KIX-M2027-01": "2026-11-30T19:28:56+00:00",
-  "K-ALL-KIX-M2027-02": "2026-11-30T19:29:20+00:00",
-  "K-ALL-KIX-M2027-03": "2026-11-30T20:21:59+00:00",
-  "K-ALL-KIX-M2027-04": "2026-11-30T20:22:21+00:00",
-  "K-ALL-KIX-M2027-05": "2026-11-30T20:22:39+00:00",
-  "K-ALL-KIX-M2027-06": "2026-11-30T20:23:04+00:00",
-  "K-ALL-KIX-M2027-07": "2026-11-30T20:23:25+00:00",
-  "K-ALL-KIX-M2027-08": "2026-11-30T20:23:45+00:00",
-  "K-ALL-KIX-M2027-09": "2026-11-30T20:24:08+00:00",
-  "K-ALL-KUL-M2026-12": "2026-11-30T19:00:25+00:00",
-  "K-ALL-KUL-M2027-01": "2026-11-30T19:00:46+00:00",
-  "K-ALL-KUL-M2027-02": "2026-11-30T19:01:09+00:00",
-  "K-ALL-KUL-M2027-03": "2026-11-30T19:01:31+00:00",
-  "K-ALL-KUL-M2027-04": "2026-11-30T19:01:55+00:00",
-  "K-ALL-KUL-M2027-05": "2026-11-30T19:02:18+00:00",
-  "K-ALL-KUL-M2027-06": "2026-11-30T19:02:43+00:00",
-  "K-ALL-KUL-M2027-07": "2026-11-30T19:03:05+00:00",
-  "K-ALL-KUL-M2027-08": "2026-11-30T19:03:23+00:00",
-  "K-ALL-KUL-M2027-09": "2026-11-30T19:03:46+00:00",
+  "K-ALL-KIX-M2026-12": "2026-12-02T14:58:42+00:00",
+  "K-ALL-KIX-M2027-01": "2026-12-02T14:59:01+00:00",
+  "K-ALL-KIX-M2027-02": "2026-12-02T14:59:26+00:00",
+  "K-ALL-KIX-M2027-03": "2026-12-02T14:59:47+00:00",
+  "K-ALL-KIX-M2027-04": "2026-12-02T15:00:07+00:00",
+  "K-ALL-KIX-M2027-05": "2026-12-02T15:00:27+00:00",
+  "K-ALL-KIX-M2027-06": "2026-12-02T15:00:50+00:00",
+  "K-ALL-KIX-M2027-07": "2026-12-02T15:01:05+00:00",
+  "K-ALL-KIX-M2027-08": "2026-12-02T15:01:25+00:00",
+  "K-ALL-KIX-M2027-09": "2026-12-02T15:01:48+00:00",
+  "K-ALL-KUL-M2026-12": "2026-12-02T14:41:22+00:00",
+  "K-ALL-KUL-M2027-01": "2026-12-02T14:41:47+00:00",
+  "K-ALL-KUL-M2027-02": "2026-12-02T14:42:10+00:00",
+  "K-ALL-KUL-M2027-03": "2026-12-02T14:42:30+00:00",
+  "K-ALL-KUL-M2027-04": "2026-12-02T14:42:53+00:00",
+  "K-ALL-KUL-M2027-05": "2026-12-02T14:43:15+00:00",
+  "K-ALL-KUL-M2027-06": "2026-12-02T14:43:34+00:00",
+  "K-ALL-KUL-M2027-07": "2026-12-02T14:43:52+00:00",
+  "K-ALL-KUL-M2027-08": "2026-12-02T14:44:10+00:00",
+  "K-ALL-KUL-M2027-09": "2026-12-02T14:44:33+00:00",
   "K-ALL-LHR-M2026-12": "2026-12-01T08:52:38+00:00",
   "K-ALL-LHR-M2027-01": "2026-12-01T08:53:00+00:00",
   "K-ALL-LHR-M2027-02": "2026-12-01T09:26:47+00:00",
@@ -8671,36 +8543,36 @@
   "K-ALL-MEX-M2027-07": "2026-11-30T22:24:26+00:00",
   "K-ALL-MEX-M2027-08": "2026-11-30T22:24:46+00:00",
   "K-ALL-MEX-M2027-09": "2026-11-30T22:25:38+00:00",
-  "K-ALL-MLE-M2026-12": "2026-11-30T20:34:59+00:00",
-  "K-ALL-MLE-M2027-01": "2026-11-30T20:35:21+00:00",
-  "K-ALL-MLE-M2027-02": "2026-11-30T20:35:45+00:00",
-  "K-ALL-MLE-M2027-03": "2026-11-30T20:36:06+00:00",
-  "K-ALL-MLE-M2027-04": "2026-11-30T20:36:25+00:00",
-  "K-ALL-MLE-M2027-05": "2026-11-30T20:36:44+00:00",
-  "K-ALL-MLE-M2027-06": "2026-11-30T20:37:04+00:00",
-  "K-ALL-MLE-M2027-07": "2026-11-30T20:37:23+00:00",
-  "K-ALL-MLE-M2027-08": "2026-11-30T20:37:38+00:00",
-  "K-ALL-MLE-M2027-09": "2026-11-30T20:37:58+00:00",
-  "K-ALL-MNL-M2026-12": "2026-11-30T20:28:14+00:00",
-  "K-ALL-MNL-M2027-01": "2026-11-30T20:28:33+00:00",
-  "K-ALL-MNL-M2027-02": "2026-11-30T20:28:57+00:00",
-  "K-ALL-MNL-M2027-03": "2026-11-30T20:29:18+00:00",
-  "K-ALL-MNL-M2027-04": "2026-11-30T20:29:41+00:00",
-  "K-ALL-MNL-M2027-05": "2026-11-30T20:30:01+00:00",
-  "K-ALL-MNL-M2027-06": "2026-11-30T20:30:24+00:00",
-  "K-ALL-MNL-M2027-07": "2026-11-30T20:30:43+00:00",
-  "K-ALL-MNL-M2027-08": "2026-11-30T20:31:03+00:00",
-  "K-ALL-MNL-M2027-09": "2026-11-30T20:31:28+00:00",
-  "K-ALL-MRU-M2026-12": "2026-11-30T20:41:36+00:00",
-  "K-ALL-MRU-M2027-01": "2026-11-30T20:41:57+00:00",
-  "K-ALL-MRU-M2027-02": "2026-11-30T20:42:21+00:00",
-  "K-ALL-MRU-M2027-03": "2026-11-30T20:42:41+00:00",
-  "K-ALL-MRU-M2027-04": "2026-11-30T20:43:04+00:00",
-  "K-ALL-MRU-M2027-05": "2026-11-30T20:43:24+00:00",
-  "K-ALL-MRU-M2027-06": "2026-11-30T20:43:49+00:00",
-  "K-ALL-MRU-M2027-07": "2026-11-30T20:44:08+00:00",
-  "K-ALL-MRU-M2027-08": "2026-11-30T20:44:28+00:00",
-  "K-ALL-MRU-M2027-09": "2026-11-30T20:44:51+00:00",
+  "K-ALL-MLE-M2026-12": "2026-12-02T15:12:31+00:00",
+  "K-ALL-MLE-M2027-01": "2026-12-02T15:12:52+00:00",
+  "K-ALL-MLE-M2027-02": "2026-12-02T15:13:15+00:00",
+  "K-ALL-MLE-M2027-03": "2026-12-02T15:13:36+00:00",
+  "K-ALL-MLE-M2027-04": "2026-12-02T15:13:59+00:00",
+  "K-ALL-MLE-M2027-05": "2026-12-02T15:14:19+00:00",
+  "K-ALL-MLE-M2027-06": "2026-12-02T15:14:41+00:00",
+  "K-ALL-MLE-M2027-07": "2026-12-02T15:14:59+00:00",
+  "K-ALL-MLE-M2027-08": "2026-12-02T15:15:15+00:00",
+  "K-ALL-MLE-M2027-09": "2026-12-02T15:15:34+00:00",
+  "K-ALL-MNL-M2026-12": "2026-12-02T15:05:34+00:00",
+  "K-ALL-MNL-M2027-01": "2026-12-02T15:05:54+00:00",
+  "K-ALL-MNL-M2027-02": "2026-12-02T15:06:17+00:00",
+  "K-ALL-MNL-M2027-03": "2026-12-02T15:06:38+00:00",
+  "K-ALL-MNL-M2027-04": "2026-12-02T15:07:01+00:00",
+  "K-ALL-MNL-M2027-05": "2026-12-02T15:07:22+00:00",
+  "K-ALL-MNL-M2027-06": "2026-12-02T15:07:45+00:00",
+  "K-ALL-MNL-M2027-07": "2026-12-02T15:08:05+00:00",
+  "K-ALL-MNL-M2027-08": "2026-12-02T15:08:23+00:00",
+  "K-ALL-MNL-M2027-09": "2026-12-02T15:08:46+00:00",
+  "K-ALL-MRU-M2026-12": "2026-12-02T15:19:02+00:00",
+  "K-ALL-MRU-M2027-01": "2026-12-02T15:19:22+00:00",
+  "K-ALL-MRU-M2027-02": "2026-12-02T15:19:45+00:00",
+  "K-ALL-MRU-M2027-03": "2026-12-02T15:20:01+00:00",
+  "K-ALL-MRU-M2027-04": "2026-12-02T15:20:24+00:00",
+  "K-ALL-MRU-M2027-05": "2026-12-02T15:20:44+00:00",
+  "K-ALL-MRU-M2027-06": "2026-12-02T15:21:07+00:00",
+  "K-ALL-MRU-M2027-07": "2026-12-02T15:21:27+00:00",
+  "K-ALL-MRU-M2027-08": "2026-12-02T15:21:43+00:00",
+  "K-ALL-MRU-M2027-09": "2026-12-02T15:22:05+00:00",
   "K-ALL-MUC-M2026-12": "2026-12-01T16:36:45+00:00",
   "K-ALL-MUC-M2027-01": "2026-12-01T16:37:02+00:00",
   "K-ALL-MUC-M2027-02": "2026-12-01T16:37:21+00:00",
@@ -8741,16 +8613,16 @@
   "K-ALL-NCE-M2027-07": "2026-12-02T10:45:27+00:00",
   "K-ALL-NCE-M2027-08": "2026-12-02T10:45:50+00:00",
   "K-ALL-NCE-M2027-09": "2026-12-02T10:46:13+00:00",
-  "K-ALL-NRT-M2026-12": "2026-11-30T19:15:02+00:00",
-  "K-ALL-NRT-M2027-01": "2026-11-30T19:15:24+00:00",
-  "K-ALL-NRT-M2027-02": "2026-11-30T19:15:49+00:00",
-  "K-ALL-NRT-M2027-03": "2026-11-30T19:16:09+00:00",
-  "K-ALL-NRT-M2027-04": "2026-11-30T19:16:31+00:00",
-  "K-ALL-NRT-M2027-05": "2026-11-30T19:26:49+00:00",
-  "K-ALL-NRT-M2027-06": "2026-11-30T19:27:10+00:00",
-  "K-ALL-NRT-M2027-07": "2026-11-30T19:27:30+00:00",
-  "K-ALL-NRT-M2027-08": "2026-11-30T19:27:50+00:00",
-  "K-ALL-NRT-M2027-09": "2026-11-30T19:28:10+00:00",
+  "K-ALL-NRT-M2026-12": "2026-12-02T14:55:15+00:00",
+  "K-ALL-NRT-M2027-01": "2026-12-02T14:55:36+00:00",
+  "K-ALL-NRT-M2027-02": "2026-12-02T14:56:00+00:00",
+  "K-ALL-NRT-M2027-03": "2026-12-02T14:56:21+00:00",
+  "K-ALL-NRT-M2027-04": "2026-12-02T14:56:44+00:00",
+  "K-ALL-NRT-M2027-05": "2026-12-02T14:57:04+00:00",
+  "K-ALL-NRT-M2027-06": "2026-12-02T14:57:23+00:00",
+  "K-ALL-NRT-M2027-07": "2026-12-02T14:57:38+00:00",
+  "K-ALL-NRT-M2027-08": "2026-12-02T14:57:55+00:00",
+  "K-ALL-NRT-M2027-09": "2026-12-02T14:58:19+00:00",
   "K-ALL-OSL-M2026-12": "2026-12-02T01:09:43+00:00",
   "K-ALL-OSL-M2027-01": "2026-12-02T01:10:03+00:00",
   "K-ALL-OSL-M2027-02": "2026-12-02T01:10:28+00:00",
@@ -8761,16 +8633,16 @@
   "K-ALL-OSL-M2027-07": "2026-12-02T01:12:18+00:00",
   "K-ALL-OSL-M2027-08": "2026-12-02T01:12:38+00:00",
   "K-ALL-OSL-M2027-09": "2026-12-02T01:13:03+00:00",
-  "K-ALL-PEK-M2026-12": "2026-11-30T19:07:40+00:00",
-  "K-ALL-PEK-M2027-01": "2026-11-30T19:08:02+00:00",
-  "K-ALL-PEK-M2027-02": "2026-11-30T19:08:26+00:00",
-  "K-ALL-PEK-M2027-03": "2026-11-30T19:08:47+00:00",
-  "K-ALL-PEK-M2027-04": "2026-11-30T19:09:10+00:00",
-  "K-ALL-PEK-M2027-05": "2026-11-30T19:09:32+00:00",
-  "K-ALL-PEK-M2027-06": "2026-11-30T19:09:56+00:00",
-  "K-ALL-PEK-M2027-07": "2026-11-30T19:10:16+00:00",
-  "K-ALL-PEK-M2027-08": "2026-11-30T19:10:36+00:00",
-  "K-ALL-PEK-M2027-09": "2026-11-30T19:10:58+00:00",
+  "K-ALL-PEK-M2026-12": "2026-12-02T14:48:22+00:00",
+  "K-ALL-PEK-M2027-01": "2026-12-02T14:48:42+00:00",
+  "K-ALL-PEK-M2027-02": "2026-12-02T14:49:06+00:00",
+  "K-ALL-PEK-M2027-03": "2026-12-02T14:49:25+00:00",
+  "K-ALL-PEK-M2027-04": "2026-12-02T14:49:48+00:00",
+  "K-ALL-PEK-M2027-05": "2026-12-02T14:50:07+00:00",
+  "K-ALL-PEK-M2027-06": "2026-12-02T14:50:26+00:00",
+  "K-ALL-PEK-M2027-07": "2026-12-02T14:50:43+00:00",
+  "K-ALL-PEK-M2027-08": "2026-12-02T14:51:02+00:00",
+  "K-ALL-PEK-M2027-09": "2026-12-02T14:51:21+00:00",
   "K-ALL-PRG-M2026-12": "2026-12-01T21:19:33+00:00",
   "K-ALL-PRG-M2027-01": "2026-12-01T21:19:52+00:00",
   "K-ALL-PRG-M2027-02": "2026-12-01T21:20:18+00:00",
@@ -8781,16 +8653,16 @@
   "K-ALL-PRG-M2027-07": "2026-12-01T21:21:58+00:00",
   "K-ALL-PRG-M2027-08": "2026-12-01T21:22:19+00:00",
   "K-ALL-PRG-M2027-09": "2026-12-01T21:22:44+00:00",
-  "K-ALL-PVG-M2026-12": "2026-11-30T19:11:23+00:00",
-  "K-ALL-PVG-M2027-01": "2026-11-30T19:11:46+00:00",
-  "K-ALL-PVG-M2027-02": "2026-11-30T19:12:09+00:00",
-  "K-ALL-PVG-M2027-03": "2026-11-30T19:12:28+00:00",
-  "K-ALL-PVG-M2027-04": "2026-11-30T19:12:51+00:00",
-  "K-ALL-PVG-M2027-05": "2026-11-30T19:13:12+00:00",
-  "K-ALL-PVG-M2027-06": "2026-11-30T19:13:35+00:00",
-  "K-ALL-PVG-M2027-07": "2026-11-30T19:13:56+00:00",
-  "K-ALL-PVG-M2027-08": "2026-11-30T19:14:18+00:00",
-  "K-ALL-PVG-M2027-09": "2026-11-30T19:14:38+00:00",
+  "K-ALL-PVG-M2026-12": "2026-12-02T14:51:36+00:00",
+  "K-ALL-PVG-M2027-01": "2026-12-02T14:51:58+00:00",
+  "K-ALL-PVG-M2027-02": "2026-12-02T14:52:22+00:00",
+  "K-ALL-PVG-M2027-03": "2026-12-02T14:52:43+00:00",
+  "K-ALL-PVG-M2027-04": "2026-12-02T14:53:06+00:00",
+  "K-ALL-PVG-M2027-05": "2026-12-02T14:53:27+00:00",
+  "K-ALL-PVG-M2027-06": "2026-12-02T14:53:51+00:00",
+  "K-ALL-PVG-M2027-07": "2026-12-02T14:54:08+00:00",
+  "K-ALL-PVG-M2027-08": "2026-12-02T14:54:32+00:00",
+  "K-ALL-PVG-M2027-09": "2026-12-02T14:54:52+00:00",
   "K-ALL-RAK-M2026-12": "2026-12-02T13:55:53+00:00",
   "K-ALL-RAK-M2027-01": "2026-12-02T13:56:14+00:00",
   "K-ALL-RAK-M2027-02": "2026-12-02T13:56:38+00:00",
@@ -8801,16 +8673,16 @@
   "K-ALL-RAK-M2027-07": "2026-12-02T13:58:17+00:00",
   "K-ALL-RAK-M2027-08": "2026-12-02T13:58:40+00:00",
   "K-ALL-RAK-M2027-09": "2026-12-02T13:59:03+00:00",
-  "K-ALL-SEZ-M2026-12": "2026-11-30T20:38:19+00:00",
-  "K-ALL-SEZ-M2027-01": "2026-11-30T20:38:39+00:00",
-  "K-ALL-SEZ-M2027-02": "2026-11-30T20:39:00+00:00",
-  "K-ALL-SEZ-M2027-03": "2026-11-30T20:39:21+00:00",
-  "K-ALL-SEZ-M2027-04": "2026-11-30T20:39:41+00:00",
-  "K-ALL-SEZ-M2027-05": "2026-11-30T20:40:00+00:00",
-  "K-ALL-SEZ-M2027-06": "2026-11-30T20:40:19+00:00",
-  "K-ALL-SEZ-M2027-07": "2026-11-30T20:40:35+00:00",
-  "K-ALL-SEZ-M2027-08": "2026-11-30T20:40:54+00:00",
-  "K-ALL-SEZ-M2027-09": "2026-11-30T20:41:13+00:00",
+  "K-ALL-SEZ-M2026-12": "2026-12-02T15:15:53+00:00",
+  "K-ALL-SEZ-M2027-01": "2026-12-02T15:16:12+00:00",
+  "K-ALL-SEZ-M2027-02": "2026-12-02T15:16:32+00:00",
+  "K-ALL-SEZ-M2027-03": "2026-12-02T15:16:51+00:00",
+  "K-ALL-SEZ-M2027-04": "2026-12-02T15:17:08+00:00",
+  "K-ALL-SEZ-M2027-05": "2026-12-02T15:17:26+00:00",
+  "K-ALL-SEZ-M2027-06": "2026-12-02T15:17:41+00:00",
+  "K-ALL-SEZ-M2027-07": "2026-12-02T15:18:00+00:00",
+  "K-ALL-SEZ-M2027-08": "2026-12-02T15:18:20+00:00",
+  "K-ALL-SEZ-M2027-09": "2026-12-02T15:18:40+00:00",
   "K-ALL-SGN-M2026-12": "2026-12-02T05:35:21+00:00",
   "K-ALL-SGN-M2027-01": "2026-12-02T05:35:46+00:00",
   "K-ALL-SGN-M2027-02": "2026-12-02T05:36:10+00:00",
@@ -8828,19 +8700,19 @@
   "K-ALL-SIN-M2027-04": "2026-12-02T14:29:16+00:00",
   "K-ALL-SIN-M2027-05": "2026-12-02T14:29:39+00:00",
   "K-ALL-SIN-M2027-06": "2026-12-02T14:30:02+00:00",
-  "K-ALL-SIN-M2027-07": "2026-11-30T18:59:21+00:00",
-  "K-ALL-SIN-M2027-08": "2026-11-30T18:59:38+00:00",
-  "K-ALL-SIN-M2027-09": "2026-11-30T19:00:01+00:00",
-  "K-ALL-SYD-M2026-12": "2026-11-30T20:45:14+00:00",
-  "K-ALL-SYD-M2027-01": "2026-11-30T20:45:36+00:00",
-  "K-ALL-SYD-M2027-02": "2026-11-30T20:46:01+00:00",
-  "K-ALL-SYD-M2027-03": "2026-11-30T20:46:22+00:00",
-  "K-ALL-SYD-M2027-04": "2026-11-30T20:46:47+00:00",
-  "K-ALL-SYD-M2027-05": "2026-11-30T20:47:06+00:00",
-  "K-ALL-SYD-M2027-06": "2026-11-30T20:47:31+00:00",
-  "K-ALL-SYD-M2027-07": "2026-11-30T20:47:51+00:00",
-  "K-ALL-SYD-M2027-08": "2026-11-30T20:48:14+00:00",
-  "K-ALL-SYD-M2027-09": "2026-11-30T20:48:39+00:00",
+  "K-ALL-SIN-M2027-07": "2026-12-02T14:40:15+00:00",
+  "K-ALL-SIN-M2027-08": "2026-12-02T14:40:36+00:00",
+  "K-ALL-SIN-M2027-09": "2026-12-02T14:40:58+00:00",
+  "K-ALL-SYD-M2026-12": "2026-12-02T15:22:28+00:00",
+  "K-ALL-SYD-M2027-01": "2026-12-02T15:22:44+00:00",
+  "K-ALL-SYD-M2027-02": "2026-12-02T15:23:08+00:00",
+  "K-ALL-SYD-M2027-03": "2026-12-02T15:23:25+00:00",
+  "K-ALL-SYD-M2027-04": "2026-12-02T15:23:47+00:00",
+  "K-ALL-SYD-M2027-05": "2026-12-02T15:24:06+00:00",
+  "K-ALL-SYD-M2027-06": "2026-12-02T15:24:26+00:00",
+  "K-ALL-SYD-M2027-07": "2026-12-02T15:24:44+00:00",
+  "K-ALL-SYD-M2027-08": "2026-12-02T15:25:01+00:00",
+  "K-ALL-SYD-M2027-09": "2026-12-02T15:25:24+00:00",
   "K-ALL-TBS-M2026-12": "2026-12-02T13:45:39+00:00",
   "K-ALL-TBS-M2027-01": "2026-12-02T13:45:58+00:00",
   "K-ALL-TBS-M2027-02": "2026-12-02T13:46:19+00:00",
@@ -11890,7 +11762,7 @@
   },
   "K-ALL-CMB": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-CMN": {
    "empty_streak": 0,
@@ -11966,7 +11838,7 @@
   },
   "K-ALL-HKG": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-HKT": {
    "empty_streak": 0,
@@ -11974,7 +11846,7 @@
   },
   "K-ALL-ICN": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-JNB": {
    "empty_streak": 0,
@@ -11982,11 +11854,11 @@
   },
   "K-ALL-KIX": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-KUL": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-LHR": {
    "empty_streak": 0,
@@ -12014,15 +11886,15 @@
   },
   "K-ALL-MLE": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-MNL": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-MRU": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-MUC": {
    "empty_streak": 0,
@@ -12042,7 +11914,7 @@
   },
   "K-ALL-NRT": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-OSL": {
    "empty_streak": 0,
@@ -12050,7 +11922,7 @@
   },
   "K-ALL-PEK": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-PRG": {
    "empty_streak": 0,
@@ -12058,7 +11930,7 @@
   },
   "K-ALL-PVG": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-RAK": {
    "empty_streak": 0,
@@ -12066,7 +11938,7 @@
   },
   "K-ALL-SEZ": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-SGN": {
    "empty_streak": 0,
@@ -12078,7 +11950,7 @@
   },
   "K-ALL-SYD": {
    "empty_streak": 0,
-   "last_found": "2026-11-30"
+   "last_found": "2026-12-02"
   },
   "K-ALL-TBS": {
    "empty_streak": 0,
