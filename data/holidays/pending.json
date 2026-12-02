@@ -87,5 +87,93 @@
   },
   "prev": 916,
   "type": "low"
+ },
+ {
+  "at": "2026-12-02T17:53:19+00:00",
+  "group": "GOI",
+  "h": "pesach-5787",
+  "hname": "פסח תשפ״ז",
+  "o": {
+   "airlines": [
+    "Azerbaijan Airlines",
+    "IndiGo Airlines"
+   ],
+   "dep": "2027-04-18",
+   "dest": "GOI",
+   "europe": false,
+   "hours_out": 12.9,
+   "hours_ret": 13.9,
+   "legs_out": [
+    {
+     "airline": "Azerbaijan Airlines",
+     "arr": "2027-04-18T18:45:00",
+     "dep": "2027-04-18T14:40:00",
+     "flight": "J2270",
+     "from": "TLV",
+     "to": "GYD"
+    },
+    {
+     "airline": "Azerbaijan Airlines",
+     "arr": "2027-04-19T03:05:00",
+     "dep": "2027-04-18T21:10:00",
+     "flight": "J2515",
+     "from": "GYD",
+     "to": "BOM"
+    },
+    {
+     "airline": "IndiGo Airlines",
+     "arr": "2027-04-19T06:05:00",
+     "dep": "2027-04-19T05:00:00",
+     "flight": "6E6361",
+     "from": "BOM",
+     "to": "GOI"
+    }
+   ],
+   "legs_ret": [
+    {
+     "airline": "IndiGo Airlines",
+     "arr": "2027-05-06T01:25:00",
+     "dep": "2027-05-06T00:05:00",
+     "flight": "6E6156",
+     "from": "GOI",
+     "to": "BOM"
+    },
+    {
+     "airline": "Azerbaijan Airlines",
+     "arr": "2027-05-06T07:55:00",
+     "dep": "2027-05-06T04:10:00",
+     "flight": "J2516",
+     "from": "BOM",
+     "to": "GYD"
+    },
+    {
+     "airline": "Azerbaijan Airlines",
+     "arr": "2027-05-06T11:30:00",
+     "dep": "2027-05-06T09:05:00",
+     "flight": "J2263",
+     "from": "GYD",
+     "to": "TLV"
+    }
+   ],
+   "nights": 18,
+   "notes": [],
+   "price": 758,
+   "ret": "2027-05-06",
+   "seen": "2026-12-02",
+   "separate": true,
+   "src": "kiwi",
+   "url": "https://kiwi.com/u/j8vj4pmjqk",
+   "vac": 9,
+   "via_out": [
+    "GYD",
+    "BOM"
+   ],
+   "via_ret": [
+    "BOM",
+    "GYD"
+   ]
+  },
+  "prev": 781,
+  "type": "low"
  }
 ]
