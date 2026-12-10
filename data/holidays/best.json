@@ -6346,6 +6346,54 @@
       ],
       []
      ]
+    },
+    "DXB": {
+     "airlines": [
+      "Emirates",
+      "flydubai"
+     ],
+     "banned": false,
+     "hours": [
+      3.3,
+      7.3,
+      7.2,
+      3.5
+     ],
+     "hub": "DXB",
+     "legs": [
+      [
+       "TLV",
+       "DXB",
+       "2027-04-13"
+      ],
+      [
+       "DXB",
+       "SGN",
+       "2027-04-14"
+      ],
+      [
+       "SGN",
+       "DXB",
+       "2027-05-02"
+      ],
+      [
+       "DXB",
+       "TLV",
+       "2027-05-03"
+      ]
+     ],
+     "n_back": 1,
+     "n_out": 1,
+     "nights": 20,
+     "price": 2019,
+     "seen": "2026-12-10",
+     "vac": 9,
+     "via": [
+      [],
+      [],
+      [],
+      []
+     ]
     }
    },
    "watch_ly": {
@@ -7832,7 +7880,7 @@
     "src": "google",
     "vac": 9
    },
-   "checked": "2026-12-10T13:46:57+00:00",
+   "checked": "2026-12-10T15:09:25+00:00",
    "direct": {
     "airlines": [
      "El Al Israel Airlines"
@@ -8366,7 +8414,7 @@
     "src": "google",
     "vac": 9
    },
-   "checked": "2026-12-10T13:46:11+00:00",
+   "checked": "2026-12-10T15:09:14+00:00",
    "fast": {
     "airlines": [
      "Azerbaijan Airlines"
@@ -10213,6 +10261,7 @@
      "nights": 20,
      "price": 8462,
      "seen": "2026-12-08",
+     "stale": true,
      "vac": 7,
      "via": [
       [
@@ -12542,7 +12591,7 @@
     "src": "google",
     "vac": 9
    },
-   "checked": "2026-12-10T13:47:27+00:00",
+   "checked": "2026-12-10T15:09:37+00:00",
    "direct": {
     "airlines": [
      "El Al Israel Airlines"
@@ -13125,6 +13174,59 @@
       [],
       [],
       [],
+      []
+     ]
+    },
+    "GYD": {
+     "airlines": [
+      "Azerbaijan Airlines",
+      "Emirates",
+      "flydubai"
+     ],
+     "banned": false,
+     "hours": [
+      3.1,
+      17.1,
+      24.1,
+      3.4
+     ],
+     "hub": "GYD",
+     "legs": [
+      [
+       "TLV",
+       "GYD",
+       "2027-10-12"
+      ],
+      [
+       "GYD",
+       "HKT",
+       "2027-10-13"
+      ],
+      [
+       "HKT",
+       "GYD",
+       "2027-10-27"
+      ],
+      [
+       "GYD",
+       "TLV",
+       "2027-10-29"
+      ]
+     ],
+     "n_back": 2,
+     "n_out": 1,
+     "nights": 17,
+     "price": 4278,
+     "seen": "2026-12-10",
+     "vac": 8,
+     "via": [
+      [],
+      [
+       "DXB"
+      ],
+      [
+       "DXB"
+      ],
       []
      ]
     }
@@ -14674,7 +14776,7 @@
     "src": "google",
     "vac": 7
    },
-   "checked": "2026-12-10T13:14:19+00:00",
+   "checked": "2026-12-10T15:09:49+00:00",
    "direct": {
     "airlines": [
      "El Al Israel Airlines"
