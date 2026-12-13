@@ -67,5 +67,95 @@
   },
   "prev": 864,
   "type": "drop"
+ },
+ {
+  "at": "2026-12-13T01:09:11+00:00",
+  "group": "DAD",
+  "h": "pesach-5787",
+  "hname": "פסח תשפ״ז",
+  "o": {
+   "airlines": [
+    "Arkia",
+    "Azerbaijan Airlines",
+    "Scoot",
+    "VietJet Air"
+   ],
+   "dep": "2027-04-17",
+   "dest": "DAD",
+   "europe": true,
+   "hours_out": 47.1,
+   "hours_ret": 22.8,
+   "legs_out": [
+    {
+     "airline": "Arkia",
+     "arr": "2027-04-17T09:10:00",
+     "dep": "2027-04-17T07:00:00",
+     "flight": "IZ211",
+     "from": "TLV",
+     "to": "ATH"
+    },
+    {
+     "airline": "Scoot",
+     "arr": "2027-04-19T01:30:00",
+     "dep": "2027-04-18T09:30:00",
+     "flight": "TR51",
+     "from": "ATH",
+     "to": "SIN"
+    },
+    {
+     "airline": "Scoot",
+     "arr": "2027-04-19T10:05:00",
+     "dep": "2027-04-19T08:00:00",
+     "flight": "TR510",
+     "from": "SIN",
+     "to": "DAD"
+    }
+   ],
+   "legs_ret": [
+    {
+     "airline": "VietJet Air",
+     "arr": "2027-05-03T22:10:00",
+     "dep": "2027-05-03T18:55:00",
+     "flight": "VJ1983",
+     "from": "DAD",
+     "to": "DEL"
+    },
+    {
+     "airline": "Azerbaijan Airlines",
+     "arr": "2027-05-04T08:20:00",
+     "dep": "2027-05-04T05:10:00",
+     "flight": "J2508",
+     "from": "DEL",
+     "to": "GYD"
+    },
+    {
+     "airline": "Azerbaijan Airlines",
+     "arr": "2027-05-04T13:40:00",
+     "dep": "2027-05-04T11:15:00",
+     "flight": "J2269",
+     "from": "GYD",
+     "to": "TLV"
+    }
+   ],
+   "nights": 16,
+   "notes": [],
+   "price": 832,
+   "ret": "2027-05-03",
+   "seen": "2026-12-13",
+   "separate": true,
+   "src": "kiwi",
+   "url": "https://kiwi.com/u/svktqvzszs",
+   "vac": 6,
+   "via_out": [
+    "ATH",
+    "SIN"
+   ],
+   "via_ret": [
+    "DEL",
+    "GYD"
+   ]
+  },
+  "prev": 857,
+  "type": "low"
  }
 ]
