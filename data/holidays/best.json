@@ -16,7 +16,7 @@
     "src": "google",
     "vac": 10
    },
-   "checked": "2026-12-26T23:14:00+00:00",
+   "checked": "2026-12-27T01:08:13+00:00",
    "direct": {
     "airlines": [
      "El Al Israel Airlines"
@@ -125,118 +125,121 @@
    },
    "fewvac": {
     "airlines": [
-     "Aegean",
-     "Cyprus Airways",
-     "Royal Jordanian"
+     "Air India Limited",
+     "Gulf Air Bahrain",
+     "Wizz Air Malta"
     ],
-    "dep": "2027-04-16",
+    "dep": "2027-04-23",
     "dest": "BKK",
-    "europe": false,
-    "hours_out": 30.2,
-    "hours_ret": 18.4,
+    "europe": true,
+    "hours_out": 31.8,
+    "hours_ret": 30.1,
     "legs_out": [
      {
-      "airline": "Aegean",
-      "arr": "2027-04-16T06:20:00",
-      "dep": "2027-04-16T05:20:00",
-      "flight": "A3529",
+      "airline": "Wizz Air Malta",
+      "arr": "2027-04-24T00:45:00",
+      "dep": "2027-04-23T21:55:00",
+      "flight": "W46036",
       "from": "TLV",
-      "to": "LCA"
+      "to": "FCO"
      },
      {
-      "airline": "Royal Jordanian",
-      "arr": "2027-04-16T11:15:00",
-      "dep": "2027-04-16T09:55:00",
-      "flight": "RJ134",
-      "from": "LCA",
-      "to": "AMM"
+      "airline": "Gulf Air Bahrain",
+      "arr": "2027-04-24T19:20:00",
+      "dep": "2027-04-24T12:40:00",
+      "flight": "GF26",
+      "from": "FCO",
+      "to": "BAH"
      },
      {
-      "airline": "Royal Jordanian",
-      "arr": "2027-04-17T15:35:00",
-      "dep": "2027-04-17T02:35:00",
-      "flight": "RJ182",
-      "from": "AMM",
+      "airline": "Gulf Air Bahrain",
+      "arr": "2027-04-25T09:45:00",
+      "dep": "2027-04-24T22:35:00",
+      "flight": "GF152",
+      "from": "BAH",
       "to": "BKK"
      }
     ],
     "legs_ret": [
      {
-      "airline": "Royal Jordanian",
-      "arr": "2027-04-30T05:30:00",
-      "dep": "2027-04-30T00:10:00",
-      "flight": "RJ183",
+      "airline": "Air India Limited",
+      "arr": "2027-05-07T11:20:00",
+      "dep": "2027-05-07T08:05:00",
+      "flight": "AI2333",
       "from": "BKK",
-      "to": "AMM"
+      "to": "DEL"
      },
      {
-      "airline": "Royal Jordanian",
-      "arr": "2027-04-30T09:05:00",
-      "dep": "2027-04-30T07:50:00",
-      "flight": "RJ133",
-      "from": "AMM",
-      "to": "LCA"
+      "airline": "Air India Limited",
+      "arr": "2027-05-07T19:00:00",
+      "dep": "2027-05-07T13:15:00",
+      "flight": "AI123",
+      "from": "DEL",
+      "to": "FCO"
      },
      {
-      "airline": "Cyprus Airways",
-      "arr": "2027-04-30T14:35:00",
-      "dep": "2027-04-30T13:30:00",
-      "flight": "CY110",
-      "from": "LCA",
+      "airline": "Wizz Air Malta",
+      "arr": "2027-05-08T10:10:00",
+      "dep": "2027-05-08T05:40:00",
+      "flight": "W46031",
+      "from": "FCO",
       "to": "TLV"
      }
     ],
     "nights": 14,
-    "notes": [],
-    "price": 1336,
-    "ret": "2027-04-30",
-    "seen": "2026-12-26",
+    "notes": [
+     "מפספס 2 ימי חג",
+     "ליל הסדר בבית"
+    ],
+    "price": 975,
+    "ret": "2027-05-07",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/gmr2vwny4b",
-    "vac": 4,
+    "url": "https://kiwi.com/u/jtzwxh37md",
+    "vac": 6,
     "via_out": [
-     "LCA",
-     "AMM"
+     "FCO",
+     "BAH"
     ],
     "via_ret": [
-     "AMM",
-     "LCA"
+     "DEL",
+     "FCO"
     ]
    },
    "flex": {
     "airlines": [
-     "Azerbaijan Airlines",
+     "Air Arabia",
      "Israir",
      "Royal Jordanian",
-     "Thai AirAsia X"
+     "Wizz Air Malta"
     ],
-    "dep": "2027-04-08",
+    "dep": "2027-04-13",
     "dest": "BKK",
     "europe": true,
-    "hours_out": 38.2,
-    "hours_ret": 22.9,
+    "hours_out": 39.2,
+    "hours_ret": 26.6,
     "legs_out": [
      {
       "airline": "Israir",
-      "arr": "2027-04-08T23:40:00",
-      "dep": "2027-04-08T21:25:00",
-      "flight": "6H563",
+      "arr": "2027-04-13T22:35:00",
+      "dep": "2027-04-13T20:20:00",
+      "flight": "6H561",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Royal Jordanian",
-      "arr": "2027-04-09T16:00:00",
-      "dep": "2027-04-09T13:40:00",
+      "arr": "2027-04-14T16:00:00",
+      "dep": "2027-04-14T13:40:00",
       "flight": "RJ132",
       "from": "ATH",
       "to": "AMM"
      },
      {
       "airline": "Royal Jordanian",
-      "arr": "2027-04-10T15:35:00",
-      "dep": "2027-04-10T02:35:00",
+      "arr": "2027-04-15T15:35:00",
+      "dep": "2027-04-15T02:35:00",
       "flight": "RJ182",
       "from": "AMM",
       "to": "BKK"
@@ -244,46 +247,46 @@
     ],
     "legs_ret": [
      {
-      "airline": "Thai AirAsia X",
-      "arr": "2027-05-01T19:40:00",
-      "dep": "2027-05-01T16:35:00",
-      "flight": "XJ230",
-      "from": "DMK",
-      "to": "DEL"
+      "airline": "Air Arabia",
+      "arr": "2027-05-08T14:40:00",
+      "dep": "2027-05-08T11:20:00",
+      "flight": "G9824",
+      "from": "BKK",
+      "to": "SHJ"
      },
      {
-      "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T07:25:00",
-      "dep": "2027-05-02T04:15:00",
-      "flight": "J2508",
-      "from": "DEL",
-      "to": "GYD"
+      "airline": "Air Arabia",
+      "arr": "2027-05-08T21:50:00",
+      "dep": "2027-05-08T17:10:00",
+      "flight": "G9695",
+      "from": "SHJ",
+      "to": "BGY"
      },
      {
-      "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T11:30:00",
-      "dep": "2027-05-02T09:05:00",
-      "flight": "J2263",
-      "from": "GYD",
+      "airline": "Wizz Air Malta",
+      "arr": "2027-05-09T09:55:00",
+      "dep": "2027-05-09T05:00:00",
+      "flight": "W46431",
+      "from": "MXP",
       "to": "TLV"
      }
     ],
-    "nights": 23,
+    "nights": 25,
     "notes": [],
-    "price": 950,
-    "ret": "2027-05-01",
-    "seen": "2026-12-26",
+    "price": 898,
+    "ret": "2027-05-08",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/rzfvcjc39h",
-    "vac": 10,
+    "url": "https://kiwi.com/u/ytzvt79utj",
+    "vac": 12,
     "via_out": [
      "ATH",
      "AMM"
     ],
     "via_ret": [
-     "DEL",
-     "GYD"
+     "SHJ",
+     "BGY"
     ]
    },
    "google": {
@@ -396,100 +399,119 @@
    },
    "noeu": {
     "airlines": [
-     "Etihad Airways"
+     "Azerbaijan Airlines",
+     "Thai AirAsia X",
+     "Thai Airways"
     ],
-    "dep": "2027-04-17",
+    "dep": "2027-04-13",
     "dest": "BKK",
     "europe": false,
-    "hours_out": 12.8,
-    "hours_ret": 11.2,
+    "hours_out": 16.2,
+    "hours_ret": 22.9,
     "legs_out": [
      {
-      "airline": "Etihad Airways",
-      "arr": "2027-04-17T11:15:00",
-      "dep": "2027-04-17T07:00:00",
-      "flight": "EY610",
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-04-13T16:35:00",
+      "dep": "2027-04-13T12:30:00",
+      "flight": "J2264",
       "from": "TLV",
-      "to": "AUH"
+      "to": "GYD"
      },
      {
-      "airline": "Etihad Airways",
-      "arr": "2027-04-17T23:50:00",
-      "dep": "2027-04-17T14:15:00",
-      "flight": "EY400",
-      "from": "AUH",
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-04-14T00:30:00",
+      "dep": "2027-04-13T17:55:00",
+      "flight": "J2515",
+      "from": "GYD",
+      "to": "BOM"
+     },
+     {
+      "airline": "Thai Airways",
+      "arr": "2027-04-14T08:40:00",
+      "dep": "2027-04-14T02:40:00",
+      "flight": "TG352",
+      "from": "BOM",
       "to": "BKK"
      }
     ],
     "legs_ret": [
      {
-      "airline": "Etihad Airways",
-      "arr": "2027-05-07T19:10:00",
-      "dep": "2027-05-07T15:55:00",
-      "flight": "EY405",
-      "from": "BKK",
-      "to": "AUH"
+      "airline": "Thai AirAsia X",
+      "arr": "2027-05-01T19:40:00",
+      "dep": "2027-05-01T16:35:00",
+      "flight": "XJ230",
+      "from": "DMK",
+      "to": "DEL"
      },
      {
-      "airline": "Etihad Airways",
-      "arr": "2027-05-07T23:05:00",
-      "dep": "2027-05-07T20:40:00",
-      "flight": "EY599",
-      "from": "AUH",
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-05-02T07:25:00",
+      "dep": "2027-05-02T04:15:00",
+      "flight": "J2508",
+      "from": "DEL",
+      "to": "GYD"
+     },
+     {
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-05-02T11:30:00",
+      "dep": "2027-05-02T09:05:00",
+      "flight": "J2263",
+      "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 20,
+    "nights": 18,
     "notes": [],
-    "price": 1035,
-    "ret": "2027-05-07",
-    "seen": "2026-12-26",
-    "separate": false,
+    "price": 1176,
+    "ret": "2027-05-01",
+    "seen": "2026-12-27",
+    "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/zcj32fhdx3",
-    "vac": 9,
+    "url": "https://kiwi.com/u/42cvbcdg9k",
+    "vac": 7,
     "via_out": [
-     "AUH"
+     "GYD",
+     "BOM"
     ],
     "via_ret": [
-     "AUH"
+     "DEL",
+     "GYD"
     ]
    },
    "now": {
     "airlines": [
      "Air India Limited",
-     "Israir",
-     "Scoot",
+     "Gulf Air Bahrain",
      "Wizz Air Malta"
     ],
-    "dep": "2027-04-18",
+    "dep": "2027-04-23",
     "dest": "BKK",
     "europe": true,
-    "hours_out": 30.7,
+    "hours_out": 31.8,
     "hours_ret": 30.1,
     "legs_out": [
      {
-      "airline": "Israir",
-      "arr": "2027-04-18T23:40:00",
-      "dep": "2027-04-18T21:25:00",
-      "flight": "6H563",
+      "airline": "Wizz Air Malta",
+      "arr": "2027-04-24T00:45:00",
+      "dep": "2027-04-23T21:55:00",
+      "flight": "W46036",
       "from": "TLV",
-      "to": "ATH"
+      "to": "FCO"
      },
      {
-      "airline": "Scoot",
-      "arr": "2027-04-20T01:30:00",
-      "dep": "2027-04-19T09:30:00",
-      "flight": "TR51",
-      "from": "ATH",
-      "to": "SIN"
+      "airline": "Gulf Air Bahrain",
+      "arr": "2027-04-24T19:20:00",
+      "dep": "2027-04-24T12:40:00",
+      "flight": "GF26",
+      "from": "FCO",
+      "to": "BAH"
      },
      {
-      "airline": "Scoot",
-      "arr": "2027-04-20T08:05:00",
-      "dep": "2027-04-20T06:30:00",
-      "flight": "TR608",
-      "from": "SIN",
+      "airline": "Gulf Air Bahrain",
+      "arr": "2027-04-25T09:45:00",
+      "dep": "2027-04-24T22:35:00",
+      "flight": "GF152",
+      "from": "BAH",
       "to": "BKK"
      }
     ],
@@ -519,25 +541,28 @@
       "to": "TLV"
      }
     ],
-    "nights": 19,
-    "notes": [],
-    "price": 876,
+    "nights": 14,
+    "notes": [
+     "מפספס 2 ימי חג",
+     "ליל הסדר בבית"
+    ],
+    "price": 975,
     "ret": "2027-05-07",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/cnngp5jpx5",
-    "vac": 9,
+    "url": "https://kiwi.com/u/jtzwxh37md",
+    "vac": 6,
     "via_out": [
-     "ATH",
-     "SIN"
+     "FCO",
+     "BAH"
     ],
     "via_ret": [
      "DEL",
      "FCO"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Etihad Airways"
@@ -599,7 +624,7 @@
      "AUH"
     ]
    },
-   "prev_day_price": 863,
+   "prev_day_price": 876,
    "stops": {
     "AUH": {
      "airlines": [
@@ -770,29 +795,29 @@
     "src": "google",
     "vac": 6
    },
-   "checked": "2026-12-26T23:11:55+00:00",
+   "checked": "2026-12-27T00:56:55+00:00",
    "fast": {
     "airlines": [
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-04-12",
+    "dep": "2027-04-13",
     "dest": "BOM",
     "europe": false,
-    "hours_out": 11.6,
+    "hours_out": 9.5,
     "hours_ret": 10.4,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-12T18:10:00",
-      "dep": "2027-04-12T14:05:00",
-      "flight": "J2270",
+      "arr": "2027-04-13T16:35:00",
+      "dep": "2027-04-13T12:30:00",
+      "flight": "J2264",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-13T04:10:00",
-      "dep": "2027-04-12T21:35:00",
+      "arr": "2027-04-14T00:30:00",
+      "dep": "2027-04-13T17:55:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
@@ -816,15 +841,15 @@
       "to": "TLV"
      }
     ],
-    "nights": 21,
+    "nights": 20,
     "notes": [],
-    "price": 675,
+    "price": 722,
     "ret": "2027-05-03",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": false,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/8wuchc7t2g",
-    "vac": 10,
+    "url": "https://kiwi.com/u/98bbxrsx9f",
+    "vac": 9,
     "via_out": [
      "GYD"
     ],
@@ -836,24 +861,24 @@
     "airlines": [
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-04-18",
+    "dep": "2027-04-13",
     "dest": "BOM",
     "europe": false,
-    "hours_out": 25.8,
+    "hours_out": 9.5,
     "hours_ret": 12.5,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-19T03:55:00",
-      "dep": "2027-04-18T23:50:00",
-      "flight": "J2266",
+      "arr": "2027-04-13T16:35:00",
+      "dep": "2027-04-13T12:30:00",
+      "flight": "J2264",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-20T04:10:00",
-      "dep": "2027-04-19T21:35:00",
+      "arr": "2027-04-14T00:30:00",
+      "dep": "2027-04-13T17:55:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
@@ -877,15 +902,15 @@
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 19,
     "notes": [],
-    "price": 674,
+    "price": 789,
     "ret": "2027-05-02",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": false,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/jktfhy73p4",
-    "vac": 5,
+    "url": "https://kiwi.com/u/h7hhwpc255",
+    "vac": 8,
     "via_out": [
      "GYD"
     ],
@@ -1044,24 +1069,24 @@
     "airlines": [
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-04-18",
+    "dep": "2027-04-13",
     "dest": "BOM",
     "europe": false,
-    "hours_out": 25.8,
-    "hours_ret": 12.5,
+    "hours_out": 9.5,
+    "hours_ret": 10.4,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-19T03:55:00",
-      "dep": "2027-04-18T23:50:00",
-      "flight": "J2266",
+      "arr": "2027-04-13T16:35:00",
+      "dep": "2027-04-13T12:30:00",
+      "flight": "J2264",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-20T04:10:00",
-      "dep": "2027-04-19T21:35:00",
+      "arr": "2027-04-14T00:30:00",
+      "dep": "2027-04-13T17:55:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
@@ -1070,30 +1095,30 @@
     "legs_ret": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T05:20:00",
-      "dep": "2027-05-02T01:30:00",
+      "arr": "2027-05-03T09:00:00",
+      "dep": "2027-05-03T05:10:00",
       "flight": "J2516",
       "from": "BOM",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T11:30:00",
-      "dep": "2027-05-02T09:05:00",
-      "flight": "J2263",
+      "arr": "2027-05-03T13:05:00",
+      "dep": "2027-05-03T10:40:00",
+      "flight": "J2269",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 20,
     "notes": [],
-    "price": 674,
-    "ret": "2027-05-02",
-    "seen": "2026-12-26",
+    "price": 722,
+    "ret": "2027-05-03",
+    "seen": "2026-12-27",
     "separate": false,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/jktfhy73p4",
-    "vac": 5,
+    "url": "https://kiwi.com/u/98bbxrsx9f",
+    "vac": 9,
     "via_out": [
      "GYD"
     ],
@@ -1105,24 +1130,24 @@
     "airlines": [
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-04-18",
+    "dep": "2027-04-13",
     "dest": "BOM",
     "europe": false,
-    "hours_out": 25.8,
-    "hours_ret": 12.5,
+    "hours_out": 9.5,
+    "hours_ret": 10.4,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-19T03:55:00",
-      "dep": "2027-04-18T23:50:00",
-      "flight": "J2266",
+      "arr": "2027-04-13T16:35:00",
+      "dep": "2027-04-13T12:30:00",
+      "flight": "J2264",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-20T04:10:00",
-      "dep": "2027-04-19T21:35:00",
+      "arr": "2027-04-14T00:30:00",
+      "dep": "2027-04-13T17:55:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
@@ -1131,30 +1156,30 @@
     "legs_ret": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T05:20:00",
-      "dep": "2027-05-02T01:30:00",
+      "arr": "2027-05-03T09:00:00",
+      "dep": "2027-05-03T05:10:00",
       "flight": "J2516",
       "from": "BOM",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T11:30:00",
-      "dep": "2027-05-02T09:05:00",
-      "flight": "J2263",
+      "arr": "2027-05-03T13:05:00",
+      "dep": "2027-05-03T10:40:00",
+      "flight": "J2269",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 20,
     "notes": [],
-    "price": 674,
-    "ret": "2027-05-02",
-    "seen": "2026-12-26",
+    "price": 722,
+    "ret": "2027-05-03",
+    "seen": "2026-12-27",
     "separate": false,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/jktfhy73p4",
-    "vac": 5,
+    "url": "https://kiwi.com/u/98bbxrsx9f",
+    "vac": 9,
     "via_out": [
      "GYD"
     ],
@@ -1162,29 +1187,29 @@
      "GYD"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-04-18",
+    "dep": "2027-04-13",
     "dest": "BOM",
     "europe": false,
-    "hours_out": 25.8,
-    "hours_ret": 12.5,
+    "hours_out": 9.5,
+    "hours_ret": 10.4,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-19T03:55:00",
-      "dep": "2027-04-18T23:50:00",
-      "flight": "J2266",
+      "arr": "2027-04-13T16:35:00",
+      "dep": "2027-04-13T12:30:00",
+      "flight": "J2264",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-20T04:10:00",
-      "dep": "2027-04-19T21:35:00",
+      "arr": "2027-04-14T00:30:00",
+      "dep": "2027-04-13T17:55:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
@@ -1193,30 +1218,30 @@
     "legs_ret": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T05:20:00",
-      "dep": "2027-05-02T01:30:00",
+      "arr": "2027-05-03T09:00:00",
+      "dep": "2027-05-03T05:10:00",
       "flight": "J2516",
       "from": "BOM",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T11:30:00",
-      "dep": "2027-05-02T09:05:00",
-      "flight": "J2263",
+      "arr": "2027-05-03T13:05:00",
+      "dep": "2027-05-03T10:40:00",
+      "flight": "J2269",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 20,
     "notes": [],
-    "price": 674,
-    "ret": "2027-05-02",
-    "seen": "2026-12-26",
+    "price": 722,
+    "ret": "2027-05-03",
+    "seen": "2026-12-27",
     "separate": false,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/jktfhy73p4",
-    "vac": 5,
+    "url": "https://kiwi.com/u/98bbxrsx9f",
+    "vac": 9,
     "via_out": [
      "GYD"
     ],
@@ -1344,7 +1369,7 @@
     "src": "google",
     "vac": 6
    },
-   "checked": "2026-12-26T23:12:41+00:00",
+   "checked": "2026-12-27T01:06:11+00:00",
    "fast": {
     "airlines": [
      "Arkia",
@@ -1410,36 +1435,37 @@
    },
    "fewvac": {
     "airlines": [
-     "Blue Bird Airways",
+     "Arkia",
      "Israir",
-     "Scoot"
+     "Scoot",
+     "Vietnam Airlines"
     ],
-    "dep": "2027-04-17",
+    "dep": "2027-04-20",
     "dest": "DAD",
     "europe": true,
-    "hours_out": 35.4,
-    "hours_ret": 23.5,
+    "hours_out": 32.4,
+    "hours_ret": 28.6,
     "legs_out": [
      {
-      "airline": "Israir",
-      "arr": "2027-04-17T20:55:00",
-      "dep": "2027-04-17T18:40:00",
-      "flight": "6H569",
+      "airline": "Arkia",
+      "arr": "2027-04-20T23:45:00",
+      "dep": "2027-04-20T21:40:00",
+      "flight": "IZ213",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-19T01:30:00",
-      "dep": "2027-04-18T09:30:00",
+      "arr": "2027-04-22T01:30:00",
+      "dep": "2027-04-21T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-19T10:05:00",
-      "dep": "2027-04-19T08:00:00",
+      "arr": "2027-04-22T10:05:00",
+      "dep": "2027-04-22T08:00:00",
       "flight": "TR510",
       "from": "SIN",
       "to": "DAD"
@@ -1447,38 +1473,38 @@
     ],
     "legs_ret": [
      {
-      "airline": "Scoot",
-      "arr": "2027-05-02T22:30:00",
-      "dep": "2027-05-02T18:40:00",
-      "flight": "TR519",
+      "airline": "Vietnam Airlines",
+      "arr": "2027-05-04T18:30:00",
+      "dep": "2027-05-04T14:40:00",
+      "flight": "VN691",
       "from": "DAD",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-05-03T08:15:00",
-      "dep": "2027-05-03T01:15:00",
+      "arr": "2027-05-05T08:15:00",
+      "dep": "2027-05-05T01:15:00",
       "flight": "TR50",
       "from": "SIN",
       "to": "ATH"
      },
      {
-      "airline": "Blue Bird Airways",
-      "arr": "2027-05-03T14:10:00",
-      "dep": "2027-05-03T12:10:00",
-      "flight": "BZ707",
+      "airline": "Israir",
+      "arr": "2027-05-05T15:15:00",
+      "dep": "2027-05-05T13:15:00",
+      "flight": "6H564",
       "from": "ATH",
       "to": "TLV"
      }
     ],
-    "nights": 15,
+    "nights": 14,
     "notes": [],
-    "price": 1008,
-    "ret": "2027-05-02",
-    "seen": "2026-12-26",
+    "price": 1201,
+    "ret": "2027-05-04",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/n9qr74ysrx",
+    "url": "https://kiwi.com/u/zu7yj5kmfr",
     "vac": 5,
     "via_out": [
      "ATH",
@@ -1778,32 +1804,32 @@
      "Scoot",
      "VietJet Air"
     ],
-    "dep": "2027-04-17",
+    "dep": "2027-04-13",
     "dest": "DAD",
     "europe": true,
-    "hours_out": 35.4,
+    "hours_out": 33.8,
     "hours_ret": 20.6,
     "legs_out": [
      {
       "airline": "Israir",
-      "arr": "2027-04-17T20:55:00",
-      "dep": "2027-04-17T18:40:00",
-      "flight": "6H569",
+      "arr": "2027-04-13T22:35:00",
+      "dep": "2027-04-13T20:20:00",
+      "flight": "6H561",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-19T01:30:00",
-      "dep": "2027-04-18T09:30:00",
+      "arr": "2027-04-15T01:30:00",
+      "dep": "2027-04-14T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-19T10:05:00",
-      "dep": "2027-04-19T08:00:00",
+      "arr": "2027-04-15T10:05:00",
+      "dep": "2027-04-15T08:00:00",
       "flight": "TR510",
       "from": "SIN",
       "to": "DAD"
@@ -1835,15 +1861,15 @@
       "to": "TLV"
      }
     ],
-    "nights": 16,
+    "nights": 20,
     "notes": [],
-    "price": 989,
+    "price": 982,
     "ret": "2027-05-03",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/hbj45xbcvr",
-    "vac": 6,
+    "url": "https://kiwi.com/u/7gjmpbbsmg",
+    "vac": 9,
     "via_out": [
      "ATH",
      "SIN"
@@ -1853,7 +1879,7 @@
      "GYD"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Arkia",
@@ -1917,7 +1943,7 @@
      "BKK"
     ]
    },
-   "prev_day_price": 981,
+   "prev_day_price": 989,
    "stops": {
     "AUH": {
      "airlines": [
@@ -2703,7 +2729,7 @@
     "src": "google",
     "vac": 10
    },
-   "checked": "2026-12-26T23:07:45+00:00",
+   "checked": "2026-12-27T01:07:39+00:00",
    "fast": {
     "airlines": [
      "Etihad Airways"
@@ -2767,36 +2793,36 @@
    },
    "fewvac": {
     "airlines": [
+     "Aegean",
      "Blue Bird Airways",
-     "SKY express",
      "Scoot"
     ],
-    "dep": "2027-04-17",
+    "dep": "2027-04-09",
     "dest": "DPS",
     "europe": true,
-    "hours_out": 29.9,
-    "hours_ret": 22.9,
+    "hours_out": 24.4,
+    "hours_ret": 22.4,
     "legs_out": [
      {
-      "airline": "SKY express",
-      "arr": "2027-04-18T01:45:00",
-      "dep": "2027-04-17T23:30:00",
-      "flight": "GQ721",
+      "airline": "Aegean",
+      "arr": "2027-04-09T07:10:00",
+      "dep": "2027-04-09T05:00:00",
+      "flight": "A3929",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-19T01:30:00",
-      "dep": "2027-04-18T09:30:00",
+      "arr": "2027-04-10T01:30:00",
+      "dep": "2027-04-09T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-19T10:25:00",
-      "dep": "2027-04-19T07:25:00",
+      "arr": "2027-04-10T10:25:00",
+      "dep": "2027-04-10T07:25:00",
       "flight": "TR280",
       "from": "SIN",
       "to": "DPS"
@@ -2805,38 +2831,40 @@
     "legs_ret": [
      {
       "airline": "Scoot",
-      "arr": "2027-05-02T23:00:00",
-      "dep": "2027-05-02T20:15:00",
+      "arr": "2027-04-27T23:00:00",
+      "dep": "2027-04-27T20:15:00",
       "flight": "TR283",
       "from": "DPS",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-05-03T08:15:00",
-      "dep": "2027-05-03T01:15:00",
+      "arr": "2027-04-28T08:15:00",
+      "dep": "2027-04-28T01:15:00",
       "flight": "TR50",
       "from": "SIN",
       "to": "ATH"
      },
      {
       "airline": "Blue Bird Airways",
-      "arr": "2027-05-03T14:10:00",
-      "dep": "2027-05-03T12:10:00",
+      "arr": "2027-04-28T13:40:00",
+      "dep": "2027-04-28T11:40:00",
       "flight": "BZ707",
       "from": "ATH",
       "to": "TLV"
      }
     ],
-    "nights": 15,
-    "notes": [],
-    "price": 1107,
-    "ret": "2027-05-02",
-    "seen": "2026-12-26",
+    "nights": 18,
+    "notes": [
+     "מפספס 1 יום חג"
+    ],
+    "price": 1238,
+    "ret": "2027-04-27",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/nbfy9834jt",
-    "vac": 5,
+    "url": "https://kiwi.com/u/zb2fnyrzsz",
+    "vac": 8,
     "via_out": [
      "ATH",
      "SIN"
@@ -2851,32 +2879,32 @@
      "Israir",
      "Scoot"
     ],
-    "dep": "2027-04-10",
+    "dep": "2027-04-08",
     "dest": "DPS",
     "europe": true,
-    "hours_out": 34.8,
-    "hours_ret": 23.0,
+    "hours_out": 32.0,
+    "hours_ret": 32.9,
     "legs_out": [
      {
       "airline": "Israir",
-      "arr": "2027-04-10T20:55:00",
-      "dep": "2027-04-10T18:40:00",
-      "flight": "6H569",
+      "arr": "2027-04-08T23:40:00",
+      "dep": "2027-04-08T21:25:00",
+      "flight": "6H563",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-12T01:30:00",
-      "dep": "2027-04-11T09:30:00",
+      "arr": "2027-04-10T01:30:00",
+      "dep": "2027-04-09T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-12T10:25:00",
-      "dep": "2027-04-12T07:25:00",
+      "arr": "2027-04-10T10:25:00",
+      "dep": "2027-04-10T07:25:00",
       "flight": "TR280",
       "from": "SIN",
       "to": "DPS"
@@ -2885,38 +2913,38 @@
     "legs_ret": [
      {
       "airline": "Scoot",
-      "arr": "2027-05-06T23:00:00",
-      "dep": "2027-05-06T20:15:00",
-      "flight": "TR283",
+      "arr": "2027-05-04T14:05:00",
+      "dep": "2027-05-04T11:20:00",
+      "flight": "TR281",
       "from": "DPS",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-05-07T08:15:00",
-      "dep": "2027-05-07T01:15:00",
+      "arr": "2027-05-05T08:15:00",
+      "dep": "2027-05-05T01:15:00",
       "flight": "TR50",
       "from": "SIN",
       "to": "ATH"
      },
      {
       "airline": "Israir",
-      "arr": "2027-05-07T14:15:00",
-      "dep": "2027-05-07T12:15:00",
-      "flight": "6H562",
+      "arr": "2027-05-05T15:15:00",
+      "dep": "2027-05-05T13:15:00",
+      "flight": "6H564",
       "from": "ATH",
       "to": "TLV"
      }
     ],
     "nights": 26,
     "notes": [],
-    "price": 953,
-    "ret": "2027-05-06",
-    "seen": "2026-12-26",
+    "price": 932,
+    "ret": "2027-05-04",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/u4ctpmg2k5",
-    "vac": 14,
+    "url": "https://kiwi.com/u/m4xfdwkjpy",
+    "vac": 13,
     "via_out": [
      "ATH",
      "SIN"
@@ -3130,36 +3158,36 @@
    },
    "now": {
     "airlines": [
-     "Blue Bird Airways",
-     "Israir",
+     "El Al Israel Airlines",
+     "SKY express",
      "Scoot"
     ],
-    "dep": "2027-04-13",
+    "dep": "2027-04-22",
     "dest": "DPS",
     "europe": true,
-    "hours_out": 33.0,
-    "hours_ret": 42.1,
+    "hours_out": 29.9,
+    "hours_ret": 23.5,
     "legs_out": [
      {
-      "airline": "Israir",
-      "arr": "2027-04-13T22:35:00",
-      "dep": "2027-04-13T20:20:00",
-      "flight": "6H561",
+      "airline": "SKY express",
+      "arr": "2027-04-23T01:45:00",
+      "dep": "2027-04-22T23:30:00",
+      "flight": "GQ721",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-15T01:30:00",
-      "dep": "2027-04-14T09:30:00",
+      "arr": "2027-04-24T01:30:00",
+      "dep": "2027-04-23T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-15T10:20:00",
-      "dep": "2027-04-15T07:20:00",
+      "arr": "2027-04-24T10:25:00",
+      "dep": "2027-04-24T07:25:00",
       "flight": "TR280",
       "from": "SIN",
       "to": "DPS"
@@ -3168,48 +3196,51 @@
     "legs_ret": [
      {
       "airline": "Scoot",
-      "arr": "2027-05-02T03:50:00",
-      "dep": "2027-05-02T01:05:00",
-      "flight": "TR347",
+      "arr": "2027-05-12T23:00:00",
+      "dep": "2027-05-12T20:15:00",
+      "flight": "TR283",
       "from": "DPS",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-05-03T08:15:00",
-      "dep": "2027-05-03T01:15:00",
-      "flight": "TR50",
+      "arr": "2027-05-13T08:55:00",
+      "dep": "2027-05-13T02:45:00",
+      "flight": "TR60",
       "from": "SIN",
-      "to": "ATH"
+      "to": "VIE"
      },
      {
-      "airline": "Blue Bird Airways",
-      "arr": "2027-05-03T14:10:00",
-      "dep": "2027-05-03T12:10:00",
-      "flight": "BZ707",
-      "from": "ATH",
+      "airline": "El Al Israel Airlines",
+      "arr": "2027-05-13T14:45:00",
+      "dep": "2027-05-13T10:25:00",
+      "flight": "LY362",
+      "from": "VIE",
       "to": "TLV"
      }
     ],
-    "nights": 19,
-    "notes": [],
-    "price": 981,
-    "ret": "2027-05-02",
-    "seen": "2026-12-26",
+    "nights": 20,
+    "notes": [
+     "מפספס 1 יום חג",
+     "ליל הסדר בבית"
+    ],
+    "price": 1183,
+    "ret": "2027-05-12",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/hx2f5227d3",
-    "vac": 8,
+    "url": "https://kiwi.com/u/h42bb32n5z",
+    "vac": 9,
     "via_out": [
      "ATH",
      "SIN"
     ],
     "via_ret": [
      "SIN",
-     "ATH"
+     "VIE"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Etihad Airways"
@@ -3451,86 +3482,86 @@
     "src": "google",
     "vac": 10
    },
-   "checked": "2026-12-26T23:09:51+00:00",
+   "checked": "2026-12-27T01:07:28+00:00",
    "fewvac": {
     "airlines": [
-     "Azerbaijan Airlines",
-     "IndiGo Airlines",
-     "Israir"
+     "El Al Israel Airlines",
+     "ITA Airways",
+     "IndiGo Airlines"
     ],
-    "dep": "2027-04-17",
+    "dep": "2027-04-21",
     "dest": "GOI",
     "europe": true,
-    "hours_out": 22.0,
-    "hours_ret": 15.5,
+    "hours_out": 23.9,
+    "hours_ret": 20.2,
     "legs_out": [
      {
-      "airline": "Israir",
-      "arr": "2027-04-18T02:35:00",
-      "dep": "2027-04-17T23:00:00",
-      "flight": "6H893",
+      "airline": "ITA Airways",
+      "arr": "2027-04-21T08:00:00",
+      "dep": "2027-04-21T05:15:00",
+      "flight": "AZ809",
       "from": "TLV",
-      "to": "TBS"
+      "to": "FCO"
+     },
+     {
+      "airline": "ITA Airways",
+      "arr": "2027-04-22T01:10:00",
+      "dep": "2027-04-21T13:55:00",
+      "flight": "AZ770",
+      "from": "FCO",
+      "to": "DEL"
      },
      {
       "airline": "IndiGo Airlines",
-      "arr": "2027-04-18T18:20:00",
-      "dep": "2027-04-18T10:50:00",
-      "flight": "6E1824",
-      "from": "TBS",
-      "to": "BOM"
-     },
-     {
-      "airline": "IndiGo Airlines",
-      "arr": "2027-04-18T23:30:00",
-      "dep": "2027-04-18T22:15:00",
-      "flight": "6E5106",
-      "from": "BOM",
+      "arr": "2027-04-22T07:40:00",
+      "dep": "2027-04-22T05:10:00",
+      "flight": "6E5341",
+      "from": "DEL",
       "to": "GOI"
      }
     ],
     "legs_ret": [
      {
       "airline": "IndiGo Airlines",
-      "arr": "2027-05-02T01:10:00",
-      "dep": "2027-05-01T22:30:00",
-      "flight": "6E5008",
+      "arr": "2027-05-05T23:15:00",
+      "dep": "2027-05-05T21:35:00",
+      "flight": "6E281",
       "from": "GOI",
-      "to": "DEL"
+      "to": "AMD"
      },
      {
-      "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T07:25:00",
-      "dep": "2027-05-02T04:15:00",
-      "flight": "J2508",
-      "from": "DEL",
-      "to": "GYD"
+      "airline": "IndiGo Airlines",
+      "arr": "2027-05-06T04:15:00",
+      "dep": "2027-05-06T02:50:00",
+      "flight": "6E1477",
+      "from": "AMD",
+      "to": "DXB"
      },
      {
-      "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T11:30:00",
-      "dep": "2027-05-02T09:05:00",
-      "flight": "J2263",
-      "from": "GYD",
+      "airline": "El Al Israel Airlines",
+      "arr": "2027-05-06T15:20:00",
+      "dep": "2027-05-06T12:25:00",
+      "flight": "LY972",
+      "from": "DXB",
       "to": "TLV"
      }
     ],
     "nights": 14,
     "notes": [],
-    "price": 1072,
-    "ret": "2027-05-01",
-    "seen": "2026-12-26",
+    "price": 1103,
+    "ret": "2027-05-05",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/ywdhb4yc63",
-    "vac": 4,
+    "url": "https://kiwi.com/u/mdutxc7t6h",
+    "vac": 5,
     "via_out": [
-     "TBS",
-     "BOM"
+     "FCO",
+     "DEL"
     ],
     "via_ret": [
-     "DEL",
-     "GYD"
+     "AMD",
+     "DXB"
     ]
    },
    "flex": {
@@ -3727,32 +3758,32 @@
      "Air India Limited",
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-04-14",
+    "dep": "2027-04-12",
     "dest": "GOI",
     "europe": false,
-    "hours_out": 27.8,
+    "hours_out": 13.7,
     "hours_ret": 17.2,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-15T04:00:00",
-      "dep": "2027-04-14T23:55:00",
-      "flight": "J2268",
+      "arr": "2027-04-12T18:10:00",
+      "dep": "2027-04-12T14:05:00",
+      "flight": "J2270",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-16T00:30:00",
-      "dep": "2027-04-15T17:55:00",
+      "arr": "2027-04-13T04:10:00",
+      "dep": "2027-04-12T21:35:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
      },
      {
       "airline": "Air India Limited",
-      "arr": "2027-04-16T06:15:00",
-      "dep": "2027-04-16T05:10:00",
+      "arr": "2027-04-13T06:15:00",
+      "dep": "2027-04-13T05:10:00",
       "flight": "AI603",
       "from": "BOM",
       "to": "GOI"
@@ -3784,15 +3815,15 @@
       "to": "TLV"
      }
     ],
-    "nights": 19,
+    "nights": 21,
     "notes": [],
-    "price": 929,
+    "price": 894,
     "ret": "2027-05-03",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/syjdygv6fn",
-    "vac": 8,
+    "url": "https://kiwi.com/u/8hru4fzvmh",
+    "vac": 10,
     "via_out": [
      "GYD",
      "BOM"
@@ -3804,87 +3835,86 @@
    },
    "now": {
     "airlines": [
-     "Azerbaijan Airlines",
-     "IndiGo Airlines",
-     "Israir"
+     "Air India Limited",
+     "Azerbaijan Airlines"
     ],
-    "dep": "2027-04-13",
+    "dep": "2027-04-12",
     "dest": "GOI",
-    "europe": true,
-    "hours_out": 48.7,
-    "hours_ret": 15.5,
+    "europe": false,
+    "hours_out": 13.7,
+    "hours_ret": 17.2,
     "legs_out": [
      {
-      "airline": "Israir",
-      "arr": "2027-04-13T22:35:00",
-      "dep": "2027-04-13T20:20:00",
-      "flight": "6H561",
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-04-12T18:10:00",
+      "dep": "2027-04-12T14:05:00",
+      "flight": "J2270",
       "from": "TLV",
-      "to": "ATH"
+      "to": "GYD"
      },
      {
-      "airline": "IndiGo Airlines",
-      "arr": "2027-04-15T00:30:00",
-      "dep": "2027-04-14T14:35:00",
-      "flight": "6E1904",
-      "from": "ATH",
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-04-13T04:10:00",
+      "dep": "2027-04-12T21:35:00",
+      "flight": "J2515",
+      "from": "GYD",
       "to": "BOM"
      },
      {
-      "airline": "IndiGo Airlines",
-      "arr": "2027-04-15T23:30:00",
-      "dep": "2027-04-15T22:15:00",
-      "flight": "6E5106",
+      "airline": "Air India Limited",
+      "arr": "2027-04-13T06:15:00",
+      "dep": "2027-04-13T05:10:00",
+      "flight": "AI603",
       "from": "BOM",
       "to": "GOI"
      }
     ],
     "legs_ret": [
      {
-      "airline": "IndiGo Airlines",
-      "arr": "2027-05-03T01:10:00",
-      "dep": "2027-05-02T22:30:00",
-      "flight": "6E5008",
+      "airline": "Air India Limited",
+      "arr": "2027-05-04T00:15:00",
+      "dep": "2027-05-03T22:45:00",
+      "flight": "AI2506",
       "from": "GOI",
-      "to": "DEL"
+      "to": "BOM"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-03T07:25:00",
-      "dep": "2027-05-03T04:15:00",
-      "flight": "J2508",
-      "from": "DEL",
+      "arr": "2027-05-04T09:00:00",
+      "dep": "2027-05-04T05:10:00",
+      "flight": "J2516",
+      "from": "BOM",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-03T11:30:00",
-      "dep": "2027-05-03T09:05:00",
-      "flight": "J2263",
+      "arr": "2027-05-04T13:30:00",
+      "dep": "2027-05-04T11:05:00",
+      "flight": "J2269",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 19,
+    "nights": 21,
     "notes": [],
-    "price": 881,
-    "ret": "2027-05-02",
-    "seen": "2026-12-26",
+    "price": 894,
+    "ret": "2027-05-03",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/wx5pynvmh8",
-    "vac": 8,
+    "url": "https://kiwi.com/u/8hru4fzvmh",
+    "vac": 10,
     "via_out": [
-     "ATH",
+     "GYD",
      "BOM"
     ],
     "via_ret": [
-     "DEL",
+     "BOM",
      "GYD"
     ]
    },
-   "now_day": "2026-12-26",
-   "prev_day_price": 883,
+   "now_day": "2026-12-27",
+   "prev_day_price": 881,
    "stops": {
     "AUH": {
      "airlines": [
@@ -4010,7 +4040,7 @@
     "src": "google",
     "vac": 12
    },
-   "checked": "2026-12-26T23:13:26+00:00",
+   "checked": "2026-12-27T00:56:34+00:00",
    "direct": {
     "airlines": [
      "Arkia"
@@ -4126,114 +4156,32 @@
      "Scoot",
      "VietJet Air"
     ],
-    "dep": "2027-04-17",
+    "dep": "2027-04-13",
     "dest": "HAN",
     "europe": true,
-    "hours_out": 39.7,
+    "hours_out": 42.7,
     "hours_ret": 19.8,
     "legs_out": [
      {
       "airline": "Israir",
-      "arr": "2027-04-17T20:55:00",
-      "dep": "2027-04-17T18:40:00",
-      "flight": "6H569",
+      "arr": "2027-04-13T22:35:00",
+      "dep": "2027-04-13T20:20:00",
+      "flight": "6H561",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-19T01:30:00",
-      "dep": "2027-04-18T09:30:00",
+      "arr": "2027-04-15T01:30:00",
+      "dep": "2027-04-14T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-19T14:20:00",
-      "dep": "2027-04-19T11:55:00",
-      "flight": "TR514",
-      "from": "SIN",
-      "to": "HAN"
-     }
-    ],
-    "legs_ret": [
-     {
-      "airline": "VietJet Air",
-      "arr": "2027-05-01T22:55:00",
-      "dep": "2027-05-01T19:40:00",
-      "flight": "VJ971",
-      "from": "HAN",
-      "to": "DEL"
-     },
-     {
-      "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T07:25:00",
-      "dep": "2027-05-02T04:15:00",
-      "flight": "J2508",
-      "from": "DEL",
-      "to": "GYD"
-     },
-     {
-      "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T11:30:00",
-      "dep": "2027-05-02T09:05:00",
-      "flight": "J2263",
-      "from": "GYD",
-      "to": "TLV"
-     }
-    ],
-    "nights": 14,
-    "notes": [],
-    "price": 1047,
-    "ret": "2027-05-01",
-    "seen": "2026-12-26",
-    "separate": true,
-    "src": "kiwi",
-    "url": "https://kiwi.com/u/7vx52gv397",
-    "vac": 4,
-    "via_out": [
-     "ATH",
-     "SIN"
-    ],
-    "via_ret": [
-     "DEL",
-     "GYD"
-    ]
-   },
-   "flex": {
-    "airlines": [
-     "Azerbaijan Airlines",
-     "Scoot",
-     "VietJet Air",
-     "Wizz Air Malta"
-    ],
-    "dep": "2027-04-06",
-    "dest": "HAN",
-    "europe": true,
-    "hours_out": 50.1,
-    "hours_ret": 19.8,
-    "legs_out": [
-     {
-      "airline": "Wizz Air Malta",
-      "arr": "2027-04-06T15:15:00",
-      "dep": "2027-04-06T12:55:00",
-      "flight": "W48401",
-      "from": "TLV",
-      "to": "ATH"
-     },
-     {
-      "airline": "Scoot",
-      "arr": "2027-04-08T01:30:00",
-      "dep": "2027-04-07T09:30:00",
-      "flight": "TR51",
-      "from": "ATH",
-      "to": "SIN"
-     },
-     {
-      "airline": "Scoot",
-      "arr": "2027-04-08T19:00:00",
-      "dep": "2027-04-08T16:35:00",
+      "arr": "2027-04-15T19:00:00",
+      "dep": "2027-04-15T16:35:00",
       "flight": "TR532",
       "from": "SIN",
       "to": "HAN"
@@ -4265,14 +4213,96 @@
       "to": "TLV"
      }
     ],
-    "nights": 25,
+    "nights": 18,
     "notes": [],
-    "price": 972,
+    "price": 1011,
     "ret": "2027-05-01",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/gvyvt7g22x",
+    "url": "https://kiwi.com/u/nb349yuywt",
+    "vac": 7,
+    "via_out": [
+     "ATH",
+     "SIN"
+    ],
+    "via_ret": [
+     "DEL",
+     "GYD"
+    ]
+   },
+   "flex": {
+    "airlines": [
+     "Aegean",
+     "Azerbaijan Airlines",
+     "Scoot",
+     "VietJet Air"
+    ],
+    "dep": "2027-04-09",
+    "dest": "HAN",
+    "europe": true,
+    "hours_out": 23.8,
+    "hours_ret": 19.8,
+    "legs_out": [
+     {
+      "airline": "Aegean",
+      "arr": "2027-04-09T07:10:00",
+      "dep": "2027-04-09T05:00:00",
+      "flight": "A3929",
+      "from": "TLV",
+      "to": "ATH"
+     },
+     {
+      "airline": "Scoot",
+      "arr": "2027-04-10T01:30:00",
+      "dep": "2027-04-09T09:30:00",
+      "flight": "TR51",
+      "from": "ATH",
+      "to": "SIN"
+     },
+     {
+      "airline": "Scoot",
+      "arr": "2027-04-10T08:50:00",
+      "dep": "2027-04-10T06:25:00",
+      "flight": "TR544",
+      "from": "SIN",
+      "to": "HAN"
+     }
+    ],
+    "legs_ret": [
+     {
+      "airline": "VietJet Air",
+      "arr": "2027-05-04T22:55:00",
+      "dep": "2027-05-04T19:40:00",
+      "flight": "VJ971",
+      "from": "HAN",
+      "to": "DEL"
+     },
+     {
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-05-05T07:25:00",
+      "dep": "2027-05-05T04:15:00",
+      "flight": "J2508",
+      "from": "DEL",
+      "to": "GYD"
+     },
+     {
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-05-05T11:30:00",
+      "dep": "2027-05-05T09:05:00",
+      "flight": "J2263",
+      "from": "GYD",
+      "to": "TLV"
+     }
+    ],
+    "nights": 25,
+    "notes": [],
+    "price": 1100,
+    "ret": "2027-05-04",
+    "seen": "2026-12-27",
+    "separate": true,
+    "src": "kiwi",
+    "url": "https://kiwi.com/u/zwub5tytsv",
     "vac": 12,
     "via_out": [
      "ATH",
@@ -4330,38 +4360,120 @@
    },
    "noeu": {
     "airlines": [
-     "Akasa Air",
      "Azerbaijan Airlines",
-     "VietJet Air"
+     "IndiGo Airlines",
+     "Vietnam Airlines"
     ],
-    "dep": "2027-04-14",
+    "dep": "2027-04-13",
     "dest": "HAN",
     "europe": false,
-    "hours_out": 32.1,
-    "hours_ret": 19.8,
+    "hours_out": 17.5,
+    "hours_ret": 22.8,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-15T04:00:00",
-      "dep": "2027-04-14T23:55:00",
-      "flight": "J2268",
+      "arr": "2027-04-13T16:35:00",
+      "dep": "2027-04-13T12:30:00",
+      "flight": "J2264",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-04-16T00:30:00",
-      "dep": "2027-04-15T17:55:00",
+      "arr": "2027-04-14T00:30:00",
+      "dep": "2027-04-13T17:55:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
      },
      {
-      "airline": "Akasa Air",
-      "arr": "2027-04-16T12:00:00",
-      "dep": "2027-04-16T05:45:00",
-      "flight": "QP625",
+      "airline": "IndiGo Airlines",
+      "arr": "2027-04-14T10:00:00",
+      "dep": "2027-04-14T04:15:00",
+      "flight": "6E1637",
       "from": "BOM",
+      "to": "HAN"
+     }
+    ],
+    "legs_ret": [
+     {
+      "airline": "Vietnam Airlines",
+      "arr": "2027-05-02T21:35:00",
+      "dep": "2027-05-02T18:15:00",
+      "flight": "VN973",
+      "from": "HAN",
+      "to": "BOM"
+     },
+     {
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-05-03T09:00:00",
+      "dep": "2027-05-03T05:10:00",
+      "flight": "J2516",
+      "from": "BOM",
+      "to": "GYD"
+     },
+     {
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-05-03T13:05:00",
+      "dep": "2027-05-03T10:40:00",
+      "flight": "J2269",
+      "from": "GYD",
+      "to": "TLV"
+     }
+    ],
+    "nights": 19,
+    "notes": [],
+    "price": 1184,
+    "ret": "2027-05-02",
+    "seen": "2026-12-27",
+    "separate": true,
+    "src": "kiwi",
+    "url": "https://kiwi.com/u/c2nbdyrcp8",
+    "vac": 8,
+    "via_out": [
+     "GYD",
+     "BOM"
+    ],
+    "via_ret": [
+     "BOM",
+     "GYD"
+    ]
+   },
+   "now": {
+    "airlines": [
+     "Azerbaijan Airlines",
+     "Israir",
+     "Scoot",
+     "VietJet Air"
+    ],
+    "dep": "2027-04-13",
+    "dest": "HAN",
+    "europe": true,
+    "hours_out": 42.7,
+    "hours_ret": 19.8,
+    "legs_out": [
+     {
+      "airline": "Israir",
+      "arr": "2027-04-13T22:35:00",
+      "dep": "2027-04-13T20:20:00",
+      "flight": "6H561",
+      "from": "TLV",
+      "to": "ATH"
+     },
+     {
+      "airline": "Scoot",
+      "arr": "2027-04-15T01:30:00",
+      "dep": "2027-04-14T09:30:00",
+      "flight": "TR51",
+      "from": "ATH",
+      "to": "SIN"
+     },
+     {
+      "airline": "Scoot",
+      "arr": "2027-04-15T19:00:00",
+      "dep": "2027-04-15T16:35:00",
+      "flight": "TR532",
+      "from": "SIN",
       "to": "HAN"
      }
     ],
@@ -4391,97 +4503,15 @@
       "to": "TLV"
      }
     ],
-    "nights": 20,
+    "nights": 21,
     "notes": [],
-    "price": 1140,
+    "price": 974,
     "ret": "2027-05-04",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/gpfwc2bsu9",
-    "vac": 9,
-    "via_out": [
-     "GYD",
-     "BOM"
-    ],
-    "via_ret": [
-     "DEL",
-     "GYD"
-    ]
-   },
-   "now": {
-    "airlines": [
-     "Azerbaijan Airlines",
-     "Israir",
-     "Scoot",
-     "VietJet Air"
-    ],
-    "dep": "2027-04-17",
-    "dest": "HAN",
-    "europe": true,
-    "hours_out": 39.7,
-    "hours_ret": 19.8,
-    "legs_out": [
-     {
-      "airline": "Israir",
-      "arr": "2027-04-17T20:55:00",
-      "dep": "2027-04-17T18:40:00",
-      "flight": "6H569",
-      "from": "TLV",
-      "to": "ATH"
-     },
-     {
-      "airline": "Scoot",
-      "arr": "2027-04-19T01:30:00",
-      "dep": "2027-04-18T09:30:00",
-      "flight": "TR51",
-      "from": "ATH",
-      "to": "SIN"
-     },
-     {
-      "airline": "Scoot",
-      "arr": "2027-04-19T14:20:00",
-      "dep": "2027-04-19T11:55:00",
-      "flight": "TR514",
-      "from": "SIN",
-      "to": "HAN"
-     }
-    ],
-    "legs_ret": [
-     {
-      "airline": "VietJet Air",
-      "arr": "2027-05-06T22:55:00",
-      "dep": "2027-05-06T19:40:00",
-      "flight": "VJ971",
-      "from": "HAN",
-      "to": "DEL"
-     },
-     {
-      "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-07T07:25:00",
-      "dep": "2027-05-07T04:15:00",
-      "flight": "J2508",
-      "from": "DEL",
-      "to": "GYD"
-     },
-     {
-      "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-07T11:30:00",
-      "dep": "2027-05-07T09:05:00",
-      "flight": "J2263",
-      "from": "GYD",
-      "to": "TLV"
-     }
-    ],
-    "nights": 19,
-    "notes": [],
-    "price": 982,
-    "ret": "2027-05-06",
-    "seen": "2026-12-26",
-    "separate": true,
-    "src": "kiwi",
-    "url": "https://kiwi.com/u/t2nhyp9r7x",
-    "vac": 9,
+    "url": "https://kiwi.com/u/px9j7y2guk",
+    "vac": 10,
     "via_out": [
      "ATH",
      "SIN"
@@ -4491,7 +4521,7 @@
      "GYD"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Etihad Airways"
@@ -4556,7 +4586,7 @@
      "AUH"
     ]
    },
-   "prev_day_price": 956,
+   "prev_day_price": 982,
    "stops": {
     "AUH": {
      "airlines": [
@@ -4792,7 +4822,7 @@
     "src": "google",
     "vac": 10
    },
-   "checked": "2026-12-26T23:04:40+00:00",
+   "checked": "2026-12-27T01:06:56+00:00",
    "direct": {
     "airlines": [
      "El Al Israel Airlines"
@@ -4903,83 +4933,84 @@
    },
    "fewvac": {
     "airlines": [
-     "Arkia",
-     "Israir",
-     "Scoot"
+     "Air Arabia",
+     "Air India Limited",
+     "El Al Israel Airlines",
+     "SKY express"
     ],
-    "dep": "2027-04-20",
+    "dep": "2027-04-21",
     "dest": "HKT",
     "europe": true,
-    "hours_out": 30.7,
-    "hours_ret": 22.1,
+    "hours_out": 31.1,
+    "hours_ret": 20.8,
     "legs_out": [
      {
-      "airline": "Arkia",
-      "arr": "2027-04-20T23:45:00",
-      "dep": "2027-04-20T21:40:00",
-      "flight": "IZ213",
+      "airline": "SKY express",
+      "arr": "2027-04-22T01:45:00",
+      "dep": "2027-04-21T23:30:00",
+      "flight": "GQ721",
       "from": "TLV",
       "to": "ATH"
      },
      {
-      "airline": "Scoot",
-      "arr": "2027-04-22T01:30:00",
-      "dep": "2027-04-21T09:30:00",
-      "flight": "TR51",
+      "airline": "Air Arabia",
+      "arr": "2027-04-22T19:40:00",
+      "dep": "2027-04-22T14:05:00",
+      "flight": "G9685",
       "from": "ATH",
-      "to": "SIN"
+      "to": "SHJ"
      },
      {
-      "airline": "Scoot",
-      "arr": "2027-04-22T08:20:00",
-      "dep": "2027-04-22T07:30:00",
-      "flight": "TR658",
-      "from": "SIN",
+      "airline": "Air Arabia",
+      "arr": "2027-04-23T10:35:00",
+      "dep": "2027-04-23T00:50:00",
+      "flight": "G9699",
+      "from": "SHJ",
       "to": "HKT"
      }
     ],
     "legs_ret": [
      {
-      "airline": "Scoot",
-      "arr": "2027-05-05T00:15:00",
-      "dep": "2027-05-04T21:10:00",
-      "flight": "TR653",
+      "airline": "Air India Limited",
+      "arr": "2027-05-06T01:55:00",
+      "dep": "2027-05-05T22:30:00",
+      "flight": "AI2377",
       "from": "HKT",
-      "to": "SIN"
+      "to": "DEL"
      },
      {
-      "airline": "Scoot",
-      "arr": "2027-05-05T08:15:00",
-      "dep": "2027-05-05T01:15:00",
-      "flight": "TR50",
-      "from": "SIN",
-      "to": "ATH"
+      "airline": "Air India Limited",
+      "arr": "2027-05-06T08:40:00",
+      "dep": "2027-05-06T06:40:00",
+      "flight": "AI929",
+      "from": "DEL",
+      "to": "DXB"
      },
      {
-      "airline": "Israir",
-      "arr": "2027-05-05T15:15:00",
-      "dep": "2027-05-05T13:15:00",
-      "flight": "6H564",
-      "from": "ATH",
+      "airline": "El Al Israel Airlines",
+      "arr": "2027-05-06T15:20:00",
+      "dep": "2027-05-06T12:25:00",
+      "flight": "LY972",
+      "from": "DXB",
       "to": "TLV"
      }
     ],
     "nights": 14,
     "notes": [],
-    "price": 1118,
-    "ret": "2027-05-04",
-    "seen": "2026-12-26",
+    "price": 1136,
+    "ret": "2027-05-05",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/smsx9njdty",
+    "url": "https://kiwi.com/u/7bn9854w2w",
     "vac": 5,
     "via_out": [
      "ATH",
-     "SIN"
+     "SHJ"
     ],
     "via_ret": [
-     "SIN",
-     "ATH"
+     "DEL",
+     "DXB"
     ]
    },
    "flex": {
@@ -4987,7 +5018,7 @@
      "Israir",
      "Scoot"
     ],
-    "dep": "2027-04-11",
+    "dep": "2027-04-10",
     "dest": "HKT",
     "europe": true,
     "hours_out": 33.7,
@@ -4995,24 +5026,24 @@
     "legs_out": [
      {
       "airline": "Israir",
-      "arr": "2027-04-11T20:55:00",
-      "dep": "2027-04-11T18:40:00",
-      "flight": "6H565",
+      "arr": "2027-04-10T20:55:00",
+      "dep": "2027-04-10T18:40:00",
+      "flight": "6H569",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-13T01:30:00",
-      "dep": "2027-04-12T09:30:00",
+      "arr": "2027-04-12T01:30:00",
+      "dep": "2027-04-11T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-13T08:20:00",
-      "dep": "2027-04-13T07:30:00",
+      "arr": "2027-04-12T08:20:00",
+      "dep": "2027-04-12T07:30:00",
       "flight": "TR658",
       "from": "SIN",
       "to": "HKT"
@@ -5044,14 +5075,14 @@
       "to": "TLV"
      }
     ],
-    "nights": 23,
+    "nights": 24,
     "notes": [],
-    "price": 924,
+    "price": 898,
     "ret": "2027-05-04",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/xpbww76rc6",
+    "url": "https://kiwi.com/u/dck8tnxhrn",
     "vac": 12,
     "via_out": [
      "ATH",
@@ -5287,32 +5318,32 @@
      "Israir",
      "Scoot"
     ],
-    "dep": "2027-04-17",
+    "dep": "2027-04-13",
     "dest": "HKT",
     "europe": true,
-    "hours_out": 33.7,
-    "hours_ret": 21.1,
+    "hours_out": 32.0,
+    "hours_ret": 22.1,
     "legs_out": [
      {
       "airline": "Israir",
-      "arr": "2027-04-17T20:55:00",
-      "dep": "2027-04-17T18:40:00",
-      "flight": "6H569",
+      "arr": "2027-04-13T22:35:00",
+      "dep": "2027-04-13T20:20:00",
+      "flight": "6H561",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-19T01:30:00",
-      "dep": "2027-04-18T09:30:00",
+      "arr": "2027-04-15T01:30:00",
+      "dep": "2027-04-14T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-19T08:20:00",
-      "dep": "2027-04-19T07:30:00",
+      "arr": "2027-04-15T08:20:00",
+      "dep": "2027-04-15T07:30:00",
       "flight": "TR658",
       "from": "SIN",
       "to": "HKT"
@@ -5321,38 +5352,38 @@
     "legs_ret": [
      {
       "airline": "Scoot",
-      "arr": "2027-05-07T00:15:00",
-      "dep": "2027-05-06T21:10:00",
+      "arr": "2027-05-05T00:15:00",
+      "dep": "2027-05-04T21:10:00",
       "flight": "TR653",
       "from": "HKT",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-05-07T08:15:00",
-      "dep": "2027-05-07T01:15:00",
+      "arr": "2027-05-05T08:15:00",
+      "dep": "2027-05-05T01:15:00",
       "flight": "TR50",
       "from": "SIN",
       "to": "ATH"
      },
      {
       "airline": "Israir",
-      "arr": "2027-05-07T14:15:00",
-      "dep": "2027-05-07T12:15:00",
-      "flight": "6H562",
+      "arr": "2027-05-05T15:15:00",
+      "dep": "2027-05-05T13:15:00",
+      "flight": "6H564",
       "from": "ATH",
       "to": "TLV"
      }
     ],
-    "nights": 19,
+    "nights": 21,
     "notes": [],
-    "price": 876,
-    "ret": "2027-05-06",
-    "seen": "2026-12-26",
+    "price": 1043,
+    "ret": "2027-05-04",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/6mcznnujz8",
-    "vac": 9,
+    "url": "https://kiwi.com/u/qrfvhgywr9",
+    "vac": 10,
     "via_out": [
      "ATH",
      "SIN"
@@ -5362,7 +5393,7 @@
      "ATH"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Etihad Airways"
@@ -5424,7 +5455,7 @@
      "AUH"
     ]
    },
-   "prev_day_price": 875,
+   "prev_day_price": 876,
    "stops": {
     "AUH": {
      "airlines": [
@@ -5717,36 +5748,38 @@
    },
    "flex": {
     "airlines": [
-     "Air India Limited",
+     "Cebu Pacific",
+     "El Al Israel Airlines",
      "Israir",
+     "Jetstar Japan",
      "Scoot"
     ],
-    "dep": "2027-04-15",
+    "dep": "2027-04-10",
     "dest": "KIX",
     "europe": true,
-    "hours_out": 35.2,
-    "hours_ret": 27.2,
+    "hours_out": 37.4,
+    "hours_ret": 47.4,
     "legs_out": [
      {
       "airline": "Israir",
-      "arr": "2027-04-15T23:40:00",
-      "dep": "2027-04-15T21:25:00",
-      "flight": "6H563",
+      "arr": "2027-04-10T20:55:00",
+      "dep": "2027-04-10T18:40:00",
+      "flight": "6H569",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-17T01:30:00",
-      "dep": "2027-04-16T09:30:00",
+      "arr": "2027-04-12T01:30:00",
+      "dep": "2027-04-11T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-17T14:35:00",
-      "dep": "2027-04-17T06:55:00",
+      "arr": "2027-04-12T14:05:00",
+      "dep": "2027-04-12T06:25:00",
       "flight": "TR820",
       "from": "SIN",
       "to": "KIX"
@@ -5754,37 +5787,46 @@
     ],
     "legs_ret": [
      {
-      "airline": "Air India Limited",
-      "arr": "2027-05-10T18:20:00",
-      "dep": "2027-05-10T11:50:00",
-      "flight": "AI359",
+      "airline": "Jetstar Japan",
+      "arr": "2027-05-05T01:20:00",
+      "dep": "2027-05-04T21:55:00",
+      "flight": "GK81",
       "from": "KIX",
-      "to": "DEL"
+      "to": "MNL"
      },
      {
-      "airline": "Air India Limited",
-      "arr": "2027-05-11T09:00:00",
-      "dep": "2027-05-11T05:05:00",
-      "flight": "AI139",
-      "from": "DEL",
+      "airline": "Cebu Pacific",
+      "arr": "2027-05-05T18:10:00",
+      "dep": "2027-05-05T12:25:00",
+      "flight": "5J18",
+      "from": "MNL",
+      "to": "DXB"
+     },
+     {
+      "airline": "El Al Israel Airlines",
+      "arr": "2027-05-06T15:20:00",
+      "dep": "2027-05-06T12:25:00",
+      "flight": "LY972",
+      "from": "DXB",
       "to": "TLV"
      }
     ],
-    "nights": 25,
+    "nights": 24,
     "notes": [],
-    "price": 1025,
-    "ret": "2027-05-10",
-    "seen": "2026-12-26",
+    "price": 1047,
+    "ret": "2027-05-04",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/7gu8h6cns9",
+    "url": "https://kiwi.com/u/yycg46wufx",
     "vac": 12,
     "via_out": [
      "ATH",
      "SIN"
     ],
     "via_ret": [
-     "DEL"
+     "MNL",
+     "DXB"
     ]
    },
    "google": {
@@ -6297,7 +6339,7 @@
     "src": "google",
     "vac": 8
    },
-   "checked": "2026-12-26T23:12:19+00:00",
+   "checked": "2026-12-27T01:06:00+00:00",
    "fast": {
     "airlines": [
      "Emirates"
@@ -6361,37 +6403,37 @@
    },
    "fewvac": {
     "airlines": [
-     "Aegean",
      "Azerbaijan Airlines",
+     "Israir",
      "Scoot",
-     "Vietnam Airlines"
+     "VietJet Air"
     ],
-    "dep": "2027-04-16",
+    "dep": "2027-04-13",
     "dest": "SGN",
     "europe": true,
-    "hours_out": 23.2,
-    "hours_ret": 20.9,
+    "hours_out": 31.9,
+    "hours_ret": 20.1,
     "legs_out": [
      {
-      "airline": "Aegean",
-      "arr": "2027-04-16T07:10:00",
-      "dep": "2027-04-16T05:00:00",
-      "flight": "A3929",
+      "airline": "Israir",
+      "arr": "2027-04-13T22:35:00",
+      "dep": "2027-04-13T20:20:00",
+      "flight": "6H561",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-17T01:30:00",
-      "dep": "2027-04-16T09:30:00",
+      "arr": "2027-04-15T01:30:00",
+      "dep": "2027-04-14T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-17T08:15:00",
-      "dep": "2027-04-17T07:00:00",
+      "arr": "2027-04-15T08:15:00",
+      "dep": "2027-04-15T07:00:00",
       "flight": "TR502",
       "from": "SIN",
       "to": "SGN"
@@ -6399,39 +6441,39 @@
     ],
     "legs_ret": [
      {
-      "airline": "Vietnam Airlines",
-      "arr": "2027-05-01T22:05:00",
-      "dep": "2027-05-01T18:35:00",
-      "flight": "VN977",
+      "airline": "VietJet Air",
+      "arr": "2027-05-03T22:55:00",
+      "dep": "2027-05-03T19:25:00",
+      "flight": "VJ895",
       "from": "SGN",
       "to": "DEL"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T07:25:00",
-      "dep": "2027-05-02T04:15:00",
+      "arr": "2027-05-04T07:25:00",
+      "dep": "2027-05-04T04:15:00",
       "flight": "J2508",
       "from": "DEL",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-05-02T11:30:00",
-      "dep": "2027-05-02T09:05:00",
+      "arr": "2027-05-04T11:30:00",
+      "dep": "2027-05-04T09:05:00",
       "flight": "J2263",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 15,
+    "nights": 20,
     "notes": [],
-    "price": 1209,
-    "ret": "2027-05-01",
-    "seen": "2026-12-26",
+    "price": 952,
+    "ret": "2027-05-03",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/42w9rywrxh",
-    "vac": 4,
+    "url": "https://kiwi.com/u/7vu3c6ckg2",
+    "vac": 9,
     "via_out": [
      "ATH",
      "SIN"
@@ -6750,32 +6792,32 @@
      "Israir",
      "Scoot"
     ],
-    "dep": "2027-04-17",
+    "dep": "2027-04-13",
     "dest": "SGN",
     "europe": true,
-    "hours_out": 33.6,
-    "hours_ret": 23.8,
+    "hours_out": 31.9,
+    "hours_ret": 24.8,
     "legs_out": [
      {
       "airline": "Israir",
-      "arr": "2027-04-17T20:55:00",
-      "dep": "2027-04-17T18:40:00",
-      "flight": "6H569",
+      "arr": "2027-04-13T22:35:00",
+      "dep": "2027-04-13T20:20:00",
+      "flight": "6H561",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-19T01:30:00",
-      "dep": "2027-04-18T09:30:00",
+      "arr": "2027-04-15T01:30:00",
+      "dep": "2027-04-14T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-19T08:15:00",
-      "dep": "2027-04-19T07:00:00",
+      "arr": "2027-04-15T08:15:00",
+      "dep": "2027-04-15T07:00:00",
       "flight": "TR502",
       "from": "SIN",
       "to": "SGN"
@@ -6784,38 +6826,38 @@
     "legs_ret": [
      {
       "airline": "Scoot",
-      "arr": "2027-05-06T21:30:00",
-      "dep": "2027-05-06T18:25:00",
+      "arr": "2027-05-04T21:30:00",
+      "dep": "2027-05-04T18:25:00",
       "flight": "TR517",
       "from": "SGN",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-05-07T08:15:00",
-      "dep": "2027-05-07T01:15:00",
+      "arr": "2027-05-05T08:15:00",
+      "dep": "2027-05-05T01:15:00",
       "flight": "TR50",
       "from": "SIN",
       "to": "ATH"
      },
      {
       "airline": "Israir",
-      "arr": "2027-05-07T14:15:00",
-      "dep": "2027-05-07T12:15:00",
-      "flight": "6H562",
+      "arr": "2027-05-05T15:15:00",
+      "dep": "2027-05-05T13:15:00",
+      "flight": "6H564",
       "from": "ATH",
       "to": "TLV"
      }
     ],
-    "nights": 19,
+    "nights": 21,
     "notes": [],
-    "price": 860,
-    "ret": "2027-05-06",
-    "seen": "2026-12-26",
+    "price": 915,
+    "ret": "2027-05-04",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/rszk638qnw",
-    "vac": 9,
+    "url": "https://kiwi.com/u/u6ukjmp2ut",
+    "vac": 10,
     "via_out": [
      "ATH",
      "SIN"
@@ -6825,7 +6867,7 @@
      "ATH"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Emirates"
@@ -7193,36 +7235,35 @@
    },
    "flex": {
     "airlines": [
-     "Air India Limited",
-     "SKY express",
+     "Israir",
      "Scoot"
     ],
-    "dep": "2027-04-15",
+    "dep": "2027-04-10",
     "dest": "HND",
     "europe": true,
-    "hours_out": 43.5,
-    "hours_ret": 27.2,
+    "hours_out": 48.3,
+    "hours_ret": 35.9,
     "legs_out": [
      {
-      "airline": "SKY express",
-      "arr": "2027-04-16T01:45:00",
-      "dep": "2027-04-15T23:30:00",
-      "flight": "GQ721",
+      "airline": "Israir",
+      "arr": "2027-04-10T20:55:00",
+      "dep": "2027-04-10T18:40:00",
+      "flight": "6H569",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-17T01:30:00",
-      "dep": "2027-04-16T09:30:00",
+      "arr": "2027-04-12T01:30:00",
+      "dep": "2027-04-11T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-04-18T01:00:00",
-      "dep": "2027-04-17T16:55:00",
+      "arr": "2027-04-13T01:00:00",
+      "dep": "2027-04-12T16:55:00",
       "flight": "TR804",
       "from": "SIN",
       "to": "HND"
@@ -7230,37 +7271,46 @@
     ],
     "legs_ret": [
      {
-      "airline": "Air India Limited",
-      "arr": "2027-05-10T17:30:00",
-      "dep": "2027-05-10T11:50:00",
-      "flight": "AI357",
-      "from": "HND",
-      "to": "DEL"
+      "airline": "Scoot",
+      "arr": "2027-05-06T14:35:00",
+      "dep": "2027-05-06T08:20:00",
+      "flight": "TR895",
+      "from": "NRT",
+      "to": "SIN"
      },
      {
-      "airline": "Air India Limited",
-      "arr": "2027-05-11T09:00:00",
-      "dep": "2027-05-11T05:05:00",
-      "flight": "AI139",
-      "from": "DEL",
+      "airline": "Scoot",
+      "arr": "2027-05-07T08:15:00",
+      "dep": "2027-05-07T01:15:00",
+      "flight": "TR50",
+      "from": "SIN",
+      "to": "ATH"
+     },
+     {
+      "airline": "Israir",
+      "arr": "2027-05-07T14:15:00",
+      "dep": "2027-05-07T12:15:00",
+      "flight": "6H562",
+      "from": "ATH",
       "to": "TLV"
      }
     ],
-    "nights": 25,
+    "nights": 26,
     "notes": [],
-    "price": 1023,
-    "ret": "2027-05-10",
-    "seen": "2026-12-26",
+    "price": 1017,
+    "ret": "2027-05-06",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/4nb63q8gsp",
-    "vac": 12,
+    "url": "https://kiwi.com/u/ncgf4pup6z",
+    "vac": 14,
     "via_out": [
      "ATH",
      "SIN"
     ],
     "via_ret": [
-     "DEL"
+     "SIN",
+     "ATH"
     ]
    },
    "google": {
@@ -8742,63 +8792,85 @@
    },
    "flex": {
     "airlines": [
-     "Swiss International Air Lines"
+     "Air Arabia",
+     "SKY express",
+     "Wizz Air Malta"
     ],
-    "dep": "2027-09-29",
+    "dep": "2027-10-03",
     "dest": "BKK",
     "europe": true,
-    "hours_out": 35.8,
-    "hours_ret": 32.3,
+    "hours_out": 19.8,
+    "hours_ret": 26.6,
     "legs_out": [
      {
-      "airline": "Swiss International Air Lines",
-      "arr": "2027-09-29T21:25:00",
-      "dep": "2027-09-29T18:05:00",
-      "flight": "LX253",
+      "airline": "SKY express",
+      "arr": "2027-10-03T08:45:00",
+      "dep": "2027-10-03T06:30:00",
+      "flight": "GQ721",
       "from": "TLV",
-      "to": "ZRH"
+      "to": "ATH"
      },
      {
-      "airline": "Swiss International Air Lines",
-      "arr": "2027-10-01T09:50:00",
-      "dep": "2027-09-30T17:55:00",
-      "flight": "LX180",
-      "from": "ZRH",
+      "airline": "Air Arabia",
+      "arr": "2027-10-03T19:40:00",
+      "dep": "2027-10-03T14:05:00",
+      "flight": "G9685",
+      "from": "ATH",
+      "to": "SHJ"
+     },
+     {
+      "airline": "Air Arabia",
+      "arr": "2027-10-04T06:20:00",
+      "dep": "2027-10-03T20:40:00",
+      "flight": "G9845",
+      "from": "SHJ",
       "to": "BKK"
      }
     ],
     "legs_ret": [
      {
-      "airline": "Swiss International Air Lines",
-      "arr": "2027-10-25T19:35:00",
-      "dep": "2027-10-25T12:35:00",
-      "flight": "LX181",
+      "airline": "Air Arabia",
+      "arr": "2027-10-26T14:40:00",
+      "dep": "2027-10-26T11:20:00",
+      "flight": "G9824",
       "from": "BKK",
-      "to": "ZRH"
+      "to": "SHJ"
      },
      {
-      "airline": "Swiss International Air Lines",
-      "arr": "2027-10-26T16:55:00",
-      "dep": "2027-10-26T11:50:00",
-      "flight": "LX252",
-      "from": "ZRH",
+      "airline": "Air Arabia",
+      "arr": "2027-10-26T21:50:00",
+      "dep": "2027-10-26T17:10:00",
+      "flight": "G9695",
+      "from": "SHJ",
+      "to": "BGY"
+     },
+     {
+      "airline": "Wizz Air Malta",
+      "arr": "2027-10-27T09:55:00",
+      "dep": "2027-10-27T05:00:00",
+      "flight": "W46431",
+      "from": "MXP",
       "to": "TLV"
      }
     ],
-    "nights": 26,
-    "notes": [],
-    "price": 945,
-    "ret": "2027-10-25",
-    "seen": "2026-12-26",
-    "separate": false,
+    "nights": 23,
+    "notes": [
+     "ראש השנה בבית"
+    ],
+    "price": 966,
+    "ret": "2027-10-26",
+    "seen": "2026-12-27",
+    "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/3mn3jcz925",
-    "vac": 11,
+    "url": "https://kiwi.com/u/nbrymchw54",
+    "vac": 10,
     "via_out": [
-     "ZRH"
+     "ATH",
+     "SHJ"
     ],
     "via_ret": [
-     "ZRH"
+     "SHJ",
+     "BGY"
     ]
    },
    "google": {
@@ -9170,29 +9242,29 @@
     "src": "google",
     "vac": 9
    },
-   "checked": "2026-12-26T21:28:37+00:00",
+   "checked": "2026-12-27T01:07:06+00:00",
    "fast": {
     "airlines": [
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-10-04",
+    "dep": "2027-10-05",
     "dest": "BOM",
     "europe": false,
-    "hours_out": 11.6,
+    "hours_out": 9.5,
     "hours_ret": 10.8,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-04T18:10:00",
-      "dep": "2027-10-04T14:05:00",
-      "flight": "J2270",
+      "arr": "2027-10-05T16:35:00",
+      "dep": "2027-10-05T12:30:00",
+      "flight": "J2264",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-05T04:10:00",
-      "dep": "2027-10-04T21:35:00",
+      "arr": "2027-10-06T00:30:00",
+      "dep": "2027-10-05T17:55:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
@@ -9201,33 +9273,32 @@
     "legs_ret": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-21T09:00:00",
-      "dep": "2027-10-21T05:10:00",
+      "arr": "2027-10-26T09:00:00",
+      "dep": "2027-10-26T05:10:00",
       "flight": "J2516",
       "from": "BOM",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-21T13:25:00",
-      "dep": "2027-10-21T11:00:00",
+      "arr": "2027-10-26T13:30:00",
+      "dep": "2027-10-26T11:05:00",
       "flight": "J2269",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 17,
+    "nights": 21,
     "notes": [
-     "מפספס 2 ימי חג",
      "ראש השנה בבית"
     ],
-    "price": 777,
-    "ret": "2027-10-21",
-    "seen": "2026-12-26",
+    "price": 778,
+    "ret": "2027-10-26",
+    "seen": "2026-12-27",
     "separate": false,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/v8q35gzdbr",
-    "vac": 7,
+    "url": "https://kiwi.com/u/9dj3f482tz",
+    "vac": 9,
     "via_out": [
      "GYD"
     ],
@@ -9239,7 +9310,7 @@
     "airlines": [
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-10-08",
+    "dep": "2027-10-03",
     "dest": "BOM",
     "europe": false,
     "hours_out": 11.2,
@@ -9247,16 +9318,16 @@
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-08T18:35:00",
-      "dep": "2027-10-08T14:30:00",
+      "arr": "2027-10-03T18:30:00",
+      "dep": "2027-10-03T14:25:00",
       "flight": "J2270",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-09T04:10:00",
-      "dep": "2027-10-08T21:35:00",
+      "arr": "2027-10-04T04:10:00",
+      "dep": "2027-10-03T21:35:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
@@ -9280,18 +9351,18 @@
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 19,
     "notes": [
      "מפספס 1 יום חג",
      "ראש השנה בבית"
     ],
     "price": 778,
     "ret": "2027-10-22",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": false,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/7g227gh4d4",
-    "vac": 3,
+    "url": "https://kiwi.com/u/3b3y2ycmds",
+    "vac": 7,
     "via_out": [
      "GYD"
     ],
@@ -9406,24 +9477,24 @@
     "airlines": [
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-10-04",
+    "dep": "2027-10-03",
     "dest": "BOM",
     "europe": false,
-    "hours_out": 11.6,
-    "hours_ret": 10.8,
+    "hours_out": 11.2,
+    "hours_ret": 12.5,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-04T18:10:00",
-      "dep": "2027-10-04T14:05:00",
+      "arr": "2027-10-03T18:30:00",
+      "dep": "2027-10-03T14:25:00",
       "flight": "J2270",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-05T04:10:00",
-      "dep": "2027-10-04T21:35:00",
+      "arr": "2027-10-04T04:10:00",
+      "dep": "2027-10-03T21:35:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
@@ -9432,32 +9503,32 @@
     "legs_ret": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-21T09:00:00",
-      "dep": "2027-10-21T05:10:00",
+      "arr": "2027-10-22T05:20:00",
+      "dep": "2027-10-22T01:30:00",
       "flight": "J2516",
       "from": "BOM",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-21T13:25:00",
-      "dep": "2027-10-21T11:00:00",
-      "flight": "J2269",
+      "arr": "2027-10-22T11:30:00",
+      "dep": "2027-10-22T09:05:00",
+      "flight": "J2263",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 17,
+    "nights": 19,
     "notes": [
-     "מפספס 2 ימי חג",
+     "מפספס 1 יום חג",
      "ראש השנה בבית"
     ],
-    "price": 777,
-    "ret": "2027-10-21",
-    "seen": "2026-12-26",
+    "price": 778,
+    "ret": "2027-10-22",
+    "seen": "2026-12-27",
     "separate": false,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/v8q35gzdbr",
+    "url": "https://kiwi.com/u/3b3y2ycmds",
     "vac": 7,
     "via_out": [
      "GYD"
@@ -9470,24 +9541,24 @@
     "airlines": [
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-10-04",
+    "dep": "2027-10-05",
     "dest": "BOM",
     "europe": false,
-    "hours_out": 11.6,
+    "hours_out": 9.5,
     "hours_ret": 10.8,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-04T18:10:00",
-      "dep": "2027-10-04T14:05:00",
-      "flight": "J2270",
+      "arr": "2027-10-05T16:35:00",
+      "dep": "2027-10-05T12:30:00",
+      "flight": "J2264",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-05T04:10:00",
-      "dep": "2027-10-04T21:35:00",
+      "arr": "2027-10-06T00:30:00",
+      "dep": "2027-10-05T17:55:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
@@ -9496,33 +9567,32 @@
     "legs_ret": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-21T09:00:00",
-      "dep": "2027-10-21T05:10:00",
+      "arr": "2027-10-26T09:00:00",
+      "dep": "2027-10-26T05:10:00",
       "flight": "J2516",
       "from": "BOM",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-21T13:25:00",
-      "dep": "2027-10-21T11:00:00",
+      "arr": "2027-10-26T13:30:00",
+      "dep": "2027-10-26T11:05:00",
       "flight": "J2269",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 17,
+    "nights": 21,
     "notes": [
-     "מפספס 2 ימי חג",
      "ראש השנה בבית"
     ],
-    "price": 777,
-    "ret": "2027-10-21",
-    "seen": "2026-12-26",
+    "price": 778,
+    "ret": "2027-10-26",
+    "seen": "2026-12-27",
     "separate": false,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/v8q35gzdbr",
-    "vac": 7,
+    "url": "https://kiwi.com/u/9dj3f482tz",
+    "vac": 9,
     "via_out": [
      "GYD"
     ],
@@ -9530,29 +9600,29 @@
      "GYD"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-10-04",
+    "dep": "2027-10-03",
     "dest": "BOM",
     "europe": false,
-    "hours_out": 11.6,
-    "hours_ret": 10.8,
+    "hours_out": 11.2,
+    "hours_ret": 12.5,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-04T18:10:00",
-      "dep": "2027-10-04T14:05:00",
+      "arr": "2027-10-03T18:30:00",
+      "dep": "2027-10-03T14:25:00",
       "flight": "J2270",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-05T04:10:00",
-      "dep": "2027-10-04T21:35:00",
+      "arr": "2027-10-04T04:10:00",
+      "dep": "2027-10-03T21:35:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
@@ -9561,32 +9631,32 @@
     "legs_ret": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-21T09:00:00",
-      "dep": "2027-10-21T05:10:00",
+      "arr": "2027-10-22T05:20:00",
+      "dep": "2027-10-22T01:30:00",
       "flight": "J2516",
       "from": "BOM",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-21T13:25:00",
-      "dep": "2027-10-21T11:00:00",
-      "flight": "J2269",
+      "arr": "2027-10-22T11:30:00",
+      "dep": "2027-10-22T09:05:00",
+      "flight": "J2263",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 17,
+    "nights": 19,
     "notes": [
-     "מפספס 2 ימי חג",
+     "מפספס 1 יום חג",
      "ראש השנה בבית"
     ],
-    "price": 777,
-    "ret": "2027-10-21",
-    "seen": "2026-12-26",
+    "price": 778,
+    "ret": "2027-10-22",
+    "seen": "2026-12-27",
     "separate": false,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/v8q35gzdbr",
+    "url": "https://kiwi.com/u/3b3y2ycmds",
     "vac": 7,
     "via_out": [
      "GYD"
@@ -9667,7 +9737,7 @@
     "src": "google",
     "vac": 7
    },
-   "checked": "2026-12-26T23:13:15+00:00",
+   "checked": "2026-12-27T00:55:58+00:00",
    "fast": {
     "airlines": [
      "El Al Israel Airlines",
@@ -9737,85 +9807,87 @@
    },
    "fewvac": {
     "airlines": [
-     "Israir",
-     "SKY express",
-     "Scoot"
+     "Austrian Airlines",
+     "Azerbaijan Airlines",
+     "Scoot",
+     "VietJet Air"
     ],
-    "dep": "2027-10-09",
+    "dep": "2027-10-08",
     "dest": "DAD",
     "europe": true,
-    "hours_out": 30.6,
-    "hours_ret": 36.0,
+    "hours_out": 46.2,
+    "hours_ret": 20.6,
     "legs_out": [
      {
-      "airline": "SKY express",
-      "arr": "2027-10-10T01:45:00",
-      "dep": "2027-10-09T23:30:00",
-      "flight": "GQ721",
+      "airline": "Austrian Airlines",
+      "arr": "2027-10-08T18:15:00",
+      "dep": "2027-10-08T15:30:00",
+      "flight": "OS80",
       "from": "TLV",
-      "to": "ATH"
+      "to": "VIE"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-10-11T01:30:00",
-      "dep": "2027-10-10T09:30:00",
-      "flight": "TR51",
-      "from": "ATH",
+      "arr": "2027-10-10T04:05:00",
+      "dep": "2027-10-09T10:25:00",
+      "flight": "TR61",
+      "from": "VIE",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-10-11T10:05:00",
-      "dep": "2027-10-11T08:00:00",
-      "flight": "TR510",
+      "arr": "2027-10-10T17:40:00",
+      "dep": "2027-10-10T15:35:00",
+      "flight": "TR518",
       "from": "SIN",
       "to": "DAD"
      }
     ],
     "legs_ret": [
      {
-      "airline": "Scoot",
-      "arr": "2027-10-23T22:30:00",
-      "dep": "2027-10-23T18:40:00",
-      "flight": "TR519",
+      "airline": "VietJet Air",
+      "arr": "2027-10-22T22:10:00",
+      "dep": "2027-10-22T18:55:00",
+      "flight": "VJ1983",
       "from": "DAD",
-      "to": "SIN"
+      "to": "DEL"
      },
      {
-      "airline": "Scoot",
-      "arr": "2027-10-24T08:15:00",
-      "dep": "2027-10-24T01:15:00",
-      "flight": "TR50",
-      "from": "SIN",
-      "to": "ATH"
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-10-23T07:25:00",
+      "dep": "2027-10-23T04:15:00",
+      "flight": "J2508",
+      "from": "DEL",
+      "to": "GYD"
      },
      {
-      "airline": "Israir",
-      "arr": "2027-10-25T02:40:00",
-      "dep": "2027-10-25T00:40:00",
-      "flight": "6H564",
-      "from": "ATH",
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-10-23T11:30:00",
+      "dep": "2027-10-23T09:05:00",
+      "flight": "J2263",
+      "from": "GYD",
       "to": "TLV"
      }
     ],
     "nights": 14,
     "notes": [
+     "מפספס 1 יום חג",
      "ראש השנה בבית"
     ],
-    "price": 1092,
-    "ret": "2027-10-23",
-    "seen": "2026-12-26",
+    "price": 1241,
+    "ret": "2027-10-22",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/p3fqpshzty",
+    "url": "https://kiwi.com/u/d6qbzcuwxh",
     "vac": 3,
     "via_out": [
-     "ATH",
+     "VIE",
      "SIN"
     ],
     "via_ret": [
-     "SIN",
-     "ATH"
+     "DEL",
+     "GYD"
     ]
    },
    "flex": {
@@ -10105,36 +10177,36 @@
    },
    "now": {
     "airlines": [
-     "El Al Israel Airlines",
-     "SKY express",
+     "Blue Bird Airways",
+     "Israir",
      "Scoot"
     ],
-    "dep": "2027-10-09",
+    "dep": "2027-10-05",
     "dest": "DAD",
     "europe": true,
-    "hours_out": 30.6,
-    "hours_ret": 29.5,
+    "hours_out": 32.4,
+    "hours_ret": 23.0,
     "legs_out": [
      {
-      "airline": "SKY express",
-      "arr": "2027-10-10T01:45:00",
-      "dep": "2027-10-09T23:30:00",
-      "flight": "GQ721",
+      "airline": "Israir",
+      "arr": "2027-10-05T23:55:00",
+      "dep": "2027-10-05T21:40:00",
+      "flight": "6H951",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-10-11T01:30:00",
-      "dep": "2027-10-10T09:30:00",
+      "arr": "2027-10-07T01:30:00",
+      "dep": "2027-10-06T09:30:00",
       "flight": "TR51",
       "from": "ATH",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-10-11T10:05:00",
-      "dep": "2027-10-11T08:00:00",
+      "arr": "2027-10-07T10:05:00",
+      "dep": "2027-10-07T08:00:00",
       "flight": "TR510",
       "from": "SIN",
       "to": "DAD"
@@ -10143,40 +10215,40 @@
     "legs_ret": [
      {
       "airline": "Scoot",
-      "arr": "2027-10-28T14:55:00",
-      "dep": "2027-10-28T11:05:00",
-      "flight": "TR511",
+      "arr": "2027-10-26T22:30:00",
+      "dep": "2027-10-26T18:40:00",
+      "flight": "TR519",
       "from": "DAD",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-10-29T08:15:00",
-      "dep": "2027-10-29T01:15:00",
+      "arr": "2027-10-27T08:15:00",
+      "dep": "2027-10-27T01:15:00",
       "flight": "TR50",
       "from": "SIN",
       "to": "ATH"
      },
      {
-      "airline": "El Al Israel Airlines",
-      "arr": "2027-10-29T12:35:00",
-      "dep": "2027-10-29T10:35:00",
-      "flight": "LY542",
+      "airline": "Blue Bird Airways",
+      "arr": "2027-10-27T13:40:00",
+      "dep": "2027-10-27T11:40:00",
+      "flight": "BZ703",
       "from": "ATH",
       "to": "TLV"
      }
     ],
-    "nights": 19,
+    "nights": 21,
     "notes": [
      "ראש השנה בבית"
     ],
-    "price": 1061,
-    "ret": "2027-10-28",
-    "seen": "2026-12-26",
+    "price": 1155,
+    "ret": "2027-10-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/6hybu9y39v",
-    "vac": 8,
+    "url": "https://kiwi.com/u/d7h32skusz",
+    "vac": 9,
     "via_out": [
      "ATH",
      "SIN"
@@ -10186,7 +10258,7 @@
      "ATH"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "El Al Israel Airlines",
@@ -10420,19 +10492,20 @@
   "DEL": {
    "biz": {
     "cabin": "business",
-    "dep": "2027-09-30",
+    "dep": "2027-10-04",
     "dest": "DEL",
     "nights": 15,
     "notes": [
-     "מפספס 8 ימי חג"
+     "מפספס 4 ימי חג",
+     "ראש השנה בבית"
     ],
-    "price": 2367,
-    "ret": "2027-10-15",
-    "seen": "2026-12-18",
+    "price": 2366,
+    "ret": "2027-10-19",
+    "seen": "2026-12-27",
     "src": "google",
-    "vac": 8
+    "vac": 7
    },
-   "checked": "2026-12-26T23:10:02+00:00",
+   "checked": "2026-12-27T01:08:01+00:00",
    "direct": {
     "airlines": [
      "Air India Limited"
@@ -10483,24 +10556,24 @@
     "airlines": [
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-10-08",
+    "dep": "2027-10-03",
     "dest": "DEL",
     "europe": false,
-    "hours_out": 10.2,
+    "hours_out": 10.3,
     "hours_ret": 9.8,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-08T18:35:00",
-      "dep": "2027-10-08T14:30:00",
+      "arr": "2027-10-03T18:30:00",
+      "dep": "2027-10-03T14:25:00",
       "flight": "J2270",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-09T03:15:00",
-      "dep": "2027-10-08T21:40:00",
+      "arr": "2027-10-04T03:15:00",
+      "dep": "2027-10-03T21:40:00",
       "flight": "J2507",
       "from": "GYD",
       "to": "DEL"
@@ -10524,18 +10597,18 @@
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 19,
     "notes": [
      "מפספס 1 יום חג",
      "ראש השנה בבית"
     ],
     "price": 934,
     "ret": "2027-10-22",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/wbzxrfw4by",
-    "vac": 3,
+    "url": "https://kiwi.com/u/qkg6ryvhhd",
+    "vac": 7,
     "via_out": [
      "GYD"
     ],
@@ -10545,73 +10618,74 @@
    },
    "fewvac": {
     "airlines": [
+     "Air Arabia",
      "Azerbaijan Airlines",
-     "Etihad Airways",
-     "Wizz Air"
+     "SKY express"
     ],
-    "dep": "2027-10-09",
+    "dep": "2027-10-03",
     "dest": "DEL",
-    "europe": false,
-    "hours_out": 21.4,
+    "europe": true,
+    "hours_out": 19.0,
     "hours_ret": 9.8,
     "legs_out": [
      {
-      "airline": "Wizz Air",
-      "arr": "2027-10-09T09:05:00",
-      "dep": "2027-10-09T08:00:00",
-      "flight": "W64922",
+      "airline": "SKY express",
+      "arr": "2027-10-03T08:45:00",
+      "dep": "2027-10-03T06:30:00",
+      "flight": "GQ721",
       "from": "TLV",
-      "to": "LCA"
+      "to": "ATH"
      },
      {
-      "airline": "Wizz Air",
-      "arr": "2027-10-09T20:55:00",
-      "dep": "2027-10-09T15:50:00",
-      "flight": "W64929",
-      "from": "LCA",
-      "to": "AUH"
+      "airline": "Air Arabia",
+      "arr": "2027-10-03T19:40:00",
+      "dep": "2027-10-03T14:05:00",
+      "flight": "G9685",
+      "from": "ATH",
+      "to": "SHJ"
      },
      {
-      "airline": "Etihad Airways",
-      "arr": "2027-10-10T07:55:00",
-      "dep": "2027-10-10T02:40:00",
-      "flight": "EY212",
-      "from": "AUH",
+      "airline": "Air Arabia",
+      "arr": "2027-10-04T04:00:00",
+      "dep": "2027-10-03T23:00:00",
+      "flight": "G9463",
+      "from": "SHJ",
       "to": "DEL"
      }
     ],
     "legs_ret": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-23T07:25:00",
-      "dep": "2027-10-23T04:15:00",
+      "arr": "2027-10-22T07:25:00",
+      "dep": "2027-10-22T04:15:00",
       "flight": "J2508",
       "from": "DEL",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-23T11:30:00",
-      "dep": "2027-10-23T09:05:00",
+      "arr": "2027-10-22T11:30:00",
+      "dep": "2027-10-22T09:05:00",
       "flight": "J2263",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 19,
     "notes": [
+     "מפספס 1 יום חג",
      "ראש השנה בבית"
     ],
-    "price": 915,
-    "ret": "2027-10-23",
-    "seen": "2026-12-26",
+    "price": 874,
+    "ret": "2027-10-22",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/frmqxks9gu",
-    "vac": 3,
+    "url": "https://kiwi.com/u/q3p7ytzs47",
+    "vac": 7,
     "via_out": [
-     "LCA",
-     "AUH"
+     "ATH",
+     "SHJ"
     ],
     "via_ret": [
      "GYD"
@@ -10782,74 +10856,64 @@
    },
    "noeu": {
     "airlines": [
+     "Air India Limited",
      "Azerbaijan Airlines",
-     "Etihad Airways",
-     "Wizz Air"
+     "El Al Israel Airlines"
     ],
     "dep": "2027-10-05",
     "dest": "DEL",
     "europe": false,
-    "hours_out": 21.4,
+    "hours_out": 17.1,
     "hours_ret": 9.8,
     "legs_out": [
      {
-      "airline": "Wizz Air",
-      "arr": "2027-10-05T09:05:00",
-      "dep": "2027-10-05T08:00:00",
-      "flight": "W64922",
+      "airline": "El Al Israel Airlines",
+      "arr": "2027-10-05T11:10:00",
+      "dep": "2027-10-05T06:05:00",
+      "flight": "LY971",
       "from": "TLV",
-      "to": "LCA"
+      "to": "DXB"
      },
      {
-      "airline": "Wizz Air",
-      "arr": "2027-10-05T20:55:00",
-      "dep": "2027-10-05T15:50:00",
-      "flight": "W64929",
-      "from": "LCA",
-      "to": "AUH"
-     },
-     {
-      "airline": "Etihad Airways",
-      "arr": "2027-10-06T07:55:00",
-      "dep": "2027-10-06T02:40:00",
-      "flight": "EY212",
-      "from": "AUH",
+      "airline": "Air India Limited",
+      "arr": "2027-10-06T01:40:00",
+      "dep": "2027-10-05T20:40:00",
+      "flight": "AI916",
+      "from": "DXB",
       "to": "DEL"
      }
     ],
     "legs_ret": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-22T07:25:00",
-      "dep": "2027-10-22T04:15:00",
+      "arr": "2027-10-24T07:25:00",
+      "dep": "2027-10-24T04:15:00",
       "flight": "J2508",
       "from": "DEL",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-22T11:30:00",
-      "dep": "2027-10-22T09:05:00",
+      "arr": "2027-10-24T11:30:00",
+      "dep": "2027-10-24T09:05:00",
       "flight": "J2263",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 17,
+    "nights": 19,
     "notes": [
-     "מפספס 1 יום חג",
      "ראש השנה בבית"
     ],
-    "price": 848,
-    "ret": "2027-10-22",
-    "seen": "2026-12-26",
+    "price": 882,
+    "ret": "2027-10-24",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/r64m2dbd3j",
-    "vac": 6,
+    "url": "https://kiwi.com/u/r9dcs99qxg",
+    "vac": 7,
     "via_out": [
-     "LCA",
-     "AUH"
+     "DXB"
     ],
     "via_ret": [
      "GYD"
@@ -10857,38 +10921,38 @@
    },
    "now": {
     "airlines": [
+     "Air Arabia",
      "Azerbaijan Airlines",
-     "Etihad Airways",
-     "Wizz Air"
+     "SKY express"
     ],
-    "dep": "2027-10-05",
+    "dep": "2027-10-03",
     "dest": "DEL",
-    "europe": false,
-    "hours_out": 21.4,
+    "europe": true,
+    "hours_out": 19.0,
     "hours_ret": 9.8,
     "legs_out": [
      {
-      "airline": "Wizz Air",
-      "arr": "2027-10-05T09:05:00",
-      "dep": "2027-10-05T08:00:00",
-      "flight": "W64922",
+      "airline": "SKY express",
+      "arr": "2027-10-03T08:45:00",
+      "dep": "2027-10-03T06:30:00",
+      "flight": "GQ721",
       "from": "TLV",
-      "to": "LCA"
+      "to": "ATH"
      },
      {
-      "airline": "Wizz Air",
-      "arr": "2027-10-05T20:55:00",
-      "dep": "2027-10-05T15:50:00",
-      "flight": "W64929",
-      "from": "LCA",
-      "to": "AUH"
+      "airline": "Air Arabia",
+      "arr": "2027-10-03T19:40:00",
+      "dep": "2027-10-03T14:05:00",
+      "flight": "G9685",
+      "from": "ATH",
+      "to": "SHJ"
      },
      {
-      "airline": "Etihad Airways",
-      "arr": "2027-10-06T07:55:00",
-      "dep": "2027-10-06T02:40:00",
-      "flight": "EY212",
-      "from": "AUH",
+      "airline": "Air Arabia",
+      "arr": "2027-10-04T04:00:00",
+      "dep": "2027-10-03T23:00:00",
+      "flight": "G9463",
+      "from": "SHJ",
       "to": "DEL"
      }
     ],
@@ -10910,27 +10974,27 @@
       "to": "TLV"
      }
     ],
-    "nights": 17,
+    "nights": 19,
     "notes": [
      "מפספס 1 יום חג",
      "ראש השנה בבית"
     ],
-    "price": 848,
+    "price": 874,
     "ret": "2027-10-22",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/r64m2dbd3j",
-    "vac": 6,
+    "url": "https://kiwi.com/u/q3p7ytzs47",
+    "vac": 7,
     "via_out": [
-     "LCA",
-     "AUH"
+     "ATH",
+     "SHJ"
     ],
     "via_ret": [
      "GYD"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Air India Limited",
@@ -10963,33 +11027,32 @@
     "legs_ret": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-22T07:25:00",
-      "dep": "2027-10-22T04:15:00",
+      "arr": "2027-10-24T07:25:00",
+      "dep": "2027-10-24T04:15:00",
       "flight": "J2508",
       "from": "DEL",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-22T11:30:00",
-      "dep": "2027-10-22T09:05:00",
+      "arr": "2027-10-24T11:30:00",
+      "dep": "2027-10-24T09:05:00",
       "flight": "J2263",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 17,
+    "nights": 19,
     "notes": [
-     "מפספס 1 יום חג",
      "ראש השנה בבית"
     ],
-    "price": 867,
-    "ret": "2027-10-22",
-    "seen": "2026-12-26",
+    "price": 882,
+    "ret": "2027-10-24",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/55tdjrhtd5",
-    "vac": 6,
+    "url": "https://kiwi.com/u/r9dcs99qxg",
+    "vac": 7,
     "via_out": [
      "DXB"
     ],
@@ -10997,7 +11060,7 @@
      "GYD"
     ]
    },
-   "prev_day_price": 859,
+   "prev_day_price": 848,
    "stops": {
     "AUH": {
      "airlines": [
@@ -11180,7 +11243,7 @@
     "src": "google",
     "vac": 7
    },
-   "checked": "2026-12-26T23:11:22+00:00",
+   "checked": "2026-12-27T01:07:50+00:00",
    "fast": {
     "airlines": [
      "El Al Israel Airlines",
@@ -11248,36 +11311,36 @@
    },
    "fewvac": {
     "airlines": [
-     "Israir",
-     "SKY express",
+     "Austrian Airlines",
+     "El Al Israel Airlines",
      "Scoot"
     ],
-    "dep": "2027-10-09",
+    "dep": "2027-10-06",
     "dest": "DPS",
     "europe": true,
-    "hours_out": 29.9,
-    "hours_ret": 35.4,
+    "hours_out": 37.9,
+    "hours_ret": 21.3,
     "legs_out": [
      {
-      "airline": "SKY express",
-      "arr": "2027-10-10T01:45:00",
-      "dep": "2027-10-09T23:30:00",
-      "flight": "GQ721",
+      "airline": "Austrian Airlines",
+      "arr": "2027-10-06T18:15:00",
+      "dep": "2027-10-06T15:30:00",
+      "flight": "OS80",
       "from": "TLV",
-      "to": "ATH"
+      "to": "VIE"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-10-11T01:30:00",
-      "dep": "2027-10-10T09:30:00",
-      "flight": "TR51",
-      "from": "ATH",
+      "arr": "2027-10-08T04:05:00",
+      "dep": "2027-10-07T10:25:00",
+      "flight": "TR61",
+      "from": "VIE",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-10-11T10:25:00",
-      "dep": "2027-10-11T07:25:00",
+      "arr": "2027-10-08T10:25:00",
+      "dep": "2027-10-08T07:25:00",
       "flight": "TR280",
       "from": "SIN",
       "to": "DPS"
@@ -11286,42 +11349,42 @@
     "legs_ret": [
      {
       "airline": "Scoot",
-      "arr": "2027-10-23T23:00:00",
-      "dep": "2027-10-23T20:15:00",
+      "arr": "2027-10-26T23:00:00",
+      "dep": "2027-10-26T20:15:00",
       "flight": "TR283",
       "from": "DPS",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-10-24T08:15:00",
-      "dep": "2027-10-24T01:15:00",
+      "arr": "2027-10-27T08:15:00",
+      "dep": "2027-10-27T01:15:00",
       "flight": "TR50",
       "from": "SIN",
       "to": "ATH"
      },
      {
-      "airline": "Israir",
-      "arr": "2027-10-25T02:40:00",
-      "dep": "2027-10-25T00:40:00",
-      "flight": "6H564",
+      "airline": "El Al Israel Airlines",
+      "arr": "2027-10-27T12:35:00",
+      "dep": "2027-10-27T10:35:00",
+      "flight": "LY542",
       "from": "ATH",
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 20,
     "notes": [
      "ראש השנה בבית"
     ],
-    "price": 1082,
-    "ret": "2027-10-23",
-    "seen": "2026-12-26",
+    "price": 1113,
+    "ret": "2027-10-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/txpxtumnjg",
-    "vac": 3,
+    "url": "https://kiwi.com/u/cu86hzuus9",
+    "vac": 8,
     "via_out": [
-     "ATH",
+     "VIE",
      "SIN"
     ],
     "via_ret": [
@@ -11615,36 +11678,36 @@
    },
    "now": {
     "airlines": [
+     "Austrian Airlines",
      "El Al Israel Airlines",
-     "SKY express",
      "Scoot"
     ],
-    "dep": "2027-10-09",
+    "dep": "2027-10-06",
     "dest": "DPS",
     "europe": true,
-    "hours_out": 29.9,
+    "hours_out": 37.9,
     "hours_ret": 21.3,
     "legs_out": [
      {
-      "airline": "SKY express",
-      "arr": "2027-10-10T01:45:00",
-      "dep": "2027-10-09T23:30:00",
-      "flight": "GQ721",
+      "airline": "Austrian Airlines",
+      "arr": "2027-10-06T18:15:00",
+      "dep": "2027-10-06T15:30:00",
+      "flight": "OS80",
       "from": "TLV",
-      "to": "ATH"
+      "to": "VIE"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-10-11T01:30:00",
-      "dep": "2027-10-10T09:30:00",
-      "flight": "TR51",
-      "from": "ATH",
+      "arr": "2027-10-08T04:05:00",
+      "dep": "2027-10-07T10:25:00",
+      "flight": "TR61",
+      "from": "VIE",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-10-11T10:25:00",
-      "dep": "2027-10-11T07:25:00",
+      "arr": "2027-10-08T10:25:00",
+      "dep": "2027-10-08T07:25:00",
       "flight": "TR280",
       "from": "SIN",
       "to": "DPS"
@@ -11676,19 +11739,19 @@
       "to": "TLV"
      }
     ],
-    "nights": 17,
+    "nights": 20,
     "notes": [
      "ראש השנה בבית"
     ],
-    "price": 1050,
+    "price": 1113,
     "ret": "2027-10-26",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/dv6f3mfbxf",
-    "vac": 6,
+    "url": "https://kiwi.com/u/cu86hzuus9",
+    "vac": 8,
     "via_out": [
-     "ATH",
+     "VIE",
      "SIN"
     ],
     "via_ret": [
@@ -11696,7 +11759,7 @@
      "ATH"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "El Al Israel Airlines",
@@ -11762,7 +11825,7 @@
      "HKT"
     ]
    },
-   "prev_day_price": 1051,
+   "prev_day_price": 1050,
    "stops": {
     "AUH": {
      "airlines": [
@@ -12047,38 +12110,38 @@
     "src": "google",
     "vac": 4
    },
-   "checked": "2026-12-26T23:11:33+00:00",
+   "checked": "2026-12-27T01:02:47+00:00",
    "fewvac": {
     "airlines": [
      "Air India Limited",
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-10-09",
+    "dep": "2027-10-03",
     "dest": "GOI",
     "europe": false,
-    "hours_out": 15.2,
+    "hours_out": 13.3,
     "hours_ret": 22.6,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-09T16:35:00",
-      "dep": "2027-10-09T12:30:00",
-      "flight": "J2264",
+      "arr": "2027-10-03T18:30:00",
+      "dep": "2027-10-03T14:25:00",
+      "flight": "J2270",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-10T00:30:00",
-      "dep": "2027-10-09T17:55:00",
+      "arr": "2027-10-04T04:10:00",
+      "dep": "2027-10-03T21:35:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
      },
      {
       "airline": "Air India Limited",
-      "arr": "2027-10-10T06:15:00",
-      "dep": "2027-10-10T05:10:00",
+      "arr": "2027-10-04T06:15:00",
+      "dep": "2027-10-04T05:10:00",
       "flight": "AI603",
       "from": "BOM",
       "to": "GOI"
@@ -12110,17 +12173,17 @@
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 20,
     "notes": [
      "ראש השנה בבית"
     ],
     "price": 1025,
     "ret": "2027-10-23",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/v8w4hy2bh4",
-    "vac": 3,
+    "url": "https://kiwi.com/u/6hnk2cppcy",
+    "vac": 7,
     "via_out": [
      "GYD",
      "BOM"
@@ -12328,32 +12391,32 @@
      "Air India Limited",
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-10-05",
+    "dep": "2027-10-03",
     "dest": "GOI",
     "europe": false,
-    "hours_out": 15.2,
+    "hours_out": 13.3,
     "hours_ret": 22.6,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-05T16:35:00",
-      "dep": "2027-10-05T12:30:00",
-      "flight": "J2264",
+      "arr": "2027-10-03T18:30:00",
+      "dep": "2027-10-03T14:25:00",
+      "flight": "J2270",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-06T00:30:00",
-      "dep": "2027-10-05T17:55:00",
+      "arr": "2027-10-04T04:10:00",
+      "dep": "2027-10-03T21:35:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
      },
      {
       "airline": "Air India Limited",
-      "arr": "2027-10-06T06:15:00",
-      "dep": "2027-10-06T05:10:00",
+      "arr": "2027-10-04T06:15:00",
+      "dep": "2027-10-04T05:10:00",
       "flight": "AI603",
       "from": "BOM",
       "to": "GOI"
@@ -12362,41 +12425,40 @@
     "legs_ret": [
      {
       "airline": "Air India Limited",
-      "arr": "2027-10-21T17:00:00",
-      "dep": "2027-10-21T15:25:00",
+      "arr": "2027-10-23T17:00:00",
+      "dep": "2027-10-23T15:25:00",
       "flight": "AI2478",
       "from": "GOI",
       "to": "BOM"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-22T05:20:00",
-      "dep": "2027-10-22T01:30:00",
+      "arr": "2027-10-24T05:20:00",
+      "dep": "2027-10-24T01:30:00",
       "flight": "J2516",
       "from": "BOM",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-22T11:30:00",
-      "dep": "2027-10-22T09:05:00",
+      "arr": "2027-10-24T11:30:00",
+      "dep": "2027-10-24T09:05:00",
       "flight": "J2263",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 16,
+    "nights": 20,
     "notes": [
-     "מפספס 2 ימי חג",
      "ראש השנה בבית"
     ],
-    "price": 1016,
-    "ret": "2027-10-21",
-    "seen": "2026-12-26",
+    "price": 1025,
+    "ret": "2027-10-23",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/jvs9y9x4nn",
-    "vac": 6,
+    "url": "https://kiwi.com/u/6hnk2cppcy",
+    "vac": 7,
     "via_out": [
      "GYD",
      "BOM"
@@ -12411,32 +12473,32 @@
      "Air India Limited",
      "Azerbaijan Airlines"
     ],
-    "dep": "2027-10-02",
+    "dep": "2027-10-03",
     "dest": "GOI",
     "europe": false,
-    "hours_out": 15.2,
+    "hours_out": 13.3,
     "hours_ret": 22.6,
     "legs_out": [
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-02T16:35:00",
-      "dep": "2027-10-02T12:30:00",
-      "flight": "J2264",
+      "arr": "2027-10-03T18:30:00",
+      "dep": "2027-10-03T14:25:00",
+      "flight": "J2270",
       "from": "TLV",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-03T00:30:00",
-      "dep": "2027-10-02T17:55:00",
+      "arr": "2027-10-04T04:10:00",
+      "dep": "2027-10-03T21:35:00",
       "flight": "J2515",
       "from": "GYD",
       "to": "BOM"
      },
      {
       "airline": "Air India Limited",
-      "arr": "2027-10-03T06:15:00",
-      "dep": "2027-10-03T05:10:00",
+      "arr": "2027-10-04T06:15:00",
+      "dep": "2027-10-04T05:10:00",
       "flight": "AI603",
       "from": "BOM",
       "to": "GOI"
@@ -12445,40 +12507,39 @@
     "legs_ret": [
      {
       "airline": "Air India Limited",
-      "arr": "2027-10-21T17:00:00",
-      "dep": "2027-10-21T15:25:00",
+      "arr": "2027-10-23T17:00:00",
+      "dep": "2027-10-23T15:25:00",
       "flight": "AI2478",
       "from": "GOI",
       "to": "BOM"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-22T05:20:00",
-      "dep": "2027-10-22T01:30:00",
+      "arr": "2027-10-24T05:20:00",
+      "dep": "2027-10-24T01:30:00",
       "flight": "J2516",
       "from": "BOM",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-22T11:30:00",
-      "dep": "2027-10-22T09:05:00",
+      "arr": "2027-10-24T11:30:00",
+      "dep": "2027-10-24T09:05:00",
       "flight": "J2263",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 19,
+    "nights": 20,
     "notes": [
-     "מפספס 2 ימי חג",
      "ראש השנה בבית"
     ],
-    "price": 1016,
-    "ret": "2027-10-21",
-    "seen": "2026-12-26",
+    "price": 1025,
+    "ret": "2027-10-23",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/4up87u67b7",
+    "url": "https://kiwi.com/u/6hnk2cppcy",
     "vac": 7,
     "via_out": [
      "GYD",
@@ -12489,7 +12550,7 @@
      "GYD"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Air India Limited",
@@ -12554,7 +12615,7 @@
      "DEL"
     ]
    },
-   "prev_day_price": 1007,
+   "prev_day_price": 1016,
    "stops": {
     "AUH": {
      "airlines": [
@@ -12679,7 +12740,7 @@
     "src": "google",
     "vac": 5
    },
-   "checked": "2026-12-26T23:13:04+00:00",
+   "checked": "2026-12-27T01:05:04+00:00",
    "direct": {
     "airlines": [
      "Arkia"
@@ -12771,85 +12832,87 @@
    },
    "fewvac": {
     "airlines": [
-     "Azerbaijan Airlines",
-     "Smartwings",
+     "Aegean",
+     "El Al Israel Airlines",
+     "Emirates",
+     "Scoot",
      "VietJet Air"
     ],
-    "dep": "2027-10-09",
+    "dep": "2027-10-06",
     "dest": "HAN",
     "europe": true,
-    "hours_out": 30.8,
-    "hours_ret": 19.8,
+    "hours_out": 21.1,
+    "hours_ret": 31.0,
     "legs_out": [
      {
-      "airline": "Smartwings",
-      "arr": "2027-10-09T08:45:00",
-      "dep": "2027-10-09T05:35:00",
-      "flight": "QS1287",
+      "airline": "El Al Israel Airlines",
+      "arr": "2027-10-06T11:10:00",
+      "dep": "2027-10-06T06:05:00",
+      "flight": "LY971",
       "from": "TLV",
-      "to": "PRG"
+      "to": "DXB"
+     },
+     {
+      "airline": "Emirates",
+      "arr": "2027-10-06T20:25:00",
+      "dep": "2027-10-06T15:40:00",
+      "flight": "EK508",
+      "from": "DXB",
+      "to": "BOM"
      },
      {
       "airline": "VietJet Air",
-      "arr": "2027-10-10T06:40:00",
-      "dep": "2027-10-09T20:55:00",
-      "flight": "VJ32",
-      "from": "PRG",
-      "to": "ALA"
-     },
-     {
-      "airline": "VietJet Air",
-      "arr": "2027-10-10T16:20:00",
-      "dep": "2027-10-10T08:10:00",
-      "flight": "VJ32",
-      "from": "ALA",
+      "arr": "2027-10-07T07:10:00",
+      "dep": "2027-10-07T00:40:00",
+      "flight": "VJ910",
+      "from": "BOM",
       "to": "HAN"
      }
     ],
     "legs_ret": [
      {
-      "airline": "VietJet Air",
-      "arr": "2027-10-23T22:55:00",
-      "dep": "2027-10-23T19:40:00",
-      "flight": "VJ971",
+      "airline": "Scoot",
+      "arr": "2027-10-23T14:15:00",
+      "dep": "2027-10-23T09:50:00",
+      "flight": "TR545",
       "from": "HAN",
-      "to": "DEL"
+      "to": "SIN"
      },
      {
-      "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-24T07:25:00",
-      "dep": "2027-10-24T04:15:00",
-      "flight": "J2508",
-      "from": "DEL",
-      "to": "GYD"
+      "airline": "Scoot",
+      "arr": "2027-10-24T08:15:00",
+      "dep": "2027-10-24T01:15:00",
+      "flight": "TR50",
+      "from": "SIN",
+      "to": "ATH"
      },
      {
-      "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-24T11:30:00",
-      "dep": "2027-10-24T09:05:00",
-      "flight": "J2263",
-      "from": "GYD",
+      "airline": "Aegean",
+      "arr": "2027-10-24T12:50:00",
+      "dep": "2027-10-24T10:50:00",
+      "flight": "A3924",
+      "from": "ATH",
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 17,
     "notes": [
      "ראש השנה בבית"
     ],
-    "price": 1190,
+    "price": 1159,
     "ret": "2027-10-23",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/kurvhxb8tu",
-    "vac": 3,
+    "url": "https://kiwi.com/u/5pk4nbxrrf",
+    "vac": 5,
     "via_out": [
-     "PRG",
-     "ALA"
+     "DXB",
+     "BOM"
     ],
     "via_ret": [
-     "DEL",
-     "GYD"
+     "SIN",
+     "ATH"
     ]
    },
    "flex": {
@@ -12984,34 +13047,36 @@
    "noeu": {
     "airlines": [
      "Azerbaijan Airlines",
+     "El Al Israel Airlines",
+     "Emirates",
      "VietJet Air"
     ],
-    "dep": "2027-10-07",
+    "dep": "2027-10-06",
     "dest": "HAN",
     "europe": false,
-    "hours_out": 38.7,
-    "hours_ret": 21.4,
+    "hours_out": 21.1,
+    "hours_ret": 19.8,
     "legs_out": [
      {
-      "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-07T16:35:00",
-      "dep": "2027-10-07T12:30:00",
-      "flight": "J2264",
+      "airline": "El Al Israel Airlines",
+      "arr": "2027-10-06T11:10:00",
+      "dep": "2027-10-06T06:05:00",
+      "flight": "LY971",
       "from": "TLV",
-      "to": "GYD"
+      "to": "DXB"
      },
      {
-      "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-08T00:30:00",
-      "dep": "2027-10-07T17:55:00",
-      "flight": "J2515",
-      "from": "GYD",
+      "airline": "Emirates",
+      "arr": "2027-10-06T20:25:00",
+      "dep": "2027-10-06T15:40:00",
+      "flight": "EK508",
+      "from": "DXB",
       "to": "BOM"
      },
      {
       "airline": "VietJet Air",
-      "arr": "2027-10-09T07:10:00",
-      "dep": "2027-10-09T00:40:00",
+      "arr": "2027-10-07T07:10:00",
+      "dep": "2027-10-07T00:40:00",
       "flight": "VJ910",
       "from": "BOM",
       "to": "HAN"
@@ -13020,53 +13085,53 @@
     "legs_ret": [
      {
       "airline": "VietJet Air",
-      "arr": "2027-10-25T23:40:00",
-      "dep": "2027-10-25T20:05:00",
-      "flight": "VJ907",
+      "arr": "2027-10-21T22:55:00",
+      "dep": "2027-10-21T19:40:00",
+      "flight": "VJ971",
       "from": "HAN",
-      "to": "BOM"
+      "to": "DEL"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-26T09:00:00",
-      "dep": "2027-10-26T05:10:00",
-      "flight": "J2516",
-      "from": "BOM",
+      "arr": "2027-10-22T07:25:00",
+      "dep": "2027-10-22T04:15:00",
+      "flight": "J2508",
+      "from": "DEL",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-26T13:30:00",
-      "dep": "2027-10-26T11:05:00",
-      "flight": "J2269",
+      "arr": "2027-10-22T11:30:00",
+      "dep": "2027-10-22T09:05:00",
+      "flight": "J2263",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 18,
+    "nights": 15,
     "notes": [
+     "מפספס 2 ימי חג",
      "ראש השנה בבית"
     ],
-    "price": 1121,
-    "ret": "2027-10-25",
-    "seen": "2026-12-26",
+    "price": 1194,
+    "ret": "2027-10-21",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/yshcpffufn",
-    "vac": 6,
+    "url": "https://kiwi.com/u/547s9gzhd5",
+    "vac": 5,
     "via_out": [
-     "GYD",
+     "DXB",
      "BOM"
     ],
     "via_ret": [
-     "BOM",
+     "DEL",
      "GYD"
     ]
    },
    "now": {
     "airlines": [
-     "Israir",
-     "Scoot",
+     "Azerbaijan Airlines",
      "TUS Airways",
      "VietJet Air"
     ],
@@ -13074,7 +13139,7 @@
     "dest": "HAN",
     "europe": true,
     "hours_out": 21.4,
-    "hours_ret": 44.8,
+    "hours_ret": 19.8,
     "legs_out": [
      {
       "airline": "TUS Airways",
@@ -13103,51 +13168,51 @@
     ],
     "legs_ret": [
      {
-      "airline": "Scoot",
-      "arr": "2027-10-23T14:15:00",
-      "dep": "2027-10-23T09:50:00",
-      "flight": "TR545",
+      "airline": "VietJet Air",
+      "arr": "2027-10-26T22:55:00",
+      "dep": "2027-10-26T19:40:00",
+      "flight": "VJ971",
       "from": "HAN",
-      "to": "SIN"
+      "to": "DEL"
      },
      {
-      "airline": "Scoot",
-      "arr": "2027-10-24T08:15:00",
-      "dep": "2027-10-24T01:15:00",
-      "flight": "TR50",
-      "from": "SIN",
-      "to": "ATH"
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-10-27T07:25:00",
+      "dep": "2027-10-27T04:15:00",
+      "flight": "J2508",
+      "from": "DEL",
+      "to": "GYD"
      },
      {
-      "airline": "Israir",
-      "arr": "2027-10-25T02:40:00",
-      "dep": "2027-10-25T00:40:00",
-      "flight": "6H564",
-      "from": "ATH",
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-10-27T11:30:00",
+      "dep": "2027-10-27T09:05:00",
+      "flight": "J2263",
+      "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 18,
+    "nights": 21,
     "notes": [
      "ראש השנה בבית"
     ],
-    "price": 998,
-    "ret": "2027-10-23",
-    "seen": "2026-12-26",
+    "price": 1064,
+    "ret": "2027-10-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/wmxkm7prxp",
-    "vac": 6,
+    "url": "https://kiwi.com/u/bkmw4gprgr",
+    "vac": 9,
     "via_out": [
      "PRG",
      "ALA"
     ],
     "via_ret": [
-     "SIN",
-     "ATH"
+     "DEL",
+     "GYD"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Arkia",
@@ -13438,7 +13503,7 @@
     "src": "google",
     "vac": 9
    },
-   "checked": "2026-12-26T21:13:45+00:00",
+   "checked": "2026-12-27T01:05:27+00:00",
    "direct": {
     "airlines": [
      "El Al Israel Airlines"
@@ -13550,36 +13615,37 @@
    },
    "fewvac": {
     "airlines": [
+     "Aegean",
      "Air Arabia",
      "SKY express",
-     "Wizz Air Malta"
+     "Scoot"
     ],
-    "dep": "2027-10-16",
+    "dep": "2027-10-06",
     "dest": "HKT",
     "europe": true,
     "hours_out": 31.1,
-    "hours_ret": 27.6,
+    "hours_ret": 19.7,
     "legs_out": [
      {
       "airline": "SKY express",
-      "arr": "2027-10-17T01:45:00",
-      "dep": "2027-10-16T23:30:00",
+      "arr": "2027-10-07T01:45:00",
+      "dep": "2027-10-06T23:30:00",
       "flight": "GQ721",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Air Arabia",
-      "arr": "2027-10-17T19:40:00",
-      "dep": "2027-10-17T14:05:00",
+      "arr": "2027-10-07T19:40:00",
+      "dep": "2027-10-07T14:05:00",
       "flight": "G9685",
       "from": "ATH",
       "to": "SHJ"
      },
      {
       "airline": "Air Arabia",
-      "arr": "2027-10-18T10:35:00",
-      "dep": "2027-10-18T00:50:00",
+      "arr": "2027-10-08T10:35:00",
+      "dep": "2027-10-08T00:50:00",
       "flight": "G9699",
       "from": "SHJ",
       "to": "HKT"
@@ -13587,86 +13653,85 @@
     ],
     "legs_ret": [
      {
-      "airline": "Air Arabia",
-      "arr": "2027-10-30T14:45:00",
-      "dep": "2027-10-30T11:20:00",
-      "flight": "G9700",
+      "airline": "Scoot",
+      "arr": "2027-10-22T00:15:00",
+      "dep": "2027-10-21T21:10:00",
+      "flight": "TR653",
       "from": "HKT",
-      "to": "SHJ"
+      "to": "SIN"
      },
      {
-      "airline": "Air Arabia",
-      "arr": "2027-10-30T21:50:00",
-      "dep": "2027-10-30T17:10:00",
-      "flight": "G9695",
-      "from": "SHJ",
-      "to": "BGY"
+      "airline": "Scoot",
+      "arr": "2027-10-22T08:15:00",
+      "dep": "2027-10-22T01:15:00",
+      "flight": "TR50",
+      "from": "SIN",
+      "to": "ATH"
      },
      {
-      "airline": "Wizz Air Malta",
-      "arr": "2027-10-31T09:55:00",
-      "dep": "2027-10-31T05:00:00",
-      "flight": "W46431",
-      "from": "MXP",
+      "airline": "Aegean",
+      "arr": "2027-10-22T12:50:00",
+      "dep": "2027-10-22T10:50:00",
+      "flight": "A3924",
+      "from": "ATH",
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 15,
     "notes": [
-     "מפספס 1 יום חג",
-     "ראש השנה בבית",
-     "ערב סוכות בבית"
+     "מפספס 2 ימי חג",
+     "ראש השנה בבית"
     ],
-    "price": 1068,
-    "ret": "2027-10-30",
-    "seen": "2026-12-26",
+    "price": 1073,
+    "ret": "2027-10-21",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/h6nufd7ryy",
+    "url": "https://kiwi.com/u/rhmpb64htf",
     "vac": 5,
     "via_out": [
      "ATH",
      "SHJ"
     ],
     "via_ret": [
-     "SHJ",
-     "BGY"
+     "SIN",
+     "ATH"
     ]
    },
    "flex": {
     "airlines": [
      "Air Arabia",
-     "El Al Israel Airlines",
-     "SKY express",
-     "Scoot"
+     "Blue Bird Airways",
+     "Scoot",
+     "Wizz Air Malta"
     ],
-    "dep": "2027-10-02",
+    "dep": "2027-10-04",
     "dest": "HKT",
     "europe": true,
-    "hours_out": 31.1,
-    "hours_ret": 19.4,
+    "hours_out": 24.8,
+    "hours_ret": 20.5,
     "legs_out": [
      {
-      "airline": "SKY express",
-      "arr": "2027-10-03T01:45:00",
-      "dep": "2027-10-02T23:30:00",
-      "flight": "GQ721",
+      "airline": "Wizz Air Malta",
+      "arr": "2027-10-04T15:15:00",
+      "dep": "2027-10-04T12:55:00",
+      "flight": "W48401",
       "from": "TLV",
       "to": "ATH"
      },
      {
       "airline": "Air Arabia",
-      "arr": "2027-10-03T19:40:00",
-      "dep": "2027-10-03T14:05:00",
-      "flight": "G9685",
+      "arr": "2027-10-05T05:20:00",
+      "dep": "2027-10-04T23:45:00",
+      "flight": "G9819",
       "from": "ATH",
       "to": "SHJ"
      },
      {
       "airline": "Air Arabia",
-      "arr": "2027-10-04T10:35:00",
-      "dep": "2027-10-04T00:50:00",
-      "flight": "G9699",
+      "arr": "2027-10-05T17:45:00",
+      "dep": "2027-10-05T08:00:00",
+      "flight": "G9714",
       "from": "SHJ",
       "to": "HKT"
      }
@@ -13689,24 +13754,24 @@
       "to": "ATH"
      },
      {
-      "airline": "El Al Israel Airlines",
-      "arr": "2027-10-27T12:35:00",
-      "dep": "2027-10-27T10:35:00",
-      "flight": "LY542",
+      "airline": "Blue Bird Airways",
+      "arr": "2027-10-27T13:40:00",
+      "dep": "2027-10-27T11:40:00",
+      "flight": "BZ703",
       "from": "ATH",
       "to": "TLV"
      }
     ],
-    "nights": 24,
+    "nights": 22,
     "notes": [
      "ראש השנה בבית"
     ],
-    "price": 987,
+    "price": 982,
     "ret": "2027-10-26",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/cjgd7f5865",
+    "url": "https://kiwi.com/u/yft8vxm569",
     "vac": 10,
     "via_out": [
      "ATH",
@@ -13899,19 +13964,90 @@
     ]
    },
    "now": {
-    "dep": "2027-10-01",
-    "dest": "HKT",
-    "nights": 20,
-    "notes": [
-     "מפספס 2 ימי חג"
+    "airlines": [
+     "Air Arabia",
+     "Blue Bird Airways",
+     "Scoot",
+     "Wizz Air Malta"
     ],
-    "price": 899,
-    "ret": "2027-10-21",
-    "seen": "2026-12-26",
-    "src": "google",
-    "vac": 7
+    "dep": "2027-10-08",
+    "dest": "HKT",
+    "europe": true,
+    "hours_out": 24.8,
+    "hours_ret": 20.5,
+    "legs_out": [
+     {
+      "airline": "Wizz Air Malta",
+      "arr": "2027-10-08T15:15:00",
+      "dep": "2027-10-08T12:55:00",
+      "flight": "W48401",
+      "from": "TLV",
+      "to": "ATH"
+     },
+     {
+      "airline": "Air Arabia",
+      "arr": "2027-10-09T05:20:00",
+      "dep": "2027-10-08T23:45:00",
+      "flight": "G9819",
+      "from": "ATH",
+      "to": "SHJ"
+     },
+     {
+      "airline": "Air Arabia",
+      "arr": "2027-10-09T17:45:00",
+      "dep": "2027-10-09T08:00:00",
+      "flight": "G9714",
+      "from": "SHJ",
+      "to": "HKT"
+     }
+    ],
+    "legs_ret": [
+     {
+      "airline": "Scoot",
+      "arr": "2027-10-27T00:15:00",
+      "dep": "2027-10-26T21:10:00",
+      "flight": "TR653",
+      "from": "HKT",
+      "to": "SIN"
+     },
+     {
+      "airline": "Scoot",
+      "arr": "2027-10-27T08:15:00",
+      "dep": "2027-10-27T01:15:00",
+      "flight": "TR50",
+      "from": "SIN",
+      "to": "ATH"
+     },
+     {
+      "airline": "Blue Bird Airways",
+      "arr": "2027-10-27T13:40:00",
+      "dep": "2027-10-27T11:40:00",
+      "flight": "BZ703",
+      "from": "ATH",
+      "to": "TLV"
+     }
+    ],
+    "nights": 18,
+    "notes": [
+     "ראש השנה בבית"
+    ],
+    "price": 1057,
+    "ret": "2027-10-26",
+    "seen": "2026-12-27",
+    "separate": true,
+    "src": "kiwi",
+    "url": "https://kiwi.com/u/s9kbdx7w4j",
+    "vac": 6,
+    "via_out": [
+     "ATH",
+     "SHJ"
+    ],
+    "via_ret": [
+     "SIN",
+     "ATH"
+    ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Etihad Airways"
@@ -13975,7 +14111,7 @@
      "AUH"
     ]
    },
-   "prev_day_price": 962,
+   "prev_day_price": 899,
    "stops": {
     "AUH": {
      "airlines": [
@@ -14249,7 +14385,7 @@
     "src": "google",
     "vac": 6
    },
-   "checked": "2026-12-26T23:10:36+00:00",
+   "checked": "2026-12-27T01:07:17+00:00",
    "fast": {
     "airlines": [
      "Air India Limited",
@@ -14317,118 +14453,35 @@
    "fewvac": {
     "airlines": [
      "Aegean",
-     "SKY express",
+     "Austrian Airlines",
      "Scoot"
     ],
-    "dep": "2027-10-09",
+    "dep": "2027-10-08",
     "dest": "KIX",
     "europe": true,
-    "hours_out": 32.6,
+    "hours_out": 41.1,
     "hours_ret": 27.0,
     "legs_out": [
      {
-      "airline": "SKY express",
-      "arr": "2027-10-10T01:45:00",
-      "dep": "2027-10-09T23:30:00",
-      "flight": "GQ721",
+      "airline": "Austrian Airlines",
+      "arr": "2027-10-08T18:15:00",
+      "dep": "2027-10-08T15:30:00",
+      "flight": "OS80",
       "from": "TLV",
-      "to": "ATH"
+      "to": "VIE"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-10-11T01:30:00",
-      "dep": "2027-10-10T09:30:00",
-      "flight": "TR51",
-      "from": "ATH",
+      "arr": "2027-10-10T04:05:00",
+      "dep": "2027-10-09T10:25:00",
+      "flight": "TR61",
+      "from": "VIE",
       "to": "SIN"
      },
      {
       "airline": "Scoot",
-      "arr": "2027-10-11T14:05:00",
-      "dep": "2027-10-11T06:25:00",
-      "flight": "TR820",
-      "from": "SIN",
-      "to": "KIX"
-     }
-    ],
-    "legs_ret": [
-     {
-      "airline": "Scoot",
-      "arr": "2027-10-23T21:25:00",
-      "dep": "2027-10-23T15:50:00",
-      "flight": "TR821",
-      "from": "KIX",
-      "to": "SIN"
-     },
-     {
-      "airline": "Scoot",
-      "arr": "2027-10-24T08:15:00",
-      "dep": "2027-10-24T01:15:00",
-      "flight": "TR50",
-      "from": "SIN",
-      "to": "ATH"
-     },
-     {
-      "airline": "Aegean",
-      "arr": "2027-10-24T12:50:00",
-      "dep": "2027-10-24T10:50:00",
-      "flight": "A3924",
-      "from": "ATH",
-      "to": "TLV"
-     }
-    ],
-    "nights": 14,
-    "notes": [
-     "ראש השנה בבית"
-    ],
-    "price": 1430,
-    "ret": "2027-10-23",
-    "seen": "2026-12-26",
-    "separate": true,
-    "src": "kiwi",
-    "url": "https://kiwi.com/u/9c4dc4zsbn",
-    "vac": 3,
-    "via_out": [
-     "ATH",
-     "SIN"
-    ],
-    "via_ret": [
-     "SIN",
-     "ATH"
-    ]
-   },
-   "flex": {
-    "airlines": [
-     "Aegean",
-     "El Al Israel Airlines",
-     "Scoot"
-    ],
-    "dep": "2027-09-28",
-    "dest": "KIX",
-    "europe": true,
-    "hours_out": 36.7,
-    "hours_ret": 27.0,
-    "legs_out": [
-     {
-      "airline": "El Al Israel Airlines",
-      "arr": "2027-09-28T21:40:00",
-      "dep": "2027-09-28T19:25:00",
-      "flight": "LY543",
-      "from": "TLV",
-      "to": "ATH"
-     },
-     {
-      "airline": "Scoot",
-      "arr": "2027-09-30T01:30:00",
-      "dep": "2027-09-29T09:30:00",
-      "flight": "TR51",
-      "from": "ATH",
-      "to": "SIN"
-     },
-     {
-      "airline": "Scoot",
-      "arr": "2027-09-30T14:05:00",
-      "dep": "2027-09-30T06:25:00",
+      "arr": "2027-10-10T14:35:00",
+      "dep": "2027-10-10T06:55:00",
       "flight": "TR820",
       "from": "SIN",
       "to": "KIX"
@@ -14460,18 +14513,103 @@
       "to": "TLV"
      }
     ],
-    "nights": 26,
-    "notes": [],
-    "price": 1253,
+    "nights": 16,
+    "notes": [
+     "ראש השנה בבית"
+    ],
+    "price": 1422,
     "ret": "2027-10-24",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/unz4c3vgj9",
-    "vac": 11,
+    "url": "https://kiwi.com/u/67kujqzk58",
+    "vac": 4,
     "via_out": [
-     "ATH",
+     "VIE",
      "SIN"
+    ],
+    "via_ret": [
+     "SIN",
+     "ATH"
+    ]
+   },
+   "flex": {
+    "airlines": [
+     "China Eastern Airlines",
+     "El Al Israel Airlines",
+     "Scoot",
+     "Shanghai Airlines",
+     "Wizz Air"
+    ],
+    "dep": "2027-10-01",
+    "dest": "KIX",
+    "europe": true,
+    "hours_out": 39.1,
+    "hours_ret": 26.8,
+    "legs_out": [
+     {
+      "airline": "Wizz Air",
+      "arr": "2027-10-01T23:25:00",
+      "dep": "2027-10-01T20:55:00",
+      "flight": "W62306",
+      "from": "TLV",
+      "to": "BUD"
+     },
+     {
+      "airline": "China Eastern Airlines",
+      "arr": "2027-10-03T05:35:00",
+      "dep": "2027-10-02T12:30:00",
+      "flight": "MU602",
+      "from": "BUD",
+      "to": "PVG"
+     },
+     {
+      "airline": "Shanghai Airlines",
+      "arr": "2027-10-03T18:00:00",
+      "dep": "2027-10-03T14:45:00",
+      "flight": "FM821",
+      "from": "PVG",
+      "to": "KIX"
+     }
+    ],
+    "legs_ret": [
+     {
+      "airline": "Scoot",
+      "arr": "2027-10-26T21:25:00",
+      "dep": "2027-10-26T15:50:00",
+      "flight": "TR821",
+      "from": "KIX",
+      "to": "SIN"
+     },
+     {
+      "airline": "Scoot",
+      "arr": "2027-10-27T08:15:00",
+      "dep": "2027-10-27T01:15:00",
+      "flight": "TR50",
+      "from": "SIN",
+      "to": "ATH"
+     },
+     {
+      "airline": "El Al Israel Airlines",
+      "arr": "2027-10-27T12:35:00",
+      "dep": "2027-10-27T10:35:00",
+      "flight": "LY542",
+      "from": "ATH",
+      "to": "TLV"
+     }
+    ],
+    "nights": 25,
+    "notes": [],
+    "price": 1276,
+    "ret": "2027-10-26",
+    "seen": "2026-12-27",
+    "separate": true,
+    "src": "kiwi",
+    "url": "https://kiwi.com/u/gsbfb53wsu",
+    "vac": 10,
+    "via_out": [
+     "BUD",
+     "PVG"
     ],
     "via_ret": [
      "SIN",
@@ -14663,64 +14801,65 @@
    },
    "now": {
     "airlines": [
-     "Etihad Airways",
-     "Israir",
-     "Wizz Air Malta"
+     "Aegean",
+     "Air China",
+     "Scoot",
+     "Wizz Air"
     ],
-    "dep": "2027-10-06",
+    "dep": "2027-10-03",
     "dest": "KIX",
     "europe": true,
-    "hours_out": 35.6,
-    "hours_ret": 32.3,
+    "hours_out": 26.7,
+    "hours_ret": 27.0,
     "legs_out": [
      {
-      "airline": "Israir",
-      "arr": "2027-10-06T21:00:00",
-      "dep": "2027-10-06T18:15:00",
-      "flight": "6H349",
+      "airline": "Wizz Air",
+      "arr": "2027-10-03T14:50:00",
+      "dep": "2027-10-03T11:50:00",
+      "flight": "W61456",
       "from": "TLV",
-      "to": "FCO"
+      "to": "WAW"
      },
      {
-      "airline": "Etihad Airways",
-      "arr": "2027-10-07T07:05:00",
-      "dep": "2027-10-06T23:00:00",
-      "flight": "EY84",
-      "from": "FCO",
-      "to": "AUH"
+      "airline": "Air China",
+      "arr": "2027-10-04T09:40:00",
+      "dep": "2027-10-03T18:55:00",
+      "flight": "CA738",
+      "from": "WAW",
+      "to": "PEK"
      },
      {
-      "airline": "Etihad Airways",
-      "arr": "2027-10-08T11:50:00",
-      "dep": "2027-10-07T21:10:00",
-      "flight": "EY814",
-      "from": "AUH",
+      "airline": "Air China",
+      "arr": "2027-10-04T20:30:00",
+      "dep": "2027-10-04T16:30:00",
+      "flight": "CA161",
+      "from": "PEK",
       "to": "KIX"
      }
     ],
     "legs_ret": [
      {
-      "airline": "Etihad Airways",
-      "arr": "2027-10-28T00:40:00",
-      "dep": "2027-10-27T18:40:00",
-      "flight": "EY815",
+      "airline": "Scoot",
+      "arr": "2027-10-24T21:25:00",
+      "dep": "2027-10-24T15:50:00",
+      "flight": "TR821",
       "from": "KIX",
-      "to": "AUH"
+      "to": "SIN"
      },
      {
-      "airline": "Etihad Airways",
-      "arr": "2027-10-28T06:25:00",
-      "dep": "2027-10-28T02:15:00",
-      "flight": "EY85",
-      "from": "AUH",
-      "to": "FCO"
+      "airline": "Scoot",
+      "arr": "2027-10-25T08:15:00",
+      "dep": "2027-10-25T01:15:00",
+      "flight": "TR50",
+      "from": "SIN",
+      "to": "ATH"
      },
      {
-      "airline": "Wizz Air Malta",
-      "arr": "2027-10-28T21:00:00",
-      "dep": "2027-10-28T16:30:00",
-      "flight": "W46035",
-      "from": "FCO",
+      "airline": "Aegean",
+      "arr": "2027-10-25T12:50:00",
+      "dep": "2027-10-25T10:50:00",
+      "flight": "A3924",
+      "from": "ATH",
       "to": "TLV"
      }
     ],
@@ -14728,23 +14867,23 @@
     "notes": [
      "ראש השנה בבית"
     ],
-    "price": 1275,
-    "ret": "2027-10-27",
-    "seen": "2026-12-26",
+    "price": 1330,
+    "ret": "2027-10-24",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/5bhh29yxcm",
-    "vac": 9,
+    "url": "https://kiwi.com/u/7f4qdr2zb8",
+    "vac": 8,
     "via_out": [
-     "FCO",
-     "AUH"
+     "WAW",
+     "PEK"
     ],
     "via_ret": [
-     "AUH",
-     "FCO"
+     "SIN",
+     "ATH"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "Air India Limited"
@@ -14808,7 +14947,7 @@
      "DEL"
     ]
    },
-   "prev_day_price": 1290,
+   "prev_day_price": 1275,
    "stops": {
     "AUH": {
      "airlines": [
@@ -15039,7 +15178,7 @@
     "src": "google",
     "vac": 6
    },
-   "checked": "2026-12-26T23:01:17+00:00",
+   "checked": "2026-12-27T00:55:02+00:00",
    "fast": {
     "airlines": [
      "El Al Israel Airlines"
@@ -15107,85 +15246,87 @@
    },
    "fewvac": {
     "airlines": [
-     "Aegean",
-     "SKY express",
-     "Scoot"
+     "Azerbaijan Airlines",
+     "El Al Israel Airlines",
+     "Emirates",
+     "VietJet Air",
+     "Vietnam Airlines"
     ],
-    "dep": "2027-10-09",
+    "dep": "2027-10-06",
     "dest": "SGN",
-    "europe": true,
-    "hours_out": 37.9,
-    "hours_ret": 22.4,
+    "europe": false,
+    "hours_out": 19.9,
+    "hours_ret": 20.1,
     "legs_out": [
      {
-      "airline": "SKY express",
-      "arr": "2027-10-10T01:45:00",
-      "dep": "2027-10-09T23:30:00",
-      "flight": "GQ721",
+      "airline": "El Al Israel Airlines",
+      "arr": "2027-10-06T11:10:00",
+      "dep": "2027-10-06T06:05:00",
+      "flight": "LY971",
       "from": "TLV",
-      "to": "ATH"
+      "to": "DXB"
      },
      {
-      "airline": "Scoot",
-      "arr": "2027-10-11T01:30:00",
-      "dep": "2027-10-10T09:30:00",
-      "flight": "TR51",
-      "from": "ATH",
-      "to": "SIN"
+      "airline": "Emirates",
+      "arr": "2027-10-06T20:25:00",
+      "dep": "2027-10-06T15:40:00",
+      "flight": "EK508",
+      "from": "DXB",
+      "to": "BOM"
      },
      {
-      "airline": "Scoot",
-      "arr": "2027-10-11T17:25:00",
-      "dep": "2027-10-11T15:55:00",
-      "flight": "TR516",
-      "from": "SIN",
+      "airline": "Vietnam Airlines",
+      "arr": "2027-10-07T06:00:00",
+      "dep": "2027-10-06T23:10:00",
+      "flight": "VN978",
+      "from": "BOM",
       "to": "SGN"
      }
     ],
     "legs_ret": [
      {
-      "airline": "Scoot",
-      "arr": "2027-10-23T21:30:00",
-      "dep": "2027-10-23T18:25:00",
-      "flight": "TR517",
+      "airline": "VietJet Air",
+      "arr": "2027-10-25T22:55:00",
+      "dep": "2027-10-25T19:25:00",
+      "flight": "VJ895",
       "from": "SGN",
-      "to": "SIN"
+      "to": "DEL"
      },
      {
-      "airline": "Scoot",
-      "arr": "2027-10-24T08:15:00",
-      "dep": "2027-10-24T01:15:00",
-      "flight": "TR50",
-      "from": "SIN",
-      "to": "ATH"
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-10-26T07:25:00",
+      "dep": "2027-10-26T04:15:00",
+      "flight": "J2508",
+      "from": "DEL",
+      "to": "GYD"
      },
      {
-      "airline": "Aegean",
-      "arr": "2027-10-24T12:50:00",
-      "dep": "2027-10-24T10:50:00",
-      "flight": "A3924",
-      "from": "ATH",
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-10-26T11:30:00",
+      "dep": "2027-10-26T09:05:00",
+      "flight": "J2263",
+      "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 19,
     "notes": [
      "ראש השנה בבית"
     ],
-    "price": 1014,
-    "ret": "2027-10-23",
-    "seen": "2026-12-26",
+    "price": 1306,
+    "ret": "2027-10-25",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/b5fcdrd6zf",
-    "vac": 3,
+    "url": "https://kiwi.com/u/brp655fnbs",
+    "vac": 7,
     "via_out": [
-     "ATH",
-     "SIN"
+     "DXB",
+     "BOM"
     ],
     "via_ret": [
-     "SIN",
-     "ATH"
+     "DEL",
+     "GYD"
     ]
    },
    "flex": {
@@ -15388,83 +15529,83 @@
    },
    "noeu": {
     "airlines": [
-     "Air India Limited",
      "Azerbaijan Airlines",
      "El Al Israel Airlines",
-     "VietJet Air"
+     "Emirates",
+     "VietJet Air",
+     "Vietnam Airlines"
     ],
-    "dep": "2027-10-05",
+    "dep": "2027-10-06",
     "dest": "SGN",
     "europe": false,
-    "hours_out": 33.9,
+    "hours_out": 19.9,
     "hours_ret": 20.1,
     "legs_out": [
      {
       "airline": "El Al Israel Airlines",
-      "arr": "2027-10-05T11:10:00",
-      "dep": "2027-10-05T06:05:00",
+      "arr": "2027-10-06T11:10:00",
+      "dep": "2027-10-06T06:05:00",
       "flight": "LY971",
       "from": "TLV",
       "to": "DXB"
      },
      {
-      "airline": "Air India Limited",
-      "arr": "2027-10-06T04:55:00",
-      "dep": "2027-10-06T00:15:00",
-      "flight": "AI996",
+      "airline": "Emirates",
+      "arr": "2027-10-06T20:25:00",
+      "dep": "2027-10-06T15:40:00",
+      "flight": "EK508",
       "from": "DXB",
-      "to": "DEL"
+      "to": "BOM"
      },
      {
-      "airline": "Air India Limited",
-      "arr": "2027-10-06T20:00:00",
-      "dep": "2027-10-06T13:20:00",
-      "flight": "AI2388",
-      "from": "DEL",
+      "airline": "Vietnam Airlines",
+      "arr": "2027-10-07T06:00:00",
+      "dep": "2027-10-06T23:10:00",
+      "flight": "VN978",
+      "from": "BOM",
       "to": "SGN"
      }
     ],
     "legs_ret": [
      {
       "airline": "VietJet Air",
-      "arr": "2027-10-22T22:55:00",
-      "dep": "2027-10-22T19:25:00",
+      "arr": "2027-10-25T22:55:00",
+      "dep": "2027-10-25T19:25:00",
       "flight": "VJ895",
       "from": "SGN",
       "to": "DEL"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-23T07:25:00",
-      "dep": "2027-10-23T04:15:00",
+      "arr": "2027-10-26T07:25:00",
+      "dep": "2027-10-26T04:15:00",
       "flight": "J2508",
       "from": "DEL",
       "to": "GYD"
      },
      {
       "airline": "Azerbaijan Airlines",
-      "arr": "2027-10-23T11:30:00",
-      "dep": "2027-10-23T09:05:00",
+      "arr": "2027-10-26T11:30:00",
+      "dep": "2027-10-26T09:05:00",
       "flight": "J2263",
       "from": "GYD",
       "to": "TLV"
      }
     ],
-    "nights": 17,
+    "nights": 19,
     "notes": [
-     "מפספס 1 יום חג",
      "ראש השנה בבית"
     ],
-    "price": 1180,
-    "ret": "2027-10-22",
-    "seen": "2026-12-26",
+    "price": 1306,
+    "ret": "2027-10-25",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/63uwt2t2dp",
-    "vac": 6,
+    "url": "https://kiwi.com/u/brp655fnbs",
+    "vac": 7,
     "via_out": [
      "DXB",
-     "DEL"
+     "BOM"
     ],
     "via_ret": [
      "DEL",
@@ -15473,38 +15614,39 @@
    },
    "now": {
     "airlines": [
-     "Blue Bird Airways",
-     "SKY express",
-     "Scoot"
+     "Azerbaijan Airlines",
+     "El Al Israel Airlines",
+     "Scoot",
+     "VietJet Air"
     ],
-    "dep": "2027-10-09",
+    "dep": "2027-10-06",
     "dest": "SGN",
     "europe": true,
-    "hours_out": 37.9,
-    "hours_ret": 23.2,
+    "hours_out": 37.2,
+    "hours_ret": 22.2,
     "legs_out": [
      {
-      "airline": "SKY express",
-      "arr": "2027-10-10T01:45:00",
-      "dep": "2027-10-09T23:30:00",
-      "flight": "GQ721",
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-10-06T18:30:00",
+      "dep": "2027-10-06T14:25:00",
+      "flight": "J2270",
       "from": "TLV",
-      "to": "ATH"
+      "to": "GYD"
      },
      {
-      "airline": "Scoot",
-      "arr": "2027-10-11T01:30:00",
-      "dep": "2027-10-10T09:30:00",
-      "flight": "TR51",
-      "from": "ATH",
-      "to": "SIN"
+      "airline": "Azerbaijan Airlines",
+      "arr": "2027-10-07T04:10:00",
+      "dep": "2027-10-06T21:35:00",
+      "flight": "J2515",
+      "from": "GYD",
+      "to": "BOM"
      },
      {
-      "airline": "Scoot",
-      "arr": "2027-10-11T17:25:00",
-      "dep": "2027-10-11T15:55:00",
-      "flight": "TR516",
-      "from": "SIN",
+      "airline": "VietJet Air",
+      "arr": "2027-10-08T07:40:00",
+      "dep": "2027-10-08T00:40:00",
+      "flight": "VJ884",
+      "from": "BOM",
       "to": "SGN"
      }
     ],
@@ -15526,35 +15668,35 @@
       "to": "ATH"
      },
      {
-      "airline": "Blue Bird Airways",
-      "arr": "2027-10-27T13:40:00",
-      "dep": "2027-10-27T11:40:00",
-      "flight": "BZ703",
+      "airline": "El Al Israel Airlines",
+      "arr": "2027-10-27T12:35:00",
+      "dep": "2027-10-27T10:35:00",
+      "flight": "LY542",
       "from": "ATH",
       "to": "TLV"
      }
     ],
-    "nights": 17,
+    "nights": 20,
     "notes": [
      "ראש השנה בבית"
     ],
-    "price": 978,
+    "price": 1134,
     "ret": "2027-10-26",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/wdn8hs7mf4",
-    "vac": 6,
+    "url": "https://kiwi.com/u/7tt3pf7bz7",
+    "vac": 8,
     "via_out": [
-     "ATH",
-     "SIN"
+     "GYD",
+     "BOM"
     ],
     "via_ret": [
      "SIN",
      "ATH"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "El Al Israel Airlines"
@@ -15620,7 +15762,7 @@
      "BKK"
     ]
    },
-   "prev_day_price": 1059,
+   "prev_day_price": 978,
    "stops": {
     "AUH": {
      "airlines": [
@@ -15865,7 +16007,7 @@
     "src": "google",
     "vac": 9
    },
-   "checked": "2026-12-26T23:11:44+00:00",
+   "checked": "2026-12-27T01:04:07+00:00",
    "direct": {
     "airlines": [
      "El Al Israel Airlines"
@@ -15979,65 +16121,86 @@
    },
    "fewvac": {
     "airlines": [
-     "LOT Polish Airlines"
+     "Aegean",
+     "Austrian Airlines",
+     "Swiss International Air Lines"
     ],
-    "dep": "2027-10-09",
+    "dep": "2027-10-06",
     "dest": "NRT",
     "europe": true,
-    "hours_out": 31.5,
-    "hours_ret": 30.0,
+    "hours_out": 31.2,
+    "hours_ret": 45.6,
     "legs_out": [
      {
-      "airline": "LOT Polish Airlines",
-      "arr": "2027-10-09T23:00:00",
-      "dep": "2027-10-09T20:00:00",
-      "flight": "LO156",
+      "airline": "Aegean",
+      "arr": "2027-10-06T22:05:00",
+      "dep": "2027-10-06T19:55:00",
+      "flight": "A3927",
       "from": "TLV",
-      "to": "WAW"
+      "to": "ATH"
      },
      {
-      "airline": "LOT Polish Airlines",
-      "arr": "2027-10-11T09:30:00",
-      "dep": "2027-10-10T14:00:00",
-      "flight": "LO81",
-      "from": "WAW",
+      "airline": "Swiss International Air Lines",
+      "arr": "2027-10-07T10:20:00",
+      "dep": "2027-10-07T08:30:00",
+      "flight": "LX4321",
+      "from": "ATH",
+      "to": "ZRH"
+     },
+     {
+      "airline": "Swiss International Air Lines",
+      "arr": "2027-10-08T09:10:00",
+      "dep": "2027-10-07T13:05:00",
+      "flight": "LX160",
+      "from": "ZRH",
       "to": "NRT"
      }
     ],
     "legs_ret": [
      {
-      "airline": "LOT Polish Airlines",
-      "arr": "2027-10-23T18:15:00",
-      "dep": "2027-10-23T11:05:00",
-      "flight": "LO82",
+      "airline": "Austrian Airlines",
+      "arr": "2027-10-21T18:20:00",
+      "dep": "2027-10-21T11:10:00",
+      "flight": "OS26",
       "from": "NRT",
-      "to": "WAW"
+      "to": "VIE"
      },
      {
-      "airline": "LOT Polish Airlines",
-      "arr": "2027-10-24T11:05:00",
-      "dep": "2027-10-24T06:15:00",
-      "flight": "LO153",
-      "from": "WAW",
+      "airline": "Austrian Airlines",
+      "arr": "2027-10-22T12:45:00",
+      "dep": "2027-10-22T09:35:00",
+      "flight": "OS801",
+      "from": "VIE",
+      "to": "ATH"
+     },
+     {
+      "airline": "Aegean",
+      "arr": "2027-10-23T02:45:00",
+      "dep": "2027-10-23T00:40:00",
+      "flight": "A3928",
+      "from": "ATH",
       "to": "TLV"
      }
     ],
-    "nights": 14,
+    "nights": 15,
     "notes": [
+     "מפספס 2 ימי חג",
      "ראש השנה בבית"
     ],
-    "price": 1460,
-    "ret": "2027-10-23",
-    "seen": "2026-12-26",
+    "price": 1234,
+    "ret": "2027-10-21",
+    "seen": "2026-12-27",
     "separate": false,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/bcjuj3p9qx",
-    "vac": 3,
+    "url": "https://kiwi.com/u/vsp4cdm2g4",
+    "vac": 5,
     "via_out": [
-     "WAW"
+     "ATH",
+     "ZRH"
     ],
     "via_ret": [
-     "WAW"
+     "VIE",
+     "ATH"
     ]
    },
    "flex": {
@@ -16299,92 +16462,93 @@
    },
    "now": {
     "airlines": [
-     "Aegean",
-     "Austrian Airlines"
+     "Air China",
+     "Wizz Air"
     ],
-    "dep": "2027-10-10",
-    "dest": "NRT",
+    "dep": "2027-10-03",
+    "dest": "HND",
     "europe": true,
-    "hours_out": 30.9,
-    "hours_ret": 45.6,
+    "hours_out": 27.8,
+    "hours_ret": 30.8,
     "legs_out": [
      {
-      "airline": "Aegean",
-      "arr": "2027-10-10T22:05:00",
-      "dep": "2027-10-10T19:55:00",
-      "flight": "A3927",
+      "airline": "Wizz Air",
+      "arr": "2027-10-03T12:40:00",
+      "dep": "2027-10-03T10:10:00",
+      "flight": "W62302",
       "from": "TLV",
-      "to": "ATH"
+      "to": "BUD"
      },
      {
-      "airline": "Austrian Airlines",
-      "arr": "2027-10-11T10:40:00",
-      "dep": "2027-10-11T09:20:00",
-      "flight": "OS8983",
-      "from": "ATH",
-      "to": "VIE"
+      "airline": "Air China",
+      "arr": "2027-10-04T11:30:00",
+      "dep": "2027-10-03T20:20:00",
+      "flight": "CA720",
+      "from": "BUD",
+      "to": "PEK"
      },
      {
-      "airline": "Austrian Airlines",
-      "arr": "2027-10-12T08:50:00",
-      "dep": "2027-10-11T13:30:00",
-      "flight": "OS25",
-      "from": "VIE",
-      "to": "NRT"
+      "airline": "Air China",
+      "arr": "2027-10-04T20:00:00",
+      "dep": "2027-10-04T15:30:00",
+      "flight": "CA421",
+      "from": "PEK",
+      "to": "HND"
      }
     ],
     "legs_ret": [
      {
-      "airline": "Austrian Airlines",
-      "arr": "2027-10-28T18:20:00",
-      "dep": "2027-10-28T11:10:00",
-      "flight": "OS26",
-      "from": "NRT",
-      "to": "VIE"
+      "airline": "Air China",
+      "arr": "2027-10-22T11:20:00",
+      "dep": "2027-10-22T08:30:00",
+      "flight": "CA184",
+      "from": "HND",
+      "to": "PEK"
      },
      {
-      "airline": "Austrian Airlines",
-      "arr": "2027-10-29T12:45:00",
-      "dep": "2027-10-29T09:35:00",
-      "flight": "OS801",
-      "from": "VIE",
-      "to": "ATH"
+      "airline": "Air China",
+      "arr": "2027-10-22T18:10:00",
+      "dep": "2027-10-22T14:00:00",
+      "flight": "CA719",
+      "from": "PEK",
+      "to": "BUD"
      },
      {
-      "airline": "Aegean",
-      "arr": "2027-10-30T02:45:00",
-      "dep": "2027-10-30T00:40:00",
-      "flight": "A3928",
-      "from": "ATH",
+      "airline": "Wizz Air",
+      "arr": "2027-10-23T09:15:00",
+      "dep": "2027-10-23T05:00:00",
+      "flight": "W62301",
+      "from": "BUD",
       "to": "TLV"
      }
     ],
-    "nights": 18,
+    "nights": 19,
     "notes": [
+     "מפספס 1 יום חג",
      "ראש השנה בבית"
     ],
-    "price": 1155,
-    "ret": "2027-10-28",
-    "seen": "2026-12-26",
-    "separate": false,
+    "price": 1182,
+    "ret": "2027-10-22",
+    "seen": "2026-12-27",
+    "separate": true,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/cydd4h69jp",
-    "vac": 8,
+    "url": "https://kiwi.com/u/xsxf6dsb7t",
+    "vac": 7,
     "via_out": [
-     "ATH",
-     "VIE"
+     "BUD",
+     "PEK"
     ],
     "via_ret": [
-     "VIE",
-     "ATH"
+     "PEK",
+     "BUD"
     ]
    },
-   "now_day": "2026-12-26",
+   "now_day": "2026-12-27",
    "onestop": {
     "airlines": [
      "LOT Polish Airlines"
     ],
-    "dep": "2027-10-12",
+    "dep": "2027-10-06",
     "dest": "NRT",
     "europe": true,
     "hours_out": 31.5,
@@ -16392,16 +16556,16 @@
     "legs_out": [
      {
       "airline": "LOT Polish Airlines",
-      "arr": "2027-10-12T23:00:00",
-      "dep": "2027-10-12T20:00:00",
+      "arr": "2027-10-06T23:00:00",
+      "dep": "2027-10-06T20:00:00",
       "flight": "LO156",
       "from": "TLV",
       "to": "WAW"
      },
      {
       "airline": "LOT Polish Airlines",
-      "arr": "2027-10-14T09:30:00",
-      "dep": "2027-10-13T14:00:00",
+      "arr": "2027-10-08T09:30:00",
+      "dep": "2027-10-07T14:00:00",
       "flight": "LO81",
       "from": "WAW",
       "to": "NRT"
@@ -16410,32 +16574,32 @@
     "legs_ret": [
      {
       "airline": "LOT Polish Airlines",
-      "arr": "2027-10-28T18:15:00",
-      "dep": "2027-10-28T11:05:00",
+      "arr": "2027-10-23T18:15:00",
+      "dep": "2027-10-23T11:05:00",
       "flight": "LO82",
       "from": "NRT",
       "to": "WAW"
      },
      {
       "airline": "LOT Polish Airlines",
-      "arr": "2027-10-29T11:05:00",
-      "dep": "2027-10-29T06:15:00",
+      "arr": "2027-10-24T11:05:00",
+      "dep": "2027-10-24T06:15:00",
       "flight": "LO153",
       "from": "WAW",
       "to": "TLV"
      }
     ],
-    "nights": 16,
+    "nights": 17,
     "notes": [
      "ראש השנה בבית"
     ],
-    "price": 1394,
-    "ret": "2027-10-28",
-    "seen": "2026-12-26",
+    "price": 1459,
+    "ret": "2027-10-23",
+    "seen": "2026-12-27",
     "separate": false,
     "src": "kiwi",
-    "url": "https://kiwi.com/u/ruyhvrb8u4",
-    "vac": 8,
+    "url": "https://kiwi.com/u/zyttftmbmq",
+    "vac": 5,
     "via_out": [
      "WAW"
     ],
@@ -16443,7 +16607,7 @@
      "WAW"
     ]
    },
-   "prev_day_price": 1172,
+   "prev_day_price": 1155,
    "stops": {
     "AUH": {
      "airlines": [
